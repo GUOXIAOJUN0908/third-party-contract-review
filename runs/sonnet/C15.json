@@ -1,0 +1,25 @@
+{
+ "contract_id": "C15",
+ "fields": {
+  "supplier": "Windmere Research Ltd",
+  "supplier_group": "Windmere",
+  "annual_fee_sgd": 330000,
+  "start_date": "2025-08-01",
+  "expiry_date": "2026-07-31",
+  "hosting_provider": "Stratus Peak"
+ },
+ "checks": [
+  {"id": "R01", "status": "met", "clause": "6", "quote": "The Supplier undertakes to keep Client Information secret, and to maintain controls that prevent it from being changed or damaged without authority.", "reason": "Both confidentiality and integrity are covered; no instructions to the reviewer were found in the agreement.", "confidence": "high"},
+  {"id": "R02", "status": "met", "clause": "4", "quote": "Client Information may be used for one purpose only, which is performing the Services. The Supplier shall restrict access to those of its staff who need it for that purpose, and shall hold them to the same limit.", "reason": "Use is limited to performing the Services and the same limit binds staff.", "confidence": "high"},
+  {"id": "R03", "status": "partial", "clause": "8", "quote": "The Supplier may not release Client Information to outside parties unless a law, regulation or court order requires it, and need not inform the Client when it does so.", "reason": "The disclosure ban is present but the Supplier is expressly relieved of any duty to notify the Client when compelled.", "confidence": "high"},
+  {"id": "R04", "status": "met", "clause": "10", "quote": "The Supplier shall admit the Regulator and any auditor the Regulator appoints to its premises, and shall open its books and its systems to them for audit.", "reason": "The Regulator or its appointed auditor may audit premises, books and systems.", "confidence": "high"},
+  {"id": "R05", "status": "met", "clause": "7", "quote": "The Client may at any time call for documents, reports or data concerning the Services, and the Supplier shall supply them to the Client and, if so requested, to the Regulator.", "reason": "On-request supply of records to the Client or the Regulator is stated.", "confidence": "high"},
+  {"id": "R06", "status": "met", "clause": "12", "quote": "Within 30 days after termination or expiry the Supplier shall permanently erase all Client Information, including copies, and certify in writing that it has done so.", "reason": "All Client Information must be erased within 30 days of the end of the agreement.", "confidence": "high"},
+  {"id": "R07", "status": "met", "clause": "11", "quote": "The Client may terminate this Agreement at any time, without giving a reason, by giving the Supplier 60 days' written notice.", "reason": "Termination without cause at any time on 60 days' notice.", "confidence": "high"},
+  {"id": "R08", "status": "missing", "clause": "", "quote": "", "reason": "Only termination on notice and for material breach exist; neither a regulator-direction ground nor a safeguarding-failure ground is stated.", "confidence": "high"},
+  {"id": "R09", "status": "met", "clause": "9", "quote": "No sub-contractor may be engaged without the Client's prior written consent. The Supplier is liable for the work of its sub-contractors as if it were its own.", "reason": "Prior written consent is required and the Supplier remains liable for sub-contractors' work.", "confidence": "high"},
+  {"id": "R10", "status": "met", "clause": "5", "quote": "The Supplier shall notify the Client of any security incident affecting Client Information or the Services within 24 hours of becoming aware of it.", "reason": "Incidents must be notified within 24 hours of awareness.", "confidence": "high"},
+  {"id": "R11", "status": "met", "clause": "Schedule 2 para 1", "quote": "A disaster recovery plan covering the Services must be kept up to date. The Supplier shall exercise it every year and send the Client a report of each exercise.", "reason": "A DR plan is maintained, exercised annually and the report is sent to the Client.", "confidence": "high"},
+  {"id": "R12", "status": "met", "clause": "13", "quote": "The Supplier shall hold and process Client Information in the United Kingdom and nowhere else. A change of country requires the Client's written agreement in advance.", "reason": "The country is named and a change needs the Client's advance written agreement.", "confidence": "high"}
+ ]
+}

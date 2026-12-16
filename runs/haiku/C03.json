@@ -1,0 +1,109 @@
+{
+  "contract_id": "C03",
+  "fields": {
+    "supplier": "Meridian Tax Reporting Pte. Ltd.",
+    "supplier_group": "Meridian Group",
+    "annual_fee_sgd": 420000,
+    "start_date": "2025-07-01",
+    "expiry_date": "2027-06-30",
+    "hosting_provider": "Northgrid Cloud"
+  },
+  "checks": [
+    {
+      "id": "R01",
+      "status": "partial",
+      "clause": "6",
+      "quote": "The Supplier shall keep Client Information confidential and shall take reasonable care to do so.",
+      "reason": "Confidentiality is covered, but no clause protects the integrity of Client Information against unauthorised change, corruption or loss.",
+      "confidence": "high"
+    },
+    {
+      "id": "R02",
+      "status": "met",
+      "clause": "10",
+      "quote": "The Supplier shall ensure that it and its employees access, copy, use, store and process Client Information only to the extent necessary to provide the Services.",
+      "reason": "Clause 10 limits both the Supplier and its employees to use necessary for the Services.",
+      "confidence": "high"
+    },
+    {
+      "id": "R03",
+      "status": "met",
+      "clause": "8",
+      "quote": "Disclosure of Client Information to third parties is prohibited save as required by law. The Supplier shall give the Client immediate written notice of any such legal requirement unless the law forbids it.",
+      "reason": "Clause 8 prohibits third-party disclosure except as required by law and requires immediate notice unless the law forbids it.",
+      "confidence": "high"
+    },
+    {
+      "id": "R04",
+      "status": "partial",
+      "clause": "9",
+      "quote": "Systems and premises are outside the scope of this clause.",
+      "reason": "The Regulator may inspect books and records, but the audit right expressly excludes systems and premises, and no appointed auditor is covered.",
+      "confidence": "high"
+    },
+    {
+      "id": "R05",
+      "status": "met",
+      "clause": "7",
+      "quote": "On request by the Client, the Supplier shall provide to the Client or the Regulator, or to any person appointed by either of them, any record, document, report or information relating to the Services.",
+      "reason": "Clause 7 requires provision of records and information on request to the Client or the Regulator or their appointees.",
+      "confidence": "high"
+    },
+    {
+      "id": "R06",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 1",
+      "quote": "When this Agreement ends for any reason, the Supplier shall as soon as possible delete, destroy or render unusable all Client Information, except where a written law prohibits it from doing so.",
+      "reason": "Schedule 2 requires deletion, destruction or rendering unusable as soon as possible on termination, subject only to a legal prohibition.",
+      "confidence": "medium"
+    },
+    {
+      "id": "R07",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement has no right for the Client to terminate without cause on notice; clause 11 only provides for automatic renewal and the only other termination right is for material breach.",
+      "confidence": "high"
+    },
+    {
+      "id": "R08",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 2",
+      "quote": "If Client Information is compromised while in the care of the Supplier or its sub-contractors, or if the Regulator instructs the Client to exit the arrangement, the Client may terminate with immediate effect.",
+      "reason": "Schedule 2 allows immediate termination if the Regulator instructs an exit and if Client Information is compromised in the Supplier's or a sub-contractor's care.",
+      "confidence": "high"
+    },
+    {
+      "id": "R09",
+      "status": "met",
+      "clause": "5",
+      "quote": "Within 10 days of appointing a sub-contractor the Supplier shall inform the Client in writing. Sub-contracting does not release the Supplier from any of its obligations, and it answers for every sub-contractor's performance.",
+      "reason": "Clause 5 requires written notice within 10 days of appointing a sub-contractor and keeps the Supplier responsible for sub-contractor performance.",
+      "confidence": "high"
+    },
+    {
+      "id": "R10",
+      "status": "partial",
+      "clause": "12",
+      "quote": "The Supplier shall notify the Client of any security incident affecting Client Information within five business days of becoming aware of it.",
+      "reason": "Incidents must be notified, but the period is five business days rather than 24 hours.",
+      "confidence": "high"
+    },
+    {
+      "id": "R11",
+      "status": "met",
+      "clause": "4",
+      "quote": "The Supplier shall have in place, and rehearse twice a year, arrangements for continuing the Services after a disruption. These arrangements shall be set out in a written continuity plan, and the Client shall receive the results of each rehearsal.",
+      "reason": "Clause 4 requires a written continuity plan, rehearsals at least every 12 months, and sharing of the results with the Client.",
+      "confidence": "high"
+    },
+    {
+      "id": "R12",
+      "status": "met",
+      "clause": "13",
+      "quote": "The approved processing locations for Client Information are Singapore. Adding or replacing a country is subject to prior approval by the Client in writing.",
+      "reason": "Clause 13 names Singapore as the approved location and requires the Client's prior written approval for any change.",
+      "confidence": "high"
+    }
+  ]
+}

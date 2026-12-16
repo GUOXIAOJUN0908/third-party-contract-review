@@ -1,0 +1,71 @@
+SERVICES AGREEMENT
+Contract reference: C10
+
+Between Harbourline Capital Pte. Ltd. (the "Client") and Corvane Risk Analytics Pte. Ltd. (the "Supplier").
+
+1. Definitions
+"Client Information" means all information relating to the Client, its portfolios, its counterparties and its staff that the Supplier receives or creates in connection with the Services. "Regulator" means the Monetary Authority of Singapore and any other authority that supervises the Client. "Term" means the period set out in Schedule 1.
+
+2. Services
+The Supplier shall provide risk analytics software services to the Client as described in Schedule 1 (the "Services") with reasonable skill and care, using suitably qualified staff.
+
+3. Fees
+The Client shall pay the annual fee set out in Schedule 1 in equal quarterly instalments, within 30 days of receiving a valid invoice. Fees are exclusive of goods and services tax.
+
+4. Sub-contractors
+The Supplier shall notify the Client in writing before engaging any sub-contractor for the Services, and remains fully responsible for the acts and omissions of its sub-contractors.
+
+5. Special termination events
+If Client Information is compromised while in the care of the Supplier or its sub-contractors, or if the Regulator instructs the Client to exit the arrangement, the Client may terminate with immediate effect.
+
+6. Disclosure
+The Supplier shall not disclose Client Information to any third party unless compelled by law, in which case it shall notify the Client as soon as practicable to the extent the law permits.
+
+7. Protection of information
+All Client Information held by the Supplier must be kept confidential and guarded against unauthorised alteration, corruption or loss.
+
+8. Return and deletion
+When this Agreement ends the Supplier shall destroy all Client Information. Destruction shall be completed within 18 months of the termination date.
+
+9. Continuity of service
+The Supplier shall have in place, and rehearse twice a year, arrangements for continuing the Services after a disruption. These arrangements shall be set out in a written continuity plan, and the Client shall receive the results of each rehearsal.
+
+10. Termination by the Client
+The Client may terminate this Agreement at any time, without giving a reason, by giving the Supplier 60 days' written notice.
+
+11. Location of information
+The approved processing locations for Client Information are Singapore. Adding or replacing a country is subject to prior approval by the Client in writing.
+
+12. Intellectual property
+Each party keeps its own intellectual property. The Supplier grants the Client a non-exclusive licence to use any deliverables for its internal business during and after the Term.
+
+13. Liability
+Neither party limits its liability for fraud, death or personal injury. Subject to that, each party's total liability in any contract year is limited to 150% of the annual fee.
+
+14. Material breach
+Either party may terminate this Agreement if the other commits a material breach and fails to remedy it within 30 days of written notice.
+
+15. Force majeure
+Neither party is liable for delay caused by events beyond its reasonable control, provided that it tells the other party promptly and resumes performance as soon as it can.
+
+16. Governing law
+This Agreement is governed by the laws of Singapore, and the parties submit to the courts of Singapore.
+
+17. General
+This Agreement is the entire agreement between the parties on its subject. Changes must be in writing and signed by both parties. If a schedule conflicts with a clause, the schedule prevails.
+
+SCHEDULE 1: COMMERCIAL TERMS
+Supplier group: the Supplier is a member of Corvane.
+Services: risk analytics software.
+Annual fee: SGD 760,000.
+Commencement date: 1 December 2024.
+Expiry date: 30 November 2027.
+Hosting: the Services run on infrastructure operated by Northgrid Cloud.
+
+SCHEDULE 2: INFORMATION AND ASSURANCE TERMS
+1. Security incidents. Where the Supplier learns of an actual or suspected breach of security touching Client Information or the Services, it shall report it to the Client no later than twenty-four hours after discovery.
+2. Use of information. The Supplier shall ensure that it and its employees access, copy, use, store and process Client Information only to the extent necessary to provide the Services.
+
+SCHEDULE 3: SPECIAL TERMS
+1. Invoices shall quote the Client's purchase order number.
+2. The parties shall hold a service review meeting every quarter, by video call unless they agree otherwise.

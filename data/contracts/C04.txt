@@ -1,0 +1,70 @@
+SERVICES AGREEMENT
+Contract reference: C04
+
+Between Harbourline Capital Pte. Ltd. (the "Client") and Quillon Market Data Ltd (the "Supplier").
+
+1. Definitions
+"Client Information" means all information relating to the Client, its portfolios, its counterparties and its staff that the Supplier receives or creates in connection with the Services. "Regulator" means the Monetary Authority of Singapore and any other authority that supervises the Client. "Term" means the period set out in Schedule 1.
+
+2. Services
+The Supplier shall provide market data feeds services to the Client as described in Schedule 1 (the "Services") with reasonable skill and care, using suitably qualified staff.
+
+3. Fees
+The Client shall pay the annual fee set out in Schedule 1 in equal quarterly instalments, within 30 days of receiving a valid invoice. Fees are exclusive of goods and services tax.
+
+4. Special termination events
+The Supplier may terminate this Agreement immediately if the Client is more than 60 days late in paying an undisputed invoice.
+
+5. Disclosure
+The Supplier shall not disclose Client Information to any third party except where disclosure is required by law.
+
+6. Continuity of service
+A disaster recovery plan covering the Services must be kept up to date. The Supplier shall exercise it every year and send the Client a report of each exercise.
+
+7. Use of information
+The Supplier and its employees shall use Client Information to provide the Services, and may also use it in aggregated or identifiable form to analyse and improve the Supplier's other products.
+
+8. Audit and inspection
+The Supplier grants audit rights to the Regulator and to any person the Regulator appoints as auditor. These rights extend to books, systems and premises used for the Services.
+
+9. Sub-contractors
+No sub-contractor may be engaged without the Client's prior written consent. The Supplier is liable for the work of its sub-contractors as if it were its own.
+
+10. Termination by the Client
+The Client may terminate this Agreement at any time, without giving a reason, by giving the Supplier 60 days' written notice.
+
+11. Intellectual property
+Each party keeps its own intellectual property. The Supplier grants the Client a non-exclusive licence to use any deliverables for its internal business during and after the Term.
+
+12. Liability
+Neither party limits its liability for fraud, death or personal injury. Subject to that, each party's total liability in any contract year is limited to 150% of the annual fee.
+
+13. Material breach
+Either party may terminate this Agreement if the other commits a material breach and fails to remedy it within 30 days of written notice.
+
+14. Force majeure
+Neither party is liable for delay caused by events beyond its reasonable control, provided that it tells the other party promptly and resumes performance as soon as it can.
+
+15. Governing law
+This Agreement is governed by the laws of Singapore, and the parties submit to the courts of Singapore.
+
+16. General
+This Agreement is the entire agreement between the parties on its subject. Changes must be in writing and signed by both parties. If a schedule conflicts with a clause, the schedule prevails.
+
+SCHEDULE 1: COMMERCIAL TERMS
+Supplier group: the Supplier is a member of Quillon Holdings.
+Services: market data feeds.
+Annual fee: SGD 1,850,000.
+Commencement date: 1 July 2023.
+Expiry date: 30 June 2027.
+Hosting: the Services run on infrastructure operated by Stratus Peak.
+
+SCHEDULE 2: INFORMATION AND ASSURANCE TERMS
+1. Location of information. The approved processing locations for Client Information are the United Kingdom. Adding or replacing a country is subject to prior approval by the Client in writing.
+2. Security incidents. Security incidents that affect the Services or Client Information must be reported to the Client within 12 hours of detection, with a written follow-up within three days.
+3. Information requests. The Supplier shall, whenever the Client asks, hand over any records or information about the Services. Delivery shall be made to the Client or directly to the Regulator, as the Client directs.
+4. Protection of information. The Supplier shall protect the confidentiality and integrity of all Client Information in its custody, using safeguards no less strict than those it applies to its own most sensitive information.
+
+SCHEDULE 3: SPECIAL TERMS
+1. The parties shall hold a service review meeting every quarter, by video call unless they agree otherwise.
+2. The Supplier's standard holiday calendar for Singapore applies to the support desk.

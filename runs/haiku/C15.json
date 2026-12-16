@@ -1,0 +1,109 @@
+{
+  "contract_id": "C15",
+  "fields": {
+    "supplier": "Windmere Research Ltd",
+    "supplier_group": "Windmere",
+    "annual_fee_sgd": 330000,
+    "start_date": "2025-08-01",
+    "expiry_date": "2026-07-31",
+    "hosting_provider": "Stratus Peak"
+  },
+  "checks": [
+    {
+      "id": "R01",
+      "status": "met",
+      "clause": "6",
+      "quote": "The Supplier undertakes to keep Client Information secret, and to maintain controls that prevent it from being changed or damaged without authority.",
+      "reason": "Clause 6 requires secrecy of Client Information and controls against unauthorised change or damage.",
+      "confidence": "high"
+    },
+    {
+      "id": "R02",
+      "status": "met",
+      "clause": "4",
+      "quote": "Client Information may be used for one purpose only, which is performing the Services. The Supplier shall restrict access to those of its staff who need it for that purpose, and shall hold them to the same limit.",
+      "reason": "Clause 4 limits use to performing the Services and restricts staff access and use to the same limit.",
+      "confidence": "high"
+    },
+    {
+      "id": "R03",
+      "status": "partial",
+      "clause": "8",
+      "quote": "The Supplier may not release Client Information to outside parties unless a law, regulation or court order requires it, and need not inform the Client when it does so.",
+      "reason": "Clause 8 bars disclosure except where legally required, but expressly excuses the Supplier from notifying the client when it discloses under compulsion.",
+      "confidence": "high"
+    },
+    {
+      "id": "R04",
+      "status": "met",
+      "clause": "10",
+      "quote": "The Supplier shall admit the Regulator and any auditor the Regulator appoints to its premises, and shall open its books and its systems to them for audit.",
+      "reason": "Clause 10 gives the Regulator and its appointed auditor access to the Supplier's premises, books and systems.",
+      "confidence": "high"
+    },
+    {
+      "id": "R05",
+      "status": "met",
+      "clause": "7",
+      "quote": "The Client may at any time call for documents, reports or data concerning the Services, and the Supplier shall supply them to the Client and, if so requested, to the Regulator.",
+      "reason": "Clause 7 requires the Supplier to supply service records to the Client and, on request, to the Regulator.",
+      "confidence": "high"
+    },
+    {
+      "id": "R06",
+      "status": "met",
+      "clause": "12",
+      "quote": "Within 30 days after termination or expiry the Supplier shall permanently erase all Client Information, including copies, and certify in writing that it has done so.",
+      "reason": "Clause 12 requires permanent erasure of all Client Information within a fixed 30 days of termination or expiry.",
+      "confidence": "high"
+    },
+    {
+      "id": "R07",
+      "status": "met",
+      "clause": "11",
+      "quote": "The Client may terminate this Agreement at any time, without giving a reason, by giving the Supplier 60 days' written notice.",
+      "reason": "Clause 11 allows termination without cause at any time on 60 days' notice.",
+      "confidence": "high"
+    },
+    {
+      "id": "R08",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement has no right for the Client to terminate on regulatory direction or on the Supplier's or a sub-contractor's failure to safeguard Client Information; clause 16 covers only material breach, which does not count.",
+      "confidence": "high"
+    },
+    {
+      "id": "R09",
+      "status": "met",
+      "clause": "9",
+      "quote": "No sub-contractor may be engaged without the Client's prior written consent. The Supplier is liable for the work of its sub-contractors as if it were its own.",
+      "reason": "Clause 9 requires the client's prior written consent before any sub-contractor is engaged and makes the Supplier liable for sub-contractors' work.",
+      "confidence": "high"
+    },
+    {
+      "id": "R10",
+      "status": "met",
+      "clause": "5",
+      "quote": "The Supplier shall notify the Client of any security incident affecting Client Information or the Services within 24 hours of becoming aware of it.",
+      "reason": "Clause 5 requires notice of security incidents affecting Client Information or the Services within 24 hours of the Supplier becoming aware.",
+      "confidence": "high"
+    },
+    {
+      "id": "R11",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 1",
+      "quote": "A disaster recovery plan covering the Services must be kept up to date. The Supplier shall exercise it every year and send the Client a report of each exercise.",
+      "reason": "Schedule 2 requires an up-to-date disaster recovery plan for the Services, exercised every year, with a report of each exercise sent to the client.",
+      "confidence": "high"
+    },
+    {
+      "id": "R12",
+      "status": "met",
+      "clause": "13",
+      "quote": "The Supplier shall hold and process Client Information in the United Kingdom and nowhere else. A change of country requires the Client's written agreement in advance.",
+      "reason": "Clause 13 names the United Kingdom as the only storage and processing country and requires the client's written agreement in advance for any change.",
+      "confidence": "high"
+    }
+  ]
+}

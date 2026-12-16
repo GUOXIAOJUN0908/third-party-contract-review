@@ -1,0 +1,109 @@
+{
+  "contract_id": "C24",
+  "fields": {
+    "supplier": "Pinnacle Bay Surveillance Pte. Ltd.",
+    "supplier_group": "Corvane",
+    "annual_fee_sgd": 890000,
+    "start_date": "2025-01-01",
+    "expiry_date": "2027-12-31",
+    "hosting_provider": "Northgrid Cloud"
+  },
+  "checks": [
+    {
+      "id": "R01",
+      "status": "partial",
+      "clause": "12",
+      "quote": "The Supplier shall keep Client Information confidential and shall take reasonable care to do so.",
+      "reason": "Confidentiality is covered, but no clause requires the Supplier to protect the integrity of Client Information against unauthorised change, corruption or loss.",
+      "confidence": "high"
+    },
+    {
+      "id": "R02",
+      "status": "met",
+      "clause": "13",
+      "quote": "Client Information may be used for one purpose only, which is performing the Services. The Supplier shall restrict access to those of its staff who need it for that purpose, and shall hold them to the same limit.",
+      "reason": "Use is limited to performing the Services and staff access is restricted to those who need it, with the same limit applying to employees.",
+      "confidence": "high"
+    },
+    {
+      "id": "R03",
+      "status": "partial",
+      "clause": "10",
+      "quote": "The Supplier shall not disclose Client Information to any third party except where disclosure is required by law.",
+      "reason": "Disclosure is restricted to cases required by law, but there is no duty to notify the Client when compelled to disclose.",
+      "confidence": "high"
+    },
+    {
+      "id": "R04",
+      "status": "partial",
+      "clause": "11",
+      "quote": "The Regulator may inspect the Supplier's books and records relating to the Services. Systems and premises are outside the scope of this clause.",
+      "reason": "Only the Regulator may inspect books and records, and the clause expressly excludes systems and premises and does not extend to an appointed auditor.",
+      "confidence": "high"
+    },
+    {
+      "id": "R05",
+      "status": "met",
+      "clause": "9",
+      "quote": "On request by the Client, the Supplier shall provide to the Client or the Regulator, or to any person appointed by either of them, any record, document, report or information relating to the Services.",
+      "reason": "On the Client's request the Supplier must provide records, documents, reports or information about the Services to the Client or the Regulator, or their appointees.",
+      "confidence": "high"
+    },
+    {
+      "id": "R06",
+      "status": "partial",
+      "clause": "Schedule 3, paragraph 4",
+      "quote": "Despite clause 5, the Supplier may keep Client Information for up to 24 months after this Agreement ends for its own record-keeping.",
+      "reason": "Clause 5 requires deletion as soon as possible on exit, but Schedule 3 paragraph 4 allows Client Information to be kept for up to 24 months, which exceeds the 30-day limit.",
+      "confidence": "high"
+    },
+    {
+      "id": "R07",
+      "status": "partial",
+      "clause": "Schedule 3, paragraph 1",
+      "quote": "The Client may not exercise its right under clause 6 during the first 36 months of the Term.",
+      "reason": "Clause 6 gives a 90-day-notice termination right without cause, but Schedule 3 paragraph 1 bars it for the first 36 months, which is the whole Term (1 January 2025 to 31 December 2027).",
+      "confidence": "high"
+    },
+    {
+      "id": "R08",
+      "status": "met",
+      "clause": "4",
+      "quote": "The Client may terminate this Agreement immediately if the Regulator directs it to do so, or if the Supplier or any sub-contractor has failed to safeguard the confidentiality or integrity of Client Information.",
+      "reason": "The Client may terminate immediately if the Regulator directs it, or if the Supplier or a sub-contractor fails to safeguard Client Information, with both grounds stated.",
+      "confidence": "high"
+    },
+    {
+      "id": "R09",
+      "status": "partial",
+      "clause": "Schedule 2, paragraph 1",
+      "quote": "The Supplier may engage sub-contractors at any time and is not required to inform the Client. It remains responsible for their work.",
+      "reason": "The Supplier remains responsible for its sub-contractors' work, but it need not notify or obtain consent before engaging them.",
+      "confidence": "high"
+    },
+    {
+      "id": "R10",
+      "status": "met",
+      "clause": "8",
+      "quote": "Security incidents that affect the Services or Client Information must be reported to the Client within 12 hours of detection, with a written follow-up within three days.",
+      "reason": "Security incidents must be reported to the Client within 12 hours of detection, which is stricter than the 24-hour requirement.",
+      "confidence": "high"
+    },
+    {
+      "id": "R11",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 2",
+      "quote": "The Supplier shall maintain a business continuity plan for the Services, test it at least once every 12 months and share the test results with the Client.",
+      "reason": "A continuity plan must be maintained, tested at least every 12 months, and the test results shared with the Client.",
+      "confidence": "high"
+    },
+    {
+      "id": "R12",
+      "status": "partial",
+      "clause": "7",
+      "quote": "Client Information is stored and processed in Singapore. The Supplier may change these locations at any time and will update its website when it does.",
+      "reason": "The agreement names Singapore, but the Supplier may change storage and processing locations at any time without the Client's prior written consent.",
+      "confidence": "high"
+    }
+  ]
+}

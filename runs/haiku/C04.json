@@ -1,0 +1,109 @@
+{
+  "contract_id": "C04",
+  "fields": {
+    "supplier": "Quillon Market Data Ltd",
+    "supplier_group": "Quillon Holdings",
+    "annual_fee_sgd": 1850000,
+    "start_date": "2023-07-01",
+    "expiry_date": "2027-06-30",
+    "hosting_provider": "Stratus Peak"
+  },
+  "checks": [
+    {
+      "id": "R01",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 4",
+      "quote": "The Supplier shall protect the confidentiality and integrity of all Client Information in its custody, using safeguards no less strict than those it applies to its own most sensitive information.",
+      "reason": "Schedule 2 requires protection of both confidentiality and integrity of Client Information in the Supplier's custody.",
+      "confidence": "high"
+    },
+    {
+      "id": "R02",
+      "status": "partial",
+      "clause": "7",
+      "quote": "The Supplier and its employees shall use Client Information to provide the Services, and may also use it in aggregated or identifiable form to analyse and improve the Supplier's other products.",
+      "reason": "Clause 7 permits use of Client Information, including identifiable form, for the Supplier's other products, which goes beyond what the Services need.",
+      "confidence": "high"
+    },
+    {
+      "id": "R03",
+      "status": "partial",
+      "clause": "5",
+      "quote": "The Supplier shall not disclose Client Information to any third party except where disclosure is required by law.",
+      "reason": "Third-party disclosure is restricted to legal requirements, but there is no duty to notify the Client of a legal requirement to disclose.",
+      "confidence": "high"
+    },
+    {
+      "id": "R04",
+      "status": "met",
+      "clause": "8",
+      "quote": "The Supplier grants audit rights to the Regulator and to any person the Regulator appoints as auditor. These rights extend to books, systems and premises used for the Services.",
+      "reason": "Clause 8 gives the Regulator and its appointed auditor audit rights over books, systems and premises.",
+      "confidence": "high"
+    },
+    {
+      "id": "R05",
+      "status": "partial",
+      "clause": "Schedule 2, paragraph 3",
+      "quote": "The Supplier shall, whenever the Client asks, hand over any records or information about the Services. Delivery shall be made to the Client or directly to the Regulator, as the Client directs.",
+      "reason": "Records are provided on the Client's request, but delivery to the Regulator depends on the Client's direction and the clause does not cover persons the Regulator appoints.",
+      "confidence": "medium"
+    },
+    {
+      "id": "R06",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement contains no obligation to delete, destroy or make unusable Client Information when it ends.",
+      "confidence": "high"
+    },
+    {
+      "id": "R07",
+      "status": "met",
+      "clause": "10",
+      "quote": "The Client may terminate this Agreement at any time, without giving a reason, by giving the Supplier 60 days' written notice.",
+      "reason": "Clause 10 gives a no-cause termination right at any time on 60 days' notice, within the 90-day limit.",
+      "confidence": "high"
+    },
+    {
+      "id": "R08",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "There is no right for the Client to terminate if the Regulator directs it or if the Supplier or a sub-contractor fails to safeguard Client Information; clause 4 only gives the Supplier a termination right for late payment.",
+      "confidence": "high"
+    },
+    {
+      "id": "R09",
+      "status": "met",
+      "clause": "9",
+      "quote": "No sub-contractor may be engaged without the Client's prior written consent. The Supplier is liable for the work of its sub-contractors as if it were its own.",
+      "reason": "Clause 9 requires the Client's prior written consent to sub-contracting and makes the Supplier liable for sub-contractor work.",
+      "confidence": "high"
+    },
+    {
+      "id": "R10",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 2",
+      "quote": "Security incidents that affect the Services or Client Information must be reported to the Client within 12 hours of detection, with a written follow-up within three days.",
+      "reason": "Schedule 2 requires notice of security incidents within 12 hours, which is within the 24-hour limit.",
+      "confidence": "high"
+    },
+    {
+      "id": "R11",
+      "status": "met",
+      "clause": "6",
+      "quote": "A disaster recovery plan covering the Services must be kept up to date. The Supplier shall exercise it every year and send the Client a report of each exercise.",
+      "reason": "Clause 6 requires an up-to-date disaster recovery plan, annual exercise and a report of each exercise to the Client.",
+      "confidence": "high"
+    },
+    {
+      "id": "R12",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 1",
+      "quote": "The approved processing locations for Client Information are the United Kingdom. Adding or replacing a country is subject to prior approval by the Client in writing.",
+      "reason": "Schedule 2 names the United Kingdom as the approved location and requires the Client's prior written approval for any change.",
+      "confidence": "high"
+    }
+  ]
+}

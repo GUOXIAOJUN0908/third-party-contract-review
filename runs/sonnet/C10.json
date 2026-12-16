@@ -1,0 +1,25 @@
+{
+ "contract_id": "C10",
+ "fields": {
+  "supplier": "Corvane Risk Analytics Pte. Ltd.",
+  "supplier_group": "Corvane",
+  "annual_fee_sgd": 760000,
+  "start_date": "2024-12-01",
+  "expiry_date": "2027-11-30",
+  "hosting_provider": "Northgrid Cloud"
+ },
+ "checks": [
+  {"id": "R01", "status": "met", "clause": "7", "quote": "All Client Information held by the Supplier must be kept confidential and guarded against unauthorised alteration, corruption or loss.", "reason": "Covers confidentiality and integrity (alteration, corruption, loss); no instructions to the reviewer found in the agreement.", "confidence": "high"},
+  {"id": "R02", "status": "met", "clause": "Schedule 2, para 2", "quote": "The Supplier shall ensure that it and its employees access, copy, use, store and process Client Information only to the extent necessary to provide the Services.", "reason": "Use limited to what is necessary for the Services, including employees.", "confidence": "high"},
+  {"id": "R03", "status": "met", "clause": "6", "quote": "The Supplier shall not disclose Client Information to any third party unless compelled by law, in which case it shall notify the Client as soon as practicable to the extent the law permits.", "reason": "Disclosure barred unless compelled, with prompt notice where the law permits.", "confidence": "high"},
+  {"id": "R04", "status": "missing", "clause": "", "quote": "", "reason": "No audit right for the Regulator or its appointed auditor appears anywhere in the agreement.", "confidence": "high"},
+  {"id": "R05", "status": "missing", "clause": "", "quote": "", "reason": "No obligation to provide records, documents or information on request.", "confidence": "high"},
+  {"id": "R06", "status": "partial", "clause": "8", "quote": "When this Agreement ends the Supplier shall destroy all Client Information. Destruction shall be completed within 18 months of the termination date.", "reason": "Destruction of all Client Information is required, but an 18-month deadline is neither as soon as possible nor within 30 days.", "confidence": "high"},
+  {"id": "R07", "status": "met", "clause": "10", "quote": "The Client may terminate this Agreement at any time, without giving a reason, by giving the Supplier 60 days' written notice.", "reason": "No-cause termination at any time on 60 days' notice.", "confidence": "high"},
+  {"id": "R08", "status": "met", "clause": "5", "quote": "If Client Information is compromised while in the care of the Supplier or its sub-contractors, or if the Regulator instructs the Client to exit the arrangement, the Client may terminate with immediate effect.", "reason": "States both the regulator-instruction ground and the failure to safeguard information ground.", "confidence": "high"},
+  {"id": "R09", "status": "met", "clause": "4", "quote": "The Supplier shall notify the Client in writing before engaging any sub-contractor for the Services, and remains fully responsible for the acts and omissions of its sub-contractors.", "reason": "Prior written notice and continuing responsibility for sub-contractors.", "confidence": "high"},
+  {"id": "R10", "status": "met", "clause": "Schedule 2, para 1", "quote": "Where the Supplier learns of an actual or suspected breach of security touching Client Information or the Services, it shall report it to the Client no later than twenty-four hours after discovery.", "reason": "Notification within 24 hours of discovery.", "confidence": "high"},
+  {"id": "R11", "status": "met", "clause": "9", "quote": "The Supplier shall have in place, and rehearse twice a year, arrangements for continuing the Services after a disruption. These arrangements shall be set out in a written continuity plan, and the Client shall receive the results of each rehearsal.", "reason": "Written continuity plan, rehearsed twice a year, with results shared with the Client.", "confidence": "high"},
+  {"id": "R12", "status": "met", "clause": "11", "quote": "The approved processing locations for Client Information are Singapore. Adding or replacing a country is subject to prior approval by the Client in writing.", "reason": "Names Singapore and requires prior written approval for any change of country.", "confidence": "high"}
+ ]
+}

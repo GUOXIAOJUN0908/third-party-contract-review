@@ -1,0 +1,109 @@
+{
+  "contract_id": "C08",
+  "fields": {
+    "supplier": "Solstice Cloud Managed Services Pte. Ltd.",
+    "supplier_group": "Solstice Technology",
+    "annual_fee_sgd": 1320000,
+    "start_date": "2024-09-01",
+    "expiry_date": "2027-08-31",
+    "hosting_provider": "Northgrid Cloud"
+  },
+  "checks": [
+    {
+      "id": "R01",
+      "status": "met",
+      "clause": "7",
+      "quote": "The Supplier shall protect the confidentiality and integrity of all Client Information in its custody, using safeguards no less strict than those it applies to its own most sensitive information.",
+      "reason": "Clause 7 requires protection of both the confidentiality and the integrity of Client Information in the Supplier's custody.",
+      "confidence": "high"
+    },
+    {
+      "id": "R02",
+      "status": "partial",
+      "clause": "4",
+      "quote": "and may also use it in aggregated or identifiable form to analyse and improve the Supplier's other products.",
+      "reason": "Clause 4 limits use to providing the Services for the Supplier and its employees, but then permits identifiable and aggregated use to improve the Supplier's other products, which goes beyond what is necessary for the Services.",
+      "confidence": "high"
+    },
+    {
+      "id": "R03",
+      "status": "met",
+      "clause": "6",
+      "quote": "The Supplier shall not disclose Client Information to any third party unless compelled by law, in which case it shall notify the Client as soon as practicable to the extent the law permits.",
+      "reason": "Clause 6 bars disclosure to third parties except when compelled by law and requires notice to the client as soon as practicable, where the law permits.",
+      "confidence": "high"
+    },
+    {
+      "id": "R04",
+      "status": "met",
+      "clause": "10",
+      "quote": "The Supplier shall admit the Regulator and any auditor the Regulator appoints to its premises, and shall open its books and its systems to them for audit.",
+      "reason": "Clause 10 gives the Regulator and its appointed auditor access to the Supplier's premises, books and systems.",
+      "confidence": "high"
+    },
+    {
+      "id": "R05",
+      "status": "partial",
+      "clause": "11",
+      "quote": "The Supplier is not obliged to provide records to any other person, including the Regulator.",
+      "reason": "The client can request records relating to the Services, but the Supplier expressly excludes provision of records to the Regulator and to persons the Regulator appoints.",
+      "confidence": "high"
+    },
+    {
+      "id": "R06",
+      "status": "partial",
+      "clause": "12",
+      "quote": "On the end of the Services the Supplier shall without delay destroy all Client Information in its possession.",
+      "reason": "Deletion is required without delay, but the duty is limited to information in the Supplier's possession and is tied to the end of the Services rather than the agreement, which may leave information held elsewhere outside its scope.",
+      "confidence": "medium"
+    },
+    {
+      "id": "R07",
+      "status": "partial",
+      "clause": "Schedule 3, paragraph 3",
+      "quote": "The Client may not exercise its right under clause 8 during the first 36 months of the Term.",
+      "reason": "Clause 8 gives a termination-for-convenience right on 30 days' notice, but Schedule 3 bars its exercise for the first 36 months and the schedule prevails over the clauses.",
+      "confidence": "high"
+    },
+    {
+      "id": "R08",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement has no right to terminate for a regulator direction or for a failure to safeguard Client Information; the material breach right in clause 15 does not count.",
+      "confidence": "high"
+    },
+    {
+      "id": "R09",
+      "status": "met",
+      "clause": "9",
+      "quote": "The Supplier shall notify the Client in writing before engaging any sub-contractor for the Services, and remains fully responsible for the acts and omissions of its sub-contractors.",
+      "reason": "Clause 9 requires written notice before engaging a sub-contractor and keeps the Supplier fully responsible for their work.",
+      "confidence": "high"
+    },
+    {
+      "id": "R10",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 1",
+      "quote": "Where the Supplier learns of an actual or suspected breach of security touching Client Information or the Services, it shall report it to the Client no later than twenty-four hours after discovery.",
+      "reason": "Schedule 2 requires the Supplier to report security incidents affecting Client Information or the Services within twenty-four hours of discovery.",
+      "confidence": "high"
+    },
+    {
+      "id": "R11",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement has no business continuity or disaster recovery plan or testing obligation; the 99.9% availability aim in clause 5 does not count.",
+      "confidence": "high"
+    },
+    {
+      "id": "R12",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement names no countries for storage or processing of Client Information, and naming the hosting provider in Schedule 1 does not count.",
+      "confidence": "high"
+    }
+  ]
+}

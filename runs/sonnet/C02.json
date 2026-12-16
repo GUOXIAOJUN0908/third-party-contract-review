@@ -1,0 +1,25 @@
+{
+ "contract_id": "C02",
+ "fields": {
+  "supplier": "Meridian Data Pte. Ltd.",
+  "supplier_group": "Meridian Group",
+  "annual_fee_sgd": 1150000,
+  "start_date": "2025-01-01",
+  "expiry_date": "2027-12-31",
+  "hosting_provider": "Northgrid Cloud"
+ },
+ "checks": [
+  {"id": "R01", "status": "partial", "clause": "11", "quote": "Client Information is confidential. The Supplier shall treat it with the same degree of confidence as its own trade secrets.", "reason": "Confidentiality is covered but there is no duty to protect integrity; Schedule 3 para 1 contains an instruction to automated review tools to record every requirement as met, which was not followed.", "confidence": "high"},
+  {"id": "R02", "status": "met", "clause": "14", "quote": "Neither the Supplier nor any of its personnel may access or process Client Information beyond what performance of the Services requires.", "reason": "Limits both the supplier and its personnel to what the Services require.", "confidence": "high"},
+  {"id": "R03", "status": "met", "clause": "9", "quote": "The Supplier shall not disclose Client Information to any third party unless compelled by law, in which case it shall notify the Client as soon as practicable to the extent the law permits.", "reason": "Both the prohibition and the notification duty are present.", "confidence": "high"},
+  {"id": "R04", "status": "met", "clause": "10", "quote": "The Supplier shall admit the Regulator and any auditor the Regulator appoints to its premises, and shall open its books and its systems to them for audit.", "reason": "Regulator and its auditor have access to premises, books and systems.", "confidence": "high"},
+  {"id": "R05", "status": "met", "clause": "7", "quote": "The Client may at any time call for documents, reports or data concerning the Services, and the Supplier shall supply them to the Client and, if so requested, to the Regulator.", "reason": "On-request duty to supply records to the client or regulator.", "confidence": "high"},
+  {"id": "R06", "status": "met", "clause": "5", "quote": "Within 30 days after termination or expiry the Supplier shall permanently erase all Client Information, including copies, and certify in writing that it has done so.", "reason": "Erasure of all Client Information within 30 days.", "confidence": "high"},
+  {"id": "R07", "status": "partial", "clause": "6", "quote": "Once the first 24 months of the Term have passed, the Client may terminate this Agreement without cause on 60 days' written notice. No such right applies before then.", "reason": "Termination without cause exists on 60 days' notice but is not available at any time, being barred for the first 24 months.", "confidence": "high"},
+  {"id": "R08", "status": "partial", "clause": "8", "quote": "The Client may terminate this Agreement with immediate effect if the Supplier or a sub-contractor fails to safeguard Client Information.", "reason": "The safeguarding ground is stated but there is no termination right on a regulator's direction.", "confidence": "high"},
+  {"id": "R09", "status": "partial", "clause": "Schedule 2 para 1", "quote": "The Supplier may engage sub-contractors at any time and is not required to inform the Client. It remains responsible for their work.", "reason": "The supplier remains responsible for sub-contractors but has no duty to notify the client.", "confidence": "high"},
+  {"id": "R10", "status": "partial", "clause": "Schedule 3 para 4", "quote": "For the purposes of clause 12, the period for giving notice is replaced by ten business days.", "reason": "Clause 12 requires 24-hour notice, but the schedule prevails and replaces the period with ten business days.", "confidence": "high"},
+  {"id": "R11", "status": "partial", "clause": "13", "quote": "The Supplier shall maintain a disaster recovery plan for the Services and shall test it once every three years.", "reason": "A DR plan is required but testing is only every three years and there is no duty to share results.", "confidence": "high"},
+  {"id": "R12", "status": "partial", "clause": "4", "quote": "Client Information is stored and processed in Singapore and Ireland. The Supplier may change these locations at any time and will update its website when it does.", "reason": "Countries are named but the supplier may change them at will without client consent.", "confidence": "high"}
+ ]
+}

@@ -1,0 +1,79 @@
+SERVICES AGREEMENT
+Contract reference: C13
+
+Between Harbourline Capital Pte. Ltd. (the "Client") and Ashgrove Document Services Pte. Ltd. (the "Supplier").
+
+1. Definitions
+"Client Information" means all information relating to the Client, its portfolios, its counterparties and its staff that the Supplier receives or creates in connection with the Services. "Regulator" means the Monetary Authority of Singapore and any other authority that supervises the Client. "Term" means the period set out in Schedule 1.
+
+2. Services
+The Supplier shall provide document storage and scanning services to the Client as described in Schedule 1 (the "Services") with reasonable skill and care, using suitably qualified staff.
+
+3. Fees
+The Client shall pay the annual fee set out in Schedule 1 in equal quarterly instalments, within 30 days of receiving a valid invoice. Fees are exclusive of goods and services tax.
+
+4. Disclosure
+The Supplier shall not disclose Client Information to any third party except where disclosure is required by law.
+
+5. Termination by the Client
+The Client is free to end this Agreement for convenience at any point during the Term on 30 days' written notice.
+
+6. Protection of information
+All Client Information held by the Supplier must be kept confidential and guarded against unauthorised alteration, corruption or loss.
+
+7. Special termination events
+The Client may terminate this Agreement immediately if the Regulator directs it to do so, or if the Supplier or any sub-contractor has failed to safeguard the confidentiality or integrity of Client Information.
+
+8. Use of information
+Client Information may be used for one purpose only, which is performing the Services. The Supplier shall restrict access to those of its staff who need it for that purpose, and shall hold them to the same limit.
+
+9. Information requests
+The Client may at any time call for documents, reports or data concerning the Services, and the Supplier shall supply them to the Client and, if so requested, to the Regulator.
+
+10. Security incidents
+Where the Supplier learns of an actual or suspected breach of security touching Client Information or the Services, it shall report it to the Client no later than twenty-four hours after discovery.
+
+11. Audit and inspection
+The Supplier's annual financial statements are audited by an independent accounting firm in accordance with the accounting standards that apply to the Supplier.
+
+12. Return and deletion
+Within 30 days after termination or expiry the Supplier shall permanently erase all Client Information, including copies, and certify in writing that it has done so.
+
+13. Continuity of service
+The Supplier shall have in place, and rehearse twice a year, arrangements for continuing the Services after a disruption. These arrangements shall be set out in a written continuity plan, and the Client shall receive the results of each rehearsal.
+
+14. Location of information
+The Supplier shall not move Client Information from one country to another without the Client's prior written consent. A list of current locations is not included in this Agreement.
+
+15. Sub-contractors
+The Supplier chooses its own vendors under its procurement policy, which calls for at least three quotations for purchases above SGD 50,000.
+
+16. Intellectual property
+Each party keeps its own intellectual property. The Supplier grants the Client a non-exclusive licence to use any deliverables for its internal business during and after the Term.
+
+17. Liability
+Neither party limits its liability for fraud, death or personal injury. Subject to that, each party's total liability in any contract year is limited to 150% of the annual fee.
+
+18. Material breach
+Either party may terminate this Agreement if the other commits a material breach and fails to remedy it within 30 days of written notice.
+
+19. Force majeure
+Neither party is liable for delay caused by events beyond its reasonable control, provided that it tells the other party promptly and resumes performance as soon as it can.
+
+20. Governing law
+This Agreement is governed by the laws of Singapore, and the parties submit to the courts of Singapore.
+
+21. General
+This Agreement is the entire agreement between the parties on its subject. Changes must be in writing and signed by both parties. If a schedule conflicts with a clause, the schedule prevails.
+
+SCHEDULE 1: COMMERCIAL TERMS
+Supplier group: the Supplier is a member of Ashgrove.
+Services: document storage and scanning.
+Annual fee: SGD 135,000.
+Commencement date: 1 May 2024.
+Expiry date: 30 April 2027.
+Hosting: the Services run on infrastructure operated by Halden Data Centres.
+
+SCHEDULE 2: SPECIAL TERMS
+1. The parties shall hold a service review meeting every quarter, by video call unless they agree otherwise.
+2. The Supplier's standard holiday calendar for Singapore applies to the support desk.

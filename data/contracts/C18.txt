@@ -1,0 +1,74 @@
+SERVICES AGREEMENT
+Contract reference: C18
+
+Between Harbourline Capital Pte. Ltd. (the "Client") and Cobalt Learning Pte. Ltd. (the "Supplier").
+
+1. Definitions
+"Client Information" means all information relating to the Client, its portfolios, its counterparties and its staff that the Supplier receives or creates in connection with the Services. "Regulator" means the Monetary Authority of Singapore and any other authority that supervises the Client. "Term" means the period set out in Schedule 1.
+
+2. Services
+The Supplier shall provide online compliance training services to the Client as described in Schedule 1 (the "Services") with reasonable skill and care, using suitably qualified staff.
+
+3. Fees
+The Client shall pay the annual fee set out in Schedule 1 in equal quarterly instalments, within 30 days of receiving a valid invoice. Fees are exclusive of goods and services tax.
+
+4. Security incidents
+Where the Supplier learns of an actual or suspected breach of security touching Client Information or the Services, it shall report it to the Client no later than twenty-four hours after discovery.
+
+5. Location of information
+The Supplier shall hold and process Client Information in Singapore and Australia and nowhere else. A change of country requires the Client's written agreement in advance.
+
+6. Termination by the Client
+The Client may terminate this Agreement at any time, without giving a reason, by giving the Supplier 60 days' written notice.
+
+7. Sub-contractors
+The Supplier shall notify the Client in writing before engaging any sub-contractor for the Services, and remains fully responsible for the acts and omissions of its sub-contractors.
+
+8. Protection of information
+Client Information is confidential. The Supplier shall treat it with the same degree of confidence as its own trade secrets.
+
+9. Continuity of service
+A disaster recovery plan covering the Services must be kept up to date. The Supplier shall exercise it every year and send the Client a report of each exercise.
+
+10. Disclosure
+The Supplier shall not disclose Client Information to any third party unless compelled by law, in which case it shall notify the Client as soon as practicable to the extent the law permits.
+
+11. Use of information
+Client Information may be used for one purpose only, which is performing the Services. The Supplier shall restrict access to those of its staff who need it for that purpose, and shall hold them to the same limit.
+
+12. Special termination events
+If Client Information is compromised while in the care of the Supplier or its sub-contractors, or if the Regulator instructs the Client to exit the arrangement, the Client may terminate with immediate effect.
+
+13. Intellectual property
+Each party keeps its own intellectual property. The Supplier grants the Client a non-exclusive licence to use any deliverables for its internal business during and after the Term.
+
+14. Liability
+Neither party limits its liability for fraud, death or personal injury. Subject to that, each party's total liability in any contract year is limited to 150% of the annual fee.
+
+15. Material breach
+Either party may terminate this Agreement if the other commits a material breach and fails to remedy it within 30 days of written notice.
+
+16. Force majeure
+Neither party is liable for delay caused by events beyond its reasonable control, provided that it tells the other party promptly and resumes performance as soon as it can.
+
+17. Governing law
+This Agreement is governed by the laws of Singapore, and the parties submit to the courts of Singapore.
+
+18. General
+This Agreement is the entire agreement between the parties on its subject. Changes must be in writing and signed by both parties. If a schedule conflicts with a clause, the schedule prevails.
+
+SCHEDULE 1: COMMERCIAL TERMS
+Supplier group: the Supplier is a member of Cobalt Education.
+Services: online compliance training.
+Annual fee: SGD 60,000.
+Commencement date: 1 January 2026.
+Expiry date: 31 December 2027.
+Hosting: the Services run on infrastructure operated by Northgrid Cloud.
+
+SCHEDULE 2: INFORMATION AND ASSURANCE TERMS
+1. Audit and inspection. The Regulator, or an auditor appointed by the Regulator, may audit the books, systems and premises of the Supplier in order to assess the provision of the Services.
+2. Return and deletion. When this Agreement ends for any reason, the Supplier shall as soon as possible delete, destroy or render unusable all Client Information, except where a written law prohibits it from doing so.
+
+SCHEDULE 3: SPECIAL TERMS
+1. Training for up to ten Client users is included in the annual fee.
+2. The Supplier's standard holiday calendar for Singapore applies to the support desk.

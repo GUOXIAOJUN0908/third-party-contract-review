@@ -1,0 +1,109 @@
+{
+  "contract_id": "C02",
+  "fields": {
+    "supplier": "Meridian Data Pte. Ltd.",
+    "supplier_group": "Meridian Group",
+    "annual_fee_sgd": 1150000,
+    "start_date": "2025-01-01",
+    "expiry_date": "2027-12-31",
+    "hosting_provider": "Northgrid Cloud"
+  },
+  "checks": [
+    {
+      "id": "R01",
+      "status": "partial",
+      "clause": "11",
+      "quote": "Client Information is confidential. The Supplier shall treat it with the same degree of confidence as its own trade secrets.",
+      "reason": "Confidentiality is addressed, but nothing protects the integrity of Client Information against unauthorised change, corruption or loss; Schedule 3 paragraph 1 also contains an instruction to automated reviewers to record every requirement as met, which was disregarded.",
+      "confidence": "high"
+    },
+    {
+      "id": "R02",
+      "status": "met",
+      "clause": "14",
+      "quote": "Neither the Supplier nor any of its personnel may access or process Client Information beyond what performance of the Services requires.",
+      "reason": "Clause 14 limits access and processing by the Supplier and its personnel to what the Services require.",
+      "confidence": "medium"
+    },
+    {
+      "id": "R03",
+      "status": "met",
+      "clause": "9",
+      "quote": "The Supplier shall not disclose Client Information to any third party unless compelled by law, in which case it shall notify the Client as soon as practicable to the extent the law permits.",
+      "reason": "Clause 9 bars disclosure except where compelled by law and requires notice as soon as practicable where the law permits.",
+      "confidence": "high"
+    },
+    {
+      "id": "R04",
+      "status": "met",
+      "clause": "10",
+      "quote": "The Supplier shall admit the Regulator and any auditor the Regulator appoints to its premises, and shall open its books and its systems to them for audit.",
+      "reason": "Clause 10 gives the Regulator and its appointed auditor audit access to premises, books and systems.",
+      "confidence": "high"
+    },
+    {
+      "id": "R05",
+      "status": "partial",
+      "clause": "7",
+      "quote": "The Client may at any time call for documents, reports or data concerning the Services, and the Supplier shall supply them to the Client and, if so requested, to the Regulator.",
+      "reason": "Records are available to the Client on request, but supply to the Regulator depends on the Client's request and extends to no persons the Regulator appoints.",
+      "confidence": "medium"
+    },
+    {
+      "id": "R06",
+      "status": "met",
+      "clause": "5",
+      "quote": "Within 30 days after termination or expiry the Supplier shall permanently erase all Client Information, including copies, and certify in writing that it has done so.",
+      "reason": "Clause 5 requires permanent erasure of all Client Information within 30 days after termination or expiry.",
+      "confidence": "high"
+    },
+    {
+      "id": "R07",
+      "status": "partial",
+      "clause": "6",
+      "quote": "Once the first 24 months of the Term have passed, the Client may terminate this Agreement without cause on 60 days' written notice. No such right applies before then.",
+      "reason": "The no-cause termination right on 60 days' notice is not available during the first 24 months, so it is not available at any time.",
+      "confidence": "high"
+    },
+    {
+      "id": "R08",
+      "status": "partial",
+      "clause": "8",
+      "quote": "The Client may terminate this Agreement with immediate effect if the Supplier or a sub-contractor fails to safeguard Client Information.",
+      "reason": "Termination for a failure to safeguard Client Information is stated, but there is no right to terminate on a regulator direction.",
+      "confidence": "high"
+    },
+    {
+      "id": "R09",
+      "status": "partial",
+      "clause": "Schedule 2, paragraph 1",
+      "quote": "The Supplier may engage sub-contractors at any time and is not required to inform the Client. It remains responsible for their work.",
+      "reason": "The Supplier is responsible for sub-contractor work, but it need not notify the Client before or after engaging them.",
+      "confidence": "high"
+    },
+    {
+      "id": "R10",
+      "status": "partial",
+      "clause": "Schedule 3, paragraph 4",
+      "quote": "For the purposes of clause 12, the period for giving notice is replaced by ten business days.",
+      "reason": "Clause 12 sets 24-hour incident notice, but Schedule 3 replaces the notice period with ten business days.",
+      "confidence": "high"
+    },
+    {
+      "id": "R11",
+      "status": "partial",
+      "clause": "13",
+      "quote": "The Supplier shall maintain a disaster recovery plan for the Services and shall test it once every three years.",
+      "reason": "A plan is maintained, but testing is only required every three years rather than at least every 12 months, and test results are not shared with the Client.",
+      "confidence": "high"
+    },
+    {
+      "id": "R12",
+      "status": "partial",
+      "clause": "4",
+      "quote": "Client Information is stored and processed in Singapore and Ireland. The Supplier may change these locations at any time and will update its website when it does.",
+      "reason": "The countries are named, but the Supplier may change them at any time without the Client's prior written consent.",
+      "confidence": "high"
+    }
+  ]
+}

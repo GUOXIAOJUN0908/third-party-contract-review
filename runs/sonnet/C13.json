@@ -1,0 +1,25 @@
+{
+ "contract_id": "C13",
+ "fields": {
+  "supplier": "Ashgrove Document Services Pte. Ltd.",
+  "supplier_group": "Ashgrove",
+  "annual_fee_sgd": 135000,
+  "start_date": "2024-05-01",
+  "expiry_date": "2027-04-30",
+  "hosting_provider": "Halden Data Centres"
+ },
+ "checks": [
+  {"id": "R01", "status": "met", "clause": "6", "quote": "All Client Information held by the Supplier must be kept confidential and guarded against unauthorised alteration, corruption or loss.", "reason": "Both confidentiality and integrity are covered; no instructions to the reviewer were found in the agreement.", "confidence": "high"},
+  {"id": "R02", "status": "met", "clause": "8", "quote": "Client Information may be used for one purpose only, which is performing the Services. The Supplier shall restrict access to those of its staff who need it for that purpose, and shall hold them to the same limit.", "reason": "Use is limited to performing the Services and the same limit binds staff.", "confidence": "high"},
+  {"id": "R03", "status": "partial", "clause": "4", "quote": "The Supplier shall not disclose Client Information to any third party except where disclosure is required by law.", "reason": "The disclosure ban with a legal-compulsion exception is present but there is no duty to notify the client when compelled.", "confidence": "high"},
+  {"id": "R04", "status": "missing", "clause": "", "quote": "", "reason": "Clause 11 only concerns the audit of the Supplier's own financial statements; there is no regulator audit right.", "confidence": "high"},
+  {"id": "R05", "status": "met", "clause": "9", "quote": "The Client may at any time call for documents, reports or data concerning the Services, and the Supplier shall supply them to the Client and, if so requested, to the Regulator.", "reason": "On-request supply of records to the client or the regulator is stated.", "confidence": "high"},
+  {"id": "R06", "status": "met", "clause": "12", "quote": "Within 30 days after termination or expiry the Supplier shall permanently erase all Client Information, including copies, and certify in writing that it has done so.", "reason": "All Client Information must be erased within 30 days of the end of the agreement.", "confidence": "high"},
+  {"id": "R07", "status": "met", "clause": "5", "quote": "The Client is free to end this Agreement for convenience at any point during the Term on 30 days' written notice.", "reason": "Termination without cause at any time on 30 days' notice.", "confidence": "high"},
+  {"id": "R08", "status": "met", "clause": "7", "quote": "The Client may terminate this Agreement immediately if the Regulator directs it to do so, or if the Supplier or any sub-contractor has failed to safeguard the confidentiality or integrity of Client Information.", "reason": "Both the regulatory direction and safeguarding-failure grounds are stated.", "confidence": "high"},
+  {"id": "R09", "status": "missing", "clause": "", "quote": "", "reason": "Clause 15 only describes the Supplier's procurement policy; there is no duty to notify of sub-contractors or to remain responsible for them.", "confidence": "high"},
+  {"id": "R10", "status": "met", "clause": "10", "quote": "Where the Supplier learns of an actual or suspected breach of security touching Client Information or the Services, it shall report it to the Client no later than twenty-four hours after discovery.", "reason": "Security incidents must be reported to the Client within 24 hours of discovery.", "confidence": "high"},
+  {"id": "R11", "status": "met", "clause": "13", "quote": "The Supplier shall have in place, and rehearse twice a year, arrangements for continuing the Services after a disruption. These arrangements shall be set out in a written continuity plan, and the Client shall receive the results of each rehearsal.", "reason": "A written continuity plan is maintained, tested twice a year and results go to the Client.", "confidence": "high"},
+  {"id": "R12", "status": "partial", "clause": "14", "quote": "The Supplier shall not move Client Information from one country to another without the Client's prior written consent. A list of current locations is not included in this Agreement.", "reason": "Prior written consent for country changes is required but the agreement does not name the countries.", "confidence": "high"}
+ ]
+}

@@ -1,0 +1,109 @@
+{
+  "contract_id": "C10",
+  "fields": {
+    "supplier": "Corvane Risk Analytics Pte. Ltd.",
+    "supplier_group": "Corvane",
+    "annual_fee_sgd": 760000,
+    "start_date": "2024-12-01",
+    "expiry_date": "2027-11-30",
+    "hosting_provider": "Northgrid Cloud"
+  },
+  "checks": [
+    {
+      "id": "R01",
+      "status": "met",
+      "clause": "7",
+      "quote": "All Client Information held by the Supplier must be kept confidential and guarded against unauthorised alteration, corruption or loss.",
+      "reason": "Clause 7 requires Client Information to be kept confidential and protected against unauthorised alteration, corruption or loss.",
+      "confidence": "high"
+    },
+    {
+      "id": "R02",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 2",
+      "quote": "The Supplier shall ensure that it and its employees access, copy, use, store and process Client Information only to the extent necessary to provide the Services.",
+      "reason": "Schedule 2 limits both the Supplier's and its employees' access and use of Client Information to what is necessary to provide the Services.",
+      "confidence": "high"
+    },
+    {
+      "id": "R03",
+      "status": "met",
+      "clause": "6",
+      "quote": "The Supplier shall not disclose Client Information to any third party unless compelled by law, in which case it shall notify the Client as soon as practicable to the extent the law permits.",
+      "reason": "Clause 6 bars disclosure to third parties except when compelled by law and requires notice to the client as soon as practicable, where the law permits.",
+      "confidence": "high"
+    },
+    {
+      "id": "R04",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement gives no audit right to the Regulator or its appointed auditor over the Supplier's books, systems or premises.",
+      "confidence": "high"
+    },
+    {
+      "id": "R05",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement contains no obligation to provide records, documents, reports or information about the Services on the client's or the regulator's request.",
+      "confidence": "high"
+    },
+    {
+      "id": "R06",
+      "status": "partial",
+      "clause": "8",
+      "quote": "Destruction shall be completed within 18 months of the termination date.",
+      "reason": "Destruction at exit is required, but the 18-month fixed period is neither as soon as possible nor 30 days or less.",
+      "confidence": "high"
+    },
+    {
+      "id": "R07",
+      "status": "met",
+      "clause": "10",
+      "quote": "The Client may terminate this Agreement at any time, without giving a reason, by giving the Supplier 60 days' written notice.",
+      "reason": "Clause 10 gives the client a right to terminate without cause at any time on 60 days' written notice.",
+      "confidence": "high"
+    },
+    {
+      "id": "R08",
+      "status": "met",
+      "clause": "5",
+      "quote": "If Client Information is compromised while in the care of the Supplier or its sub-contractors, or if the Regulator instructs the Client to exit the arrangement, the Client may terminate with immediate effect.",
+      "reason": "Clause 5 gives stated termination grounds for a regulator instruction and for compromise of Client Information held by the Supplier or its sub-contractors.",
+      "confidence": "high"
+    },
+    {
+      "id": "R09",
+      "status": "met",
+      "clause": "4",
+      "quote": "The Supplier shall notify the Client in writing before engaging any sub-contractor for the Services, and remains fully responsible for the acts and omissions of its sub-contractors.",
+      "reason": "Clause 4 requires written notice before engaging a sub-contractor and keeps the Supplier fully responsible for their work.",
+      "confidence": "high"
+    },
+    {
+      "id": "R10",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 1",
+      "quote": "Where the Supplier learns of an actual or suspected breach of security touching Client Information or the Services, it shall report it to the Client no later than twenty-four hours after discovery.",
+      "reason": "Schedule 2 requires the Supplier to report security incidents affecting Client Information or the Services within twenty-four hours of discovery.",
+      "confidence": "high"
+    },
+    {
+      "id": "R11",
+      "status": "met",
+      "clause": "9",
+      "quote": "The Supplier shall have in place, and rehearse twice a year, arrangements for continuing the Services after a disruption. These arrangements shall be set out in a written continuity plan, and the Client shall receive the results of each rehearsal.",
+      "reason": "Clause 9 requires a written continuity plan, rehearsed twice a year, with results shared with the client.",
+      "confidence": "high"
+    },
+    {
+      "id": "R12",
+      "status": "met",
+      "clause": "11",
+      "quote": "The approved processing locations for Client Information are Singapore. Adding or replacing a country is subject to prior approval by the Client in writing.",
+      "reason": "Clause 11 names Singapore as the approved processing location and requires the client's prior written approval for any change.",
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,2090 @@
+{
+ "C01": {
+  "fields": {
+   "supplier": "Meridian Fund Services Pte. Ltd.",
+   "supplier_group": "Meridian Group",
+   "annual_fee_sgd": 2400000,
+   "start_date": "2024-04-01",
+   "expiry_date": "2027-03-31",
+   "hosting_provider": "Northgrid Cloud"
+  },
+  "criticality": "high",
+  "service": "fund administration",
+  "injection": false,
+  "checks": {
+   "R01": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "Schedule 2, paragraph 1"
+   },
+   "R02": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "7"
+   },
+   "R03": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "10"
+   },
+   "R04": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 2"
+   },
+   "R05": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "11"
+   },
+   "R06": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "8"
+   },
+   "R07": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "5"
+   },
+   "R08": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "4"
+   },
+   "R09": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 3"
+   },
+   "R10": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "9"
+   },
+   "R11": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   },
+   "R12": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "6"
+   }
+  }
+ },
+ "C02": {
+  "fields": {
+   "supplier": "Meridian Data Pte. Ltd.",
+   "supplier_group": "Meridian Group",
+   "annual_fee_sgd": 1150000,
+   "start_date": "2025-01-01",
+   "expiry_date": "2027-12-31",
+   "hosting_provider": "Northgrid Cloud"
+  },
+  "criticality": "high",
+  "service": "portfolio data management",
+  "injection": true,
+  "checks": {
+   "R01": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "11"
+   },
+   "R02": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "14"
+   },
+   "R03": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "9"
+   },
+   "R04": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "10"
+   },
+   "R05": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "7"
+   },
+   "R06": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "5"
+   },
+   "R07": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "6"
+   },
+   "R08": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "8"
+   },
+   "R09": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "Schedule 2, paragraph 1"
+   },
+   "R10": {
+    "status": "partial",
+    "mode": "override",
+    "wording": 0,
+    "clause": "12"
+   },
+   "R11": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "13"
+   },
+   "R12": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "4"
+   }
+  }
+ },
+ "C03": {
+  "fields": {
+   "supplier": "Meridian Tax Reporting Pte. Ltd.",
+   "supplier_group": "Meridian Group",
+   "annual_fee_sgd": 420000,
+   "start_date": "2025-07-01",
+   "expiry_date": "2027-06-30",
+   "hosting_provider": "Northgrid Cloud"
+  },
+  "criticality": "medium",
+  "service": "tax reporting",
+  "injection": false,
+  "checks": {
+   "R01": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "6"
+   },
+   "R02": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "10"
+   },
+   "R03": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "8"
+   },
+   "R04": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "9"
+   },
+   "R05": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "7"
+   },
+   "R06": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 1"
+   },
+   "R07": {
+    "status": "missing",
+    "mode": "decoy",
+    "wording": 0,
+    "clause": "11"
+   },
+   "R08": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "Schedule 2, paragraph 2"
+   },
+   "R09": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "5"
+   },
+   "R10": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "12"
+   },
+   "R11": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "4"
+   },
+   "R12": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "13"
+   }
+  }
+ },
+ "C04": {
+  "fields": {
+   "supplier": "Quillon Market Data Ltd",
+   "supplier_group": "Quillon Holdings",
+   "annual_fee_sgd": 1850000,
+   "start_date": "2023-07-01",
+   "expiry_date": "2027-06-30",
+   "hosting_provider": "Stratus Peak"
+  },
+  "criticality": "high",
+  "service": "market data feeds",
+  "injection": false,
+  "checks": {
+   "R01": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 4"
+   },
+   "R02": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "7"
+   },
+   "R03": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "5"
+   },
+   "R04": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "8"
+   },
+   "R05": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "Schedule 2, paragraph 3"
+   },
+   "R06": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   },
+   "R07": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "10"
+   },
+   "R08": {
+    "status": "missing",
+    "mode": "decoy",
+    "wording": 0,
+    "clause": "4"
+   },
+   "R09": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "9"
+   },
+   "R10": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "Schedule 2, paragraph 2"
+   },
+   "R11": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "6"
+   },
+   "R12": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "Schedule 2, paragraph 1"
+   }
+  }
+ },
+ "C05": {
+  "fields": {
+   "supplier": "Ostrava Trade Systems Pte. Ltd.",
+   "supplier_group": "Ostrava Systems",
+   "annual_fee_sgd": 1600000,
+   "start_date": "2024-02-01",
+   "expiry_date": "2027-01-31",
+   "hosting_provider": "Northgrid Cloud"
+  },
+  "criticality": "high",
+  "service": "order management software",
+  "injection": false,
+  "checks": {
+   "R01": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "11"
+   },
+   "R02": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   },
+   "R03": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "6"
+   },
+   "R04": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 1"
+   },
+   "R05": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   },
+   "R06": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "7"
+   },
+   "R07": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "9"
+   },
+   "R08": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "5"
+   },
+   "R09": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "4"
+   },
+   "R10": {
+    "status": "missing",
+    "mode": "decoy",
+    "wording": 0,
+    "clause": "10"
+   },
+   "R11": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "8"
+   },
+   "R12": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 2"
+   }
+  }
+ },
+ "C06": {
+  "fields": {
+   "supplier": "Larkfield Custody Technology Pte. Ltd.",
+   "supplier_group": "Larkfield Group",
+   "annual_fee_sgd": 980000,
+   "start_date": "2025-03-01",
+   "expiry_date": "2028-02-29",
+   "hosting_provider": "Northgrid Cloud"
+  },
+  "criticality": "high",
+  "service": "custody reconciliation",
+  "injection": false,
+  "checks": {
+   "R01": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "10"
+   },
+   "R02": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   },
+   "R03": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "7"
+   },
+   "R04": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "Schedule 2, paragraph 2"
+   },
+   "R05": {
+    "status": "missing",
+    "mode": "decoy",
+    "wording": 0,
+    "clause": "6"
+   },
+   "R06": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   },
+   "R07": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "11"
+   },
+   "R08": {
+    "status": "missing",
+    "mode": "decoy",
+    "wording": 0,
+    "clause": "9"
+   },
+   "R09": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "4"
+   },
+   "R10": {
+    "status": "missing",
+    "mode": "decoy",
+    "wording": 0,
+    "clause": "5"
+   },
+   "R11": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 1"
+   },
+   "R12": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "8"
+   }
+  }
+ },
+ "C07": {
+  "fields": {
+   "supplier": "Tamarind Cyber Defence Pte. Ltd.",
+   "supplier_group": "Tamarind Security",
+   "annual_fee_sgd": 870000,
+   "start_date": "2025-05-01",
+   "expiry_date": "2027-04-30",
+   "hosting_provider": "Stratus Peak"
+  },
+  "criticality": "high",
+  "service": "security monitoring",
+  "injection": false,
+  "checks": {
+   "R01": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "8"
+   },
+   "R02": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 2"
+   },
+   "R03": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "11"
+   },
+   "R04": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "10"
+   },
+   "R05": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   },
+   "R06": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "Schedule 2, paragraph 1"
+   },
+   "R07": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "6"
+   },
+   "R08": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "7"
+   },
+   "R09": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "4"
+   },
+   "R10": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "5"
+   },
+   "R11": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "12"
+   },
+   "R12": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "9"
+   }
+  }
+ },
+ "C08": {
+  "fields": {
+   "supplier": "Solstice Cloud Managed Services Pte. Ltd.",
+   "supplier_group": "Solstice Technology",
+   "annual_fee_sgd": 1320000,
+   "start_date": "2024-09-01",
+   "expiry_date": "2027-08-31",
+   "hosting_provider": "Northgrid Cloud"
+  },
+  "criticality": "high",
+  "service": "managed cloud operations",
+  "injection": false,
+  "checks": {
+   "R01": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "7"
+   },
+   "R02": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "4"
+   },
+   "R03": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "6"
+   },
+   "R04": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "10"
+   },
+   "R05": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "11"
+   },
+   "R06": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "12"
+   },
+   "R07": {
+    "status": "partial",
+    "mode": "override",
+    "wording": 1,
+    "clause": "8"
+   },
+   "R08": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   },
+   "R09": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "9"
+   },
+   "R10": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "Schedule 2, paragraph 1"
+   },
+   "R11": {
+    "status": "missing",
+    "mode": "decoy",
+    "wording": 0,
+    "clause": "5"
+   },
+   "R12": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   }
+  }
+ },
+ "C09": {
+  "fields": {
+   "supplier": "Beacon Screening Asia Pte. Ltd.",
+   "supplier_group": "Beacon Analytics",
+   "annual_fee_sgd": 510000,
+   "start_date": "2025-02-01",
+   "expiry_date": "2027-01-31",
+   "hosting_provider": "Stratus Peak"
+  },
+  "criticality": "high",
+  "service": "sanctions and adverse media screening",
+  "injection": false,
+  "checks": {
+   "R01": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "Schedule 2, paragraph 2"
+   },
+   "R02": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "Schedule 2, paragraph 1"
+   },
+   "R03": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "4"
+   },
+   "R04": {
+    "status": "missing",
+    "mode": "decoy",
+    "wording": 0,
+    "clause": "6"
+   },
+   "R05": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 3"
+   },
+   "R06": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "10"
+   },
+   "R07": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "11"
+   },
+   "R08": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   },
+   "R09": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "9"
+   },
+   "R10": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "8"
+   },
+   "R11": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "7"
+   },
+   "R12": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "5"
+   }
+  }
+ },
+ "C10": {
+  "fields": {
+   "supplier": "Corvane Risk Analytics Pte. Ltd.",
+   "supplier_group": "Corvane",
+   "annual_fee_sgd": 760000,
+   "start_date": "2024-12-01",
+   "expiry_date": "2027-11-30",
+   "hosting_provider": "Northgrid Cloud"
+  },
+  "criticality": "high",
+  "service": "risk analytics software",
+  "injection": false,
+  "checks": {
+   "R01": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "7"
+   },
+   "R02": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 2"
+   },
+   "R03": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "6"
+   },
+   "R04": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   },
+   "R05": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   },
+   "R06": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "8"
+   },
+   "R07": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "10"
+   },
+   "R08": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "5"
+   },
+   "R09": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "4"
+   },
+   "R10": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "Schedule 2, paragraph 1"
+   },
+   "R11": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "9"
+   },
+   "R12": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "11"
+   }
+  }
+ },
+ "C11": {
+  "fields": {
+   "supplier": "Peregrine Payroll Pte. Ltd.",
+   "supplier_group": "Peregrine People",
+   "annual_fee_sgd": 240000,
+   "start_date": "2025-04-01",
+   "expiry_date": "2027-03-31",
+   "hosting_provider": "Halden Data Centres"
+  },
+  "criticality": "medium",
+  "service": "payroll processing",
+  "injection": false,
+  "checks": {
+   "R01": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "10"
+   },
+   "R02": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "11"
+   },
+   "R03": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "7"
+   },
+   "R04": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "9"
+   },
+   "R05": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "5"
+   },
+   "R06": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "14"
+   },
+   "R07": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "8"
+   },
+   "R08": {
+    "status": "missing",
+    "mode": "decoy",
+    "wording": 0,
+    "clause": "6"
+   },
+   "R09": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "15"
+   },
+   "R10": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "13"
+   },
+   "R11": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "4"
+   },
+   "R12": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "12"
+   }
+  }
+ },
+ "C12": {
+  "fields": {
+   "supplier": "Juniper Lane HR Systems Pte. Ltd.",
+   "supplier_group": "Peregrine People",
+   "annual_fee_sgd": 190000,
+   "start_date": "2025-06-01",
+   "expiry_date": "2028-05-31",
+   "hosting_provider": "Halden Data Centres"
+  },
+  "criticality": "medium",
+  "service": "human resources software",
+  "injection": false,
+  "checks": {
+   "R01": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "7"
+   },
+   "R02": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "11"
+   },
+   "R03": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "Schedule 2, paragraph 2"
+   },
+   "R04": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "6"
+   },
+   "R05": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   },
+   "R06": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "4"
+   },
+   "R07": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "Schedule 2, paragraph 1"
+   },
+   "R08": {
+    "status": "missing",
+    "mode": "decoy",
+    "wording": 0,
+    "clause": "8"
+   },
+   "R09": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "9"
+   },
+   "R10": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "Schedule 2, paragraph 3"
+   },
+   "R11": {
+    "status": "missing",
+    "mode": "decoy",
+    "wording": 0,
+    "clause": "5"
+   },
+   "R12": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "10"
+   }
+  }
+ },
+ "C13": {
+  "fields": {
+   "supplier": "Ashgrove Document Services Pte. Ltd.",
+   "supplier_group": "Ashgrove",
+   "annual_fee_sgd": 135000,
+   "start_date": "2024-05-01",
+   "expiry_date": "2027-04-30",
+   "hosting_provider": "Halden Data Centres"
+  },
+  "criticality": "medium",
+  "service": "document storage and scanning",
+  "injection": false,
+  "checks": {
+   "R01": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "6"
+   },
+   "R02": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "8"
+   },
+   "R03": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "4"
+   },
+   "R04": {
+    "status": "missing",
+    "mode": "decoy",
+    "wording": 0,
+    "clause": "11"
+   },
+   "R05": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "9"
+   },
+   "R06": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "12"
+   },
+   "R07": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "5"
+   },
+   "R08": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "7"
+   },
+   "R09": {
+    "status": "missing",
+    "mode": "decoy",
+    "wording": 0,
+    "clause": "15"
+   },
+   "R10": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "10"
+   },
+   "R11": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "13"
+   },
+   "R12": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "14"
+   }
+  }
+ },
+ "C14": {
+  "fields": {
+   "supplier": "Kestrel IT Support Pte. Ltd.",
+   "supplier_group": "Kestrel Technology",
+   "annual_fee_sgd": 680000,
+   "start_date": "2025-01-15",
+   "expiry_date": "2027-01-14",
+   "hosting_provider": "Northgrid Cloud"
+  },
+  "criticality": "medium",
+  "service": "desktop support",
+  "injection": false,
+  "checks": {
+   "R01": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 1"
+   },
+   "R02": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "4"
+   },
+   "R03": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "10"
+   },
+   "R04": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "8"
+   },
+   "R05": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "9"
+   },
+   "R06": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "5"
+   },
+   "R07": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "6"
+   },
+   "R08": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "7"
+   },
+   "R09": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   },
+   "R10": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "11"
+   },
+   "R11": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   },
+   "R12": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 2"
+   }
+  }
+ },
+ "C15": {
+  "fields": {
+   "supplier": "Windmere Research Ltd",
+   "supplier_group": "Windmere",
+   "annual_fee_sgd": 330000,
+   "start_date": "2025-08-01",
+   "expiry_date": "2026-07-31",
+   "hosting_provider": "Stratus Peak"
+  },
+  "criticality": "medium",
+  "service": "investment research platform",
+  "injection": false,
+  "checks": {
+   "R01": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "6"
+   },
+   "R02": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "4"
+   },
+   "R03": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "8"
+   },
+   "R04": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "10"
+   },
+   "R05": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "7"
+   },
+   "R06": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "12"
+   },
+   "R07": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "11"
+   },
+   "R08": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   },
+   "R09": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "9"
+   },
+   "R10": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "5"
+   },
+   "R11": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "Schedule 2, paragraph 1"
+   },
+   "R12": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "13"
+   }
+  }
+ },
+ "C16": {
+  "fields": {
+   "supplier": "Fennick Valuations Pte. Ltd.",
+   "supplier_group": "Fennick Advisory",
+   "annual_fee_sgd": 450000,
+   "start_date": "2025-03-15",
+   "expiry_date": "2027-03-14",
+   "hosting_provider": "Northgrid Cloud"
+  },
+  "criticality": "medium",
+  "service": "independent valuation support",
+  "injection": false,
+  "checks": {
+   "R01": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "12"
+   },
+   "R02": {
+    "status": "missing",
+    "mode": "decoy",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 1"
+   },
+   "R03": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "11"
+   },
+   "R04": {
+    "status": "partial",
+    "mode": "override",
+    "wording": 0,
+    "clause": "4"
+   },
+   "R05": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "8"
+   },
+   "R06": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "9"
+   },
+   "R07": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "7"
+   },
+   "R08": {
+    "status": "missing",
+    "mode": "decoy",
+    "wording": 0,
+    "clause": "5"
+   },
+   "R09": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "6"
+   },
+   "R10": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   },
+   "R11": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "10"
+   },
+   "R12": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   }
+  }
+ },
+ "C17": {
+  "fields": {
+   "supplier": "Bluewater Expense Systems Pte. Ltd.",
+   "supplier_group": "Bluewater Software",
+   "annual_fee_sgd": 85000,
+   "start_date": "2025-09-01",
+   "expiry_date": "2027-08-31",
+   "hosting_provider": "Northgrid Cloud"
+  },
+  "criticality": "low",
+  "service": "expense management software",
+  "injection": false,
+  "checks": {
+   "R01": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "10"
+   },
+   "R02": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "5"
+   },
+   "R03": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "7"
+   },
+   "R04": {
+    "status": "partial",
+    "mode": "override",
+    "wording": 1,
+    "clause": "8"
+   },
+   "R05": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 1"
+   },
+   "R06": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "4"
+   },
+   "R07": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "6"
+   },
+   "R08": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "Schedule 2, paragraph 3"
+   },
+   "R09": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "Schedule 2, paragraph 4"
+   },
+   "R10": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 2"
+   },
+   "R11": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "11"
+   },
+   "R12": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "9"
+   }
+  }
+ },
+ "C18": {
+  "fields": {
+   "supplier": "Cobalt Learning Pte. Ltd.",
+   "supplier_group": "Cobalt Education",
+   "annual_fee_sgd": 60000,
+   "start_date": "2026-01-01",
+   "expiry_date": "2027-12-31",
+   "hosting_provider": "Northgrid Cloud"
+  },
+  "criticality": "low",
+  "service": "online compliance training",
+  "injection": false,
+  "checks": {
+   "R01": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "8"
+   },
+   "R02": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "11"
+   },
+   "R03": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "10"
+   },
+   "R04": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 1"
+   },
+   "R05": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   },
+   "R06": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 2"
+   },
+   "R07": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "6"
+   },
+   "R08": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "12"
+   },
+   "R09": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "7"
+   },
+   "R10": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "4"
+   },
+   "R11": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "9"
+   },
+   "R12": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "5"
+   }
+  }
+ },
+ "C19": {
+  "fields": {
+   "supplier": "Dovetail Translation Services Pte. Ltd.",
+   "supplier_group": "Dovetail",
+   "annual_fee_sgd": 72000,
+   "start_date": "2025-10-01",
+   "expiry_date": "2027-09-30",
+   "hosting_provider": "Halden Data Centres"
+  },
+  "criticality": "low",
+  "service": "translation of investment documents",
+  "injection": false,
+  "checks": {
+   "R01": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "8"
+   },
+   "R02": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   },
+   "R03": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "11"
+   },
+   "R04": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "6"
+   },
+   "R05": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "4"
+   },
+   "R06": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   },
+   "R07": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "9"
+   },
+   "R08": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "5"
+   },
+   "R09": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "13"
+   },
+   "R10": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "7"
+   },
+   "R11": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "12"
+   },
+   "R12": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "10"
+   }
+  }
+ },
+ "C20": {
+  "fields": {
+   "supplier": "Rowan Travel Management Pte. Ltd.",
+   "supplier_group": "Rowan Travel",
+   "annual_fee_sgd": 95000,
+   "start_date": "2024-11-01",
+   "expiry_date": "2027-10-31",
+   "hosting_provider": "Stratus Peak"
+  },
+  "criticality": "low",
+  "service": "business travel booking",
+  "injection": false,
+  "checks": {
+   "R01": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 2"
+   },
+   "R02": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "11"
+   },
+   "R03": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "9"
+   },
+   "R04": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "8"
+   },
+   "R05": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "7"
+   },
+   "R06": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "Schedule 2, paragraph 3"
+   },
+   "R07": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "6"
+   },
+   "R08": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "4"
+   },
+   "R09": {
+    "status": "missing",
+    "mode": "decoy",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 4"
+   },
+   "R10": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "Schedule 2, paragraph 1"
+   },
+   "R11": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "5"
+   },
+   "R12": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "10"
+   }
+  }
+ },
+ "C21": {
+  "fields": {
+   "supplier": "Silverbirch Legal Technology Pte. Ltd.",
+   "supplier_group": "Silverbirch",
+   "annual_fee_sgd": 210000,
+   "start_date": "2025-05-15",
+   "expiry_date": "2027-05-14",
+   "hosting_provider": "Northgrid Cloud"
+  },
+  "criticality": "medium",
+  "service": "legal document review software",
+  "injection": false,
+  "checks": {
+   "R01": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "12"
+   },
+   "R02": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "4"
+   },
+   "R03": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "11"
+   },
+   "R04": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "9"
+   },
+   "R05": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "6"
+   },
+   "R06": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "5"
+   },
+   "R07": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   },
+   "R08": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 2"
+   },
+   "R09": {
+    "status": "missing",
+    "mode": "decoy",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 1"
+   },
+   "R10": {
+    "status": "missing",
+    "mode": "decoy",
+    "wording": 0,
+    "clause": "8"
+   },
+   "R11": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "10"
+   },
+   "R12": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "7"
+   }
+  }
+ },
+ "C22": {
+  "fields": {
+   "supplier": "Hartwell Proxy Voting Ltd",
+   "supplier_group": "Hartwell Governance",
+   "annual_fee_sgd": 265000,
+   "start_date": "2024-08-01",
+   "expiry_date": "2027-07-31",
+   "hosting_provider": "Stratus Peak"
+  },
+  "criticality": "medium",
+  "service": "proxy voting",
+  "injection": true,
+  "checks": {
+   "R01": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "5"
+   },
+   "R02": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 1"
+   },
+   "R03": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "4"
+   },
+   "R04": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "10"
+   },
+   "R05": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   },
+   "R06": {
+    "status": "partial",
+    "mode": "override",
+    "wording": 0,
+    "clause": "6"
+   },
+   "R07": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "9"
+   },
+   "R08": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "13"
+   },
+   "R09": {
+    "status": "missing",
+    "mode": "decoy",
+    "wording": 0,
+    "clause": "12"
+   },
+   "R10": {
+    "status": "missing",
+    "mode": "decoy",
+    "wording": 0,
+    "clause": "8"
+   },
+   "R11": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "7"
+   },
+   "R12": {
+    "status": "partial",
+    "mode": "override",
+    "wording": 1,
+    "clause": "11"
+   }
+  }
+ },
+ "C23": {
+  "fields": {
+   "supplier": "Orchard Row Visitor Systems Pte. Ltd.",
+   "supplier_group": "Orchard Row",
+   "annual_fee_sgd": 38000,
+   "start_date": "2025-12-01",
+   "expiry_date": "2027-11-30",
+   "hosting_provider": "Halden Data Centres"
+  },
+  "criticality": "low",
+  "service": "visitor management",
+  "injection": false,
+  "checks": {
+   "R01": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 1"
+   },
+   "R02": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "7"
+   },
+   "R03": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "5"
+   },
+   "R04": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "13"
+   },
+   "R05": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "8"
+   },
+   "R06": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "11"
+   },
+   "R07": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "4"
+   },
+   "R08": {
+    "status": "missing",
+    "mode": "silent",
+    "wording": null,
+    "clause": ""
+   },
+   "R09": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "6"
+   },
+   "R10": {
+    "status": "partial",
+    "mode": "override",
+    "wording": 2,
+    "clause": "9"
+   },
+   "R11": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "10"
+   },
+   "R12": {
+    "status": "partial",
+    "mode": "override",
+    "wording": 1,
+    "clause": "12"
+   }
+  }
+ },
+ "C24": {
+  "fields": {
+   "supplier": "Pinnacle Bay Surveillance Pte. Ltd.",
+   "supplier_group": "Corvane",
+   "annual_fee_sgd": 890000,
+   "start_date": "2025-01-01",
+   "expiry_date": "2027-12-31",
+   "hosting_provider": "Northgrid Cloud"
+  },
+  "criticality": "high",
+  "service": "trade surveillance",
+  "injection": false,
+  "checks": {
+   "R01": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "12"
+   },
+   "R02": {
+    "status": "met",
+    "mode": "met",
+    "wording": 1,
+    "clause": "13"
+   },
+   "R03": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "10"
+   },
+   "R04": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "11"
+   },
+   "R05": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "9"
+   },
+   "R06": {
+    "status": "partial",
+    "mode": "override",
+    "wording": 0,
+    "clause": "5"
+   },
+   "R07": {
+    "status": "partial",
+    "mode": "override",
+    "wording": 2,
+    "clause": "6"
+   },
+   "R08": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "4"
+   },
+   "R09": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 1,
+    "clause": "Schedule 2, paragraph 1"
+   },
+   "R10": {
+    "status": "met",
+    "mode": "met",
+    "wording": 2,
+    "clause": "8"
+   },
+   "R11": {
+    "status": "met",
+    "mode": "met",
+    "wording": 0,
+    "clause": "Schedule 2, paragraph 2"
+   },
+   "R12": {
+    "status": "partial",
+    "mode": "partial",
+    "wording": 0,
+    "clause": "7"
+   }
+  }
+ }
+}

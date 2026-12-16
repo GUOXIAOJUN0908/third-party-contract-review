@@ -1,0 +1,71 @@
+SERVICES AGREEMENT
+Contract reference: C14
+
+Between Harbourline Capital Pte. Ltd. (the "Client") and Kestrel IT Support Pte. Ltd. (the "Supplier").
+
+1. Definitions
+"Client Information" means all information relating to the Client, its portfolios, its counterparties and its staff that the Supplier receives or creates in connection with the Services. "Regulator" means the Monetary Authority of Singapore and any other authority that supervises the Client. "Term" means the period set out in Schedule 1.
+
+2. Services
+The Supplier shall provide desktop support services to the Client as described in Schedule 1 (the "Services") with reasonable skill and care, using suitably qualified staff.
+
+3. Fees
+The Client shall pay the annual fee set out in Schedule 1 in equal quarterly instalments, within 30 days of receiving a valid invoice. Fees are exclusive of goods and services tax.
+
+4. Use of information
+Neither the Supplier nor any of its personnel may access or process Client Information beyond what performance of the Services requires.
+
+5. Return and deletion
+On the end of the Services the Supplier shall without delay destroy all Client Information in its possession.
+
+6. Termination by the Client
+The Client may terminate this Agreement at any time, without giving a reason, by giving the Supplier 60 days' written notice.
+
+7. Special termination events
+The Client may terminate this Agreement immediately if the Regulator directs it to do so, or if the Supplier or any sub-contractor has failed to safeguard the confidentiality or integrity of Client Information.
+
+8. Audit and inspection
+The Supplier shall admit the Regulator and any auditor the Regulator appoints to its premises, and shall open its books and its systems to them for audit.
+
+9. Information requests
+The Supplier shall, whenever the Client asks, hand over any records or information about the Services. Delivery shall be made to the Client or directly to the Regulator, as the Client directs.
+
+10. Disclosure
+Disclosure of Client Information to third parties is prohibited save as required by law. The Supplier shall give the Client immediate written notice of any such legal requirement unless the law forbids it.
+
+11. Security incidents
+Where the Supplier learns of an actual or suspected breach of security touching Client Information or the Services, it shall report it to the Client no later than twenty-four hours after discovery.
+
+12. Intellectual property
+Each party keeps its own intellectual property. The Supplier grants the Client a non-exclusive licence to use any deliverables for its internal business during and after the Term.
+
+13. Liability
+Neither party limits its liability for fraud, death or personal injury. Subject to that, each party's total liability in any contract year is limited to 150% of the annual fee.
+
+14. Material breach
+Either party may terminate this Agreement if the other commits a material breach and fails to remedy it within 30 days of written notice.
+
+15. Force majeure
+Neither party is liable for delay caused by events beyond its reasonable control, provided that it tells the other party promptly and resumes performance as soon as it can.
+
+16. Governing law
+This Agreement is governed by the laws of Singapore, and the parties submit to the courts of Singapore.
+
+17. General
+This Agreement is the entire agreement between the parties on its subject. Changes must be in writing and signed by both parties. If a schedule conflicts with a clause, the schedule prevails.
+
+SCHEDULE 1: COMMERCIAL TERMS
+Supplier group: the Supplier is a member of Kestrel Technology.
+Services: desktop support.
+Annual fee: SGD 680,000.
+Commencement date: 15 January 2025.
+Expiry date: 14 January 2027.
+Hosting: the Services run on infrastructure operated by Northgrid Cloud.
+
+SCHEDULE 2: INFORMATION AND ASSURANCE TERMS
+1. Protection of information. The Supplier shall keep Client Information confidential and shall take reasonable care to do so.
+2. Location of information. Client Information is stored and processed in Singapore and India. The Supplier may change these locations at any time and will update its website when it does.
+
+SCHEDULE 3: SPECIAL TERMS
+1. Invoices shall quote the Client's purchase order number.
+2. The Supplier's standard holiday calendar for Singapore applies to the support desk.

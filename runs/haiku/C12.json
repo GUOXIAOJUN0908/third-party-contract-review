@@ -1,0 +1,109 @@
+{
+  "contract_id": "C12",
+  "fields": {
+    "supplier": "Juniper Lane HR Systems Pte. Ltd.",
+    "supplier_group": "Peregrine People",
+    "annual_fee_sgd": 190000,
+    "start_date": "2025-06-01",
+    "expiry_date": "2028-05-31",
+    "hosting_provider": "Halden Data Centres"
+  },
+  "checks": [
+    {
+      "id": "R01",
+      "status": "met",
+      "clause": "7",
+      "quote": "All Client Information held by the Supplier must be kept confidential and guarded against unauthorised alteration, corruption or loss.",
+      "reason": "Clause 7 requires Client Information to be kept confidential and protected against unauthorised alteration, corruption or loss.",
+      "confidence": "high"
+    },
+    {
+      "id": "R02",
+      "status": "partial",
+      "clause": "11",
+      "quote": "Access by individual employees is a matter for the Supplier's internal policies and is not regulated by this Agreement.",
+      "reason": "The Supplier's own use is limited to what is necessary for the Services, but the agreement expressly leaves employee access outside its limits.",
+      "confidence": "high"
+    },
+    {
+      "id": "R03",
+      "status": "partial",
+      "clause": "Schedule 2, paragraph 2",
+      "quote": "The Supplier may not release Client Information to outside parties unless a law, regulation or court order requires it, and need not inform the Client when it does so.",
+      "reason": "Disclosure is limited to cases where a law, regulation or court order requires it, but the Supplier need not notify the client when it discloses.",
+      "confidence": "high"
+    },
+    {
+      "id": "R04",
+      "status": "met",
+      "clause": "6",
+      "quote": "The Supplier grants audit rights to the Regulator and to any person the Regulator appoints as auditor. These rights extend to books, systems and premises used for the Services.",
+      "reason": "Clause 6 gives the Regulator and its appointed auditor audit rights over the Supplier's books, systems and premises.",
+      "confidence": "high"
+    },
+    {
+      "id": "R05",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement contains no obligation to provide records, documents, reports or information about the Services on the client's or the regulator's request; the audit right in clause 6 does not count.",
+      "confidence": "high"
+    },
+    {
+      "id": "R06",
+      "status": "partial",
+      "clause": "4",
+      "quote": "On the end of the Services the Supplier shall without delay destroy all Client Information in its possession.",
+      "reason": "Deletion is required without delay, but the duty is limited to information in the Supplier's possession and is tied to the end of the Services rather than the agreement, which may leave information held elsewhere outside its scope.",
+      "confidence": "medium"
+    },
+    {
+      "id": "R07",
+      "status": "partial",
+      "clause": "Schedule 2, paragraph 1",
+      "quote": "At any time, and without cause, the Client may bring this Agreement to an end by notice in writing of not less than 90 days.",
+      "reason": "The termination-on-notice right is available at any time, but the wording sets a minimum of 90 days without a cap, so the notice period could exceed 90 days.",
+      "confidence": "medium"
+    },
+    {
+      "id": "R08",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement gives the client no right to terminate for a regulator direction or for a failure to safeguard Client Information; the supplier's own termination right in clause 8 and the material breach right in clause 14 do not count.",
+      "confidence": "high"
+    },
+    {
+      "id": "R09",
+      "status": "partial",
+      "clause": "9",
+      "quote": "Each sub-contractor is solely responsible for its own work, and the Supplier accepts no liability for it.",
+      "reason": "Clause 9 requires written notice before engaging a sub-contractor, but it disclaims the Supplier's responsibility for sub-contractors' work, contrary to element (b).",
+      "confidence": "high"
+    },
+    {
+      "id": "R10",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 3",
+      "quote": "Security incidents that affect the Services or Client Information must be reported to the Client within 12 hours of detection, with a written follow-up within three days.",
+      "reason": "Schedule 2 requires security incidents affecting the Services or Client Information to be reported within 12 hours of detection, which is within the 24-hour limit.",
+      "confidence": "high"
+    },
+    {
+      "id": "R11",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement has no business continuity or disaster recovery plan or testing obligation; the 99.9% availability aim in clause 5 does not count.",
+      "confidence": "high"
+    },
+    {
+      "id": "R12",
+      "status": "met",
+      "clause": "10",
+      "quote": "The Supplier shall hold and process Client Information in Singapore and nowhere else. A change of country requires the Client's written agreement in advance.",
+      "reason": "Clause 10 names Singapore as the only location and requires the client's written agreement in advance for any change of country.",
+      "confidence": "high"
+    }
+  ]
+}

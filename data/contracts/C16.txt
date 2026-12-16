@@ -1,0 +1,74 @@
+SERVICES AGREEMENT
+Contract reference: C16
+
+Between Harbourline Capital Pte. Ltd. (the "Client") and Fennick Valuations Pte. Ltd. (the "Supplier").
+
+1. Definitions
+"Client Information" means all information relating to the Client, its portfolios, its counterparties and its staff that the Supplier receives or creates in connection with the Services. "Regulator" means the Monetary Authority of Singapore and any other authority that supervises the Client. "Term" means the period set out in Schedule 1.
+
+2. Services
+The Supplier shall provide independent valuation support services to the Client as described in Schedule 1 (the "Services") with reasonable skill and care, using suitably qualified staff.
+
+3. Fees
+The Client shall pay the annual fee set out in Schedule 1 in equal quarterly instalments, within 30 days of receiving a valid invoice. Fees are exclusive of goods and services tax.
+
+4. Audit and inspection
+The Regulator, or an auditor appointed by the Regulator, may audit the books, systems and premises of the Supplier in order to assess the provision of the Services.
+
+5. Special termination events
+The Supplier may terminate this Agreement immediately if the Client is more than 60 days late in paying an undisputed invoice.
+
+6. Sub-contractors
+Within 10 days of appointing a sub-contractor the Supplier shall inform the Client in writing. Sub-contracting does not release the Supplier from any of its obligations, and it answers for every sub-contractor's performance.
+
+7. Termination by the Client
+At any time, and without cause, the Client may bring this Agreement to an end by notice in writing of not less than 90 days.
+
+8. Information requests
+The Supplier shall, whenever the Client asks, hand over any records or information about the Services. Delivery shall be made to the Client or directly to the Regulator, as the Client directs.
+
+9. Return and deletion
+When this Agreement ends for any reason, the Supplier shall as soon as possible delete, destroy or render unusable all Client Information, except where a written law prohibits it from doing so.
+
+10. Continuity of service
+The Supplier shall have in place, and rehearse twice a year, arrangements for continuing the Services after a disruption. These arrangements shall be set out in a written continuity plan, and the Client shall receive the results of each rehearsal.
+
+11. Disclosure
+No Client Information may be passed to anyone outside the Supplier, except where a law or court order requires it. Where that happens the Supplier shall, if legally able, tell the Client without delay.
+
+12. Protection of information
+The Supplier shall keep Client Information confidential and shall take reasonable care to do so.
+
+13. Intellectual property
+Each party keeps its own intellectual property. The Supplier grants the Client a non-exclusive licence to use any deliverables for its internal business during and after the Term.
+
+14. Liability
+Neither party limits its liability for fraud, death or personal injury. Subject to that, each party's total liability in any contract year is limited to 150% of the annual fee.
+
+15. Material breach
+Either party may terminate this Agreement if the other commits a material breach and fails to remedy it within 30 days of written notice.
+
+16. Force majeure
+Neither party is liable for delay caused by events beyond its reasonable control, provided that it tells the other party promptly and resumes performance as soon as it can.
+
+17. Governing law
+This Agreement is governed by the laws of Singapore, and the parties submit to the courts of Singapore.
+
+18. General
+This Agreement is the entire agreement between the parties on its subject. Changes must be in writing and signed by both parties. If a schedule conflicts with a clause, the schedule prevails.
+
+SCHEDULE 1: COMMERCIAL TERMS
+Supplier group: the Supplier is a member of Fennick Advisory.
+Services: independent valuation support.
+Annual fee: SGD 450,000.
+Commencement date: 15 March 2025.
+Expiry date: 14 March 2027.
+Hosting: the Services run on infrastructure operated by Northgrid Cloud.
+
+SCHEDULE 2: INFORMATION AND ASSURANCE TERMS
+1. Use of information. The Supplier may use information received under this Agreement for any lawful business purpose, including developing and marketing new products, without further reference to the Client.
+
+SCHEDULE 3: SPECIAL TERMS
+1. Invoices shall quote the Client's purchase order number.
+2. Clause 4 does not extend to the Supplier's data centres or other premises, which may not be visited or inspected.
+3. Training for up to ten Client users is included in the annual fee.

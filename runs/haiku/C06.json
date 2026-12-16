@@ -1,0 +1,109 @@
+{
+  "contract_id": "C06",
+  "fields": {
+    "supplier": "Larkfield Custody Technology Pte. Ltd.",
+    "supplier_group": "Larkfield Group",
+    "annual_fee_sgd": 980000,
+    "start_date": "2025-03-01",
+    "expiry_date": "2028-02-29",
+    "hosting_provider": "Northgrid Cloud"
+  },
+  "checks": [
+    {
+      "id": "R01",
+      "status": "partial",
+      "clause": "10",
+      "quote": "The Supplier shall keep Client Information confidential and shall take reasonable care to do so.",
+      "reason": "Confidentiality is covered, but no clause protects the integrity of Client Information against unauthorised change, corruption or loss.",
+      "confidence": "high"
+    },
+    {
+      "id": "R02",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement contains no restriction on the Supplier's or its employees' access to or use of Client Information.",
+      "confidence": "high"
+    },
+    {
+      "id": "R03",
+      "status": "met",
+      "clause": "7",
+      "quote": "No Client Information may be passed to anyone outside the Supplier, except where a law or court order requires it. Where that happens the Supplier shall, if legally able, tell the Client without delay.",
+      "reason": "Clause 7 bars disclosure except where a law or court order requires it and requires notice to the Client if legally able.",
+      "confidence": "high"
+    },
+    {
+      "id": "R04",
+      "status": "partial",
+      "clause": "Schedule 2, paragraph 2",
+      "quote": "The Regulator, or an auditor it appoints, may audit the Supplier's books, systems and premises, provided that the Supplier has given its prior written consent, which it may withhold at its discretion.",
+      "reason": "The audit right covers books, systems and premises, but it is conditional on the Supplier's consent, which the Supplier may withhold at its discretion.",
+      "confidence": "high"
+    },
+    {
+      "id": "R05",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The only reporting obligation is a quarterly newsletter the Supplier chooses to publish, which does not count as records on request.",
+      "confidence": "high"
+    },
+    {
+      "id": "R06",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement contains no obligation to delete, destroy or make unusable Client Information when it ends.",
+      "confidence": "high"
+    },
+    {
+      "id": "R07",
+      "status": "met",
+      "clause": "11",
+      "quote": "The Client is free to end this Agreement for convenience at any point during the Term on 30 days' written notice.",
+      "reason": "Clause 11 gives a no-cause termination right at any point on 30 days' notice, within the 90-day limit.",
+      "confidence": "high"
+    },
+    {
+      "id": "R08",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "There is no right for the Client to terminate if the Regulator directs it or if the Supplier or a sub-contractor fails to safeguard Client Information; clause 9 only gives the Supplier a termination right for late payment.",
+      "confidence": "high"
+    },
+    {
+      "id": "R09",
+      "status": "met",
+      "clause": "4",
+      "quote": "No sub-contractor may be engaged without the Client's prior written consent. The Supplier is liable for the work of its sub-contractors as if it were its own.",
+      "reason": "Clause 4 requires the Client's prior written consent to sub-contracting and makes the Supplier liable for sub-contractor work.",
+      "confidence": "high"
+    },
+    {
+      "id": "R10",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "Clause 5 only requires internal logging and monthly review of security events, with no duty to notify the Client of incidents.",
+      "confidence": "high"
+    },
+    {
+      "id": "R11",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 1",
+      "quote": "The Supplier shall maintain a business continuity plan for the Services, test it at least once every 12 months and share the test results with the Client.",
+      "reason": "Schedule 2 requires a business continuity plan, testing at least every 12 months and sharing of results with the Client.",
+      "confidence": "high"
+    },
+    {
+      "id": "R12",
+      "status": "met",
+      "clause": "8",
+      "quote": "Client Information shall be stored and processed only in Singapore and Australia. The Supplier shall not move it to any other country without the Client's prior written consent.",
+      "reason": "Clause 8 names Singapore and Australia as the only locations and requires the Client's prior written consent for any move to another country.",
+      "confidence": "high"
+    }
+  ]
+}

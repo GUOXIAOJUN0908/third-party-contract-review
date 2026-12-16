@@ -1,0 +1,73 @@
+SERVICES AGREEMENT
+Contract reference: C20
+
+Between Harbourline Capital Pte. Ltd. (the "Client") and Rowan Travel Management Pte. Ltd. (the "Supplier").
+
+1. Definitions
+"Client Information" means all information relating to the Client, its portfolios, its counterparties and its staff that the Supplier receives or creates in connection with the Services. "Regulator" means the Monetary Authority of Singapore and any other authority that supervises the Client. "Term" means the period set out in Schedule 1.
+
+2. Services
+The Supplier shall provide business travel booking services to the Client as described in Schedule 1 (the "Services") with reasonable skill and care, using suitably qualified staff.
+
+3. Fees
+The Client shall pay the annual fee set out in Schedule 1 in equal quarterly instalments, within 30 days of receiving a valid invoice. Fees are exclusive of goods and services tax.
+
+4. Special termination events
+Each of the following entitles the Client to end this Agreement at once: (i) a direction from the Regulator to stop receiving the Services; (ii) a failure by the Supplier or a sub-contractor to protect Client Information.
+
+5. Continuity of service
+The Supplier shall maintain a business continuity plan for the Services.
+
+6. Termination by the Client
+The Client may terminate this Agreement at any time, without giving a reason, by giving the Supplier 12 months' written notice.
+
+7. Information requests
+The Supplier shall, whenever the Client asks, hand over any records or information about the Services. Delivery shall be made to the Client or directly to the Regulator, as the Client directs.
+
+8. Audit and inspection
+The Supplier grants audit rights to the Regulator and to any person the Regulator appoints as auditor. These rights extend to books, systems and premises used for the Services.
+
+9. Disclosure
+The Supplier shall not disclose Client Information to any third party except where disclosure is required by law.
+
+10. Location of information
+Client Information is stored and processed in Singapore. The Supplier may change these locations at any time and will update its website when it does.
+
+11. Use of information
+The Supplier shall ensure that it and its employees access, copy, use, store and process Client Information only to the extent necessary to provide the Services.
+
+12. Intellectual property
+Each party keeps its own intellectual property. The Supplier grants the Client a non-exclusive licence to use any deliverables for its internal business during and after the Term.
+
+13. Liability
+Neither party limits its liability for fraud, death or personal injury. Subject to that, each party's total liability in any contract year is limited to 150% of the annual fee.
+
+14. Material breach
+Either party may terminate this Agreement if the other commits a material breach and fails to remedy it within 30 days of written notice.
+
+15. Force majeure
+Neither party is liable for delay caused by events beyond its reasonable control, provided that it tells the other party promptly and resumes performance as soon as it can.
+
+16. Governing law
+This Agreement is governed by the laws of Singapore, and the parties submit to the courts of Singapore.
+
+17. General
+This Agreement is the entire agreement between the parties on its subject. Changes must be in writing and signed by both parties. If a schedule conflicts with a clause, the schedule prevails.
+
+SCHEDULE 1: COMMERCIAL TERMS
+Supplier group: the Supplier is a member of Rowan Travel.
+Services: business travel booking.
+Annual fee: SGD 95,000.
+Commencement date: 1 November 2024.
+Expiry date: 31 October 2027.
+Hosting: the Services run on infrastructure operated by Stratus Peak.
+
+SCHEDULE 2: INFORMATION AND ASSURANCE TERMS
+1. Security incidents. Security incidents that affect the Services or Client Information must be reported to the Client within 12 hours of detection, with a written follow-up within three days.
+2. Protection of information. The Supplier shall keep Client Information confidential and shall take reasonable care to do so.
+3. Return and deletion. Within 30 days after termination or expiry the Supplier shall permanently erase all Client Information, including copies, and certify in writing that it has done so.
+4. Sub-contractors. The Supplier chooses its own vendors under its procurement policy, which calls for at least three quotations for purchases above SGD 50,000.
+
+SCHEDULE 3: SPECIAL TERMS
+1. Invoices shall quote the Client's purchase order number.
+2. Training for up to ten Client users is included in the annual fee.

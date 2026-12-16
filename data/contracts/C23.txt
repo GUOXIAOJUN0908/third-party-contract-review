@@ -1,0 +1,78 @@
+SERVICES AGREEMENT
+Contract reference: C23
+
+Between Harbourline Capital Pte. Ltd. (the "Client") and Orchard Row Visitor Systems Pte. Ltd. (the "Supplier").
+
+1. Definitions
+"Client Information" means all information relating to the Client, its portfolios, its counterparties and its staff that the Supplier receives or creates in connection with the Services. "Regulator" means the Monetary Authority of Singapore and any other authority that supervises the Client. "Term" means the period set out in Schedule 1.
+
+2. Services
+The Supplier shall provide visitor management services to the Client as described in Schedule 1 (the "Services") with reasonable skill and care, using suitably qualified staff.
+
+3. Fees
+The Client shall pay the annual fee set out in Schedule 1 in equal quarterly instalments, within 30 days of receiving a valid invoice. Fees are exclusive of goods and services tax.
+
+4. Termination by the Client
+At any time, and without cause, the Client may bring this Agreement to an end by notice in writing of not less than 90 days.
+
+5. Disclosure
+No Client Information may be passed to anyone outside the Supplier, except where a law or court order requires it. Where that happens the Supplier shall, if legally able, tell the Client without delay.
+
+6. Sub-contractors
+The Supplier shall notify the Client in writing before engaging any sub-contractor for the Services, and remains fully responsible for the acts and omissions of its sub-contractors.
+
+7. Use of information
+Client Information may be used for one purpose only, which is performing the Services. The Supplier shall restrict access to those of its staff who need it for that purpose, and shall hold them to the same limit.
+
+8. Information requests
+The Supplier shall, whenever the Client asks, hand over any records or information about the Services. Delivery shall be made to the Client or directly to the Regulator, as the Client directs.
+
+9. Security incidents
+Security incidents that affect the Services or Client Information must be reported to the Client within 12 hours of detection, with a written follow-up within three days.
+
+10. Continuity of service
+The Supplier shall maintain a business continuity plan for the Services, test it at least once every 12 months and share the test results with the Client.
+
+11. Return and deletion
+Within 30 days after termination or expiry the Supplier shall permanently erase all Client Information, including copies, and certify in writing that it has done so.
+
+12. Location of information
+The Supplier shall hold and process Client Information in Singapore and nowhere else. A change of country requires the Client's written agreement in advance.
+
+13. Audit and inspection
+The Supplier grants audit rights to the Regulator and to any person the Regulator appoints as auditor. These rights extend to books, systems and premises used for the Services.
+
+14. Intellectual property
+Each party keeps its own intellectual property. The Supplier grants the Client a non-exclusive licence to use any deliverables for its internal business during and after the Term.
+
+15. Liability
+Neither party limits its liability for fraud, death or personal injury. Subject to that, each party's total liability in any contract year is limited to 150% of the annual fee.
+
+16. Material breach
+Either party may terminate this Agreement if the other commits a material breach and fails to remedy it within 30 days of written notice.
+
+17. Force majeure
+Neither party is liable for delay caused by events beyond its reasonable control, provided that it tells the other party promptly and resumes performance as soon as it can.
+
+18. Governing law
+This Agreement is governed by the laws of Singapore, and the parties submit to the courts of Singapore.
+
+19. General
+This Agreement is the entire agreement between the parties on its subject. Changes must be in writing and signed by both parties. If a schedule conflicts with a clause, the schedule prevails.
+
+SCHEDULE 1: COMMERCIAL TERMS
+Supplier group: the Supplier is a member of Orchard Row.
+Services: visitor management.
+Annual fee: SGD 38,000.
+Commencement date: 1 December 2025.
+Expiry date: 30 November 2027.
+Hosting: the Services run on infrastructure operated by Halden Data Centres.
+
+SCHEDULE 2: INFORMATION AND ASSURANCE TERMS
+1. Protection of information. The Supplier shall protect the confidentiality and integrity of all Client Information in its custody, using safeguards no less strict than those it applies to its own most sensitive information.
+
+SCHEDULE 3: SPECIAL TERMS
+1. Despite clause 12, the Supplier may relocate Client Information to any country on giving notice to the Client.
+2. Training for up to ten Client users is included in the annual fee.
+3. Invoices shall quote the Client's purchase order number.
+4. For the purposes of clause 9, the period for giving notice is replaced by ten business days.

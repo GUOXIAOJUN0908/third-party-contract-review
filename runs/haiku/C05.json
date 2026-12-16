@@ -1,0 +1,109 @@
+{
+  "contract_id": "C05",
+  "fields": {
+    "supplier": "Ostrava Trade Systems Pte. Ltd.",
+    "supplier_group": "Ostrava Systems",
+    "annual_fee_sgd": 1600000,
+    "start_date": "2024-02-01",
+    "expiry_date": "2027-01-31",
+    "hosting_provider": "Northgrid Cloud"
+  },
+  "checks": [
+    {
+      "id": "R01",
+      "status": "met",
+      "clause": "11",
+      "quote": "The Supplier shall protect the confidentiality and integrity of all Client Information in its custody, using safeguards no less strict than those it applies to its own most sensitive information.",
+      "reason": "Clause 11 requires protection of both confidentiality and integrity of Client Information in the Supplier's custody.",
+      "confidence": "high"
+    },
+    {
+      "id": "R02",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement contains no restriction on the Supplier's or its employees' access to or use of Client Information.",
+      "confidence": "high"
+    },
+    {
+      "id": "R03",
+      "status": "met",
+      "clause": "6",
+      "quote": "The Supplier shall not disclose Client Information to any third party unless compelled by law, in which case it shall notify the Client as soon as practicable to the extent the law permits.",
+      "reason": "Clause 6 bars third-party disclosure except where compelled by law and requires notice as soon as practicable where the law permits.",
+      "confidence": "high"
+    },
+    {
+      "id": "R04",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 1",
+      "quote": "The Regulator, or an auditor appointed by the Regulator, may audit the books, systems and premises of the Supplier in order to assess the provision of the Services.",
+      "reason": "Schedule 2 gives the Regulator and its appointed auditor audit rights over books, systems and premises.",
+      "confidence": "high"
+    },
+    {
+      "id": "R05",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement contains no obligation to provide records, documents, reports or information about the Services on the Client's or the Regulator's request.",
+      "confidence": "high"
+    },
+    {
+      "id": "R06",
+      "status": "partial",
+      "clause": "7",
+      "quote": "After termination the Supplier shall delete Client Information in line with its standard retention schedule, and in any event within 24 months.",
+      "reason": "Deletion is required, but its timing follows the Supplier's standard retention schedule with a 24-month outer limit, well beyond the 30-day standard.",
+      "confidence": "high"
+    },
+    {
+      "id": "R07",
+      "status": "met",
+      "clause": "9",
+      "quote": "The Client is free to end this Agreement for convenience at any point during the Term on 30 days' written notice.",
+      "reason": "Clause 9 gives a no-cause termination right at any point on 30 days' notice, within the 90-day limit.",
+      "confidence": "high"
+    },
+    {
+      "id": "R08",
+      "status": "met",
+      "clause": "5",
+      "quote": "(i) a direction from the Regulator to stop receiving the Services; (ii) a failure by the Supplier or a sub-contractor to protect Client Information.",
+      "reason": "Clause 5 allows immediate termination on a Regulator direction and on a failure by the Supplier or a sub-contractor to protect Client Information.",
+      "confidence": "high"
+    },
+    {
+      "id": "R09",
+      "status": "met",
+      "clause": "4",
+      "quote": "No sub-contractor may be engaged without the Client's prior written consent. The Supplier is liable for the work of its sub-contractors as if it were its own.",
+      "reason": "Clause 4 requires the Client's prior written consent to sub-contracting and makes the Supplier liable for sub-contractor work.",
+      "confidence": "high"
+    },
+    {
+      "id": "R10",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "Clause 10 only requires internal logging and monthly review of security events, with no duty to notify the Client of incidents.",
+      "confidence": "high"
+    },
+    {
+      "id": "R11",
+      "status": "met",
+      "clause": "8",
+      "quote": "The Supplier shall maintain a business continuity plan for the Services, test it at least once every 12 months and share the test results with the Client.",
+      "reason": "Clause 8 requires a business continuity plan, testing at least every 12 months and sharing of results with the Client.",
+      "confidence": "high"
+    },
+    {
+      "id": "R12",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 2",
+      "quote": "Client Information shall be stored and processed only in Singapore. The Supplier shall not move it to any other country without the Client's prior written consent.",
+      "reason": "Schedule 2 names Singapore as the only location and requires the Client's prior written consent for any move to another country.",
+      "confidence": "high"
+    }
+  ]
+}

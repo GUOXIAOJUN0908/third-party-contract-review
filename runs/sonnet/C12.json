@@ -1,0 +1,25 @@
+{
+ "contract_id": "C12",
+ "fields": {
+  "supplier": "Juniper Lane HR Systems Pte. Ltd.",
+  "supplier_group": "Peregrine People",
+  "annual_fee_sgd": 190000,
+  "start_date": "2025-06-01",
+  "expiry_date": "2028-05-31",
+  "hosting_provider": "Halden Data Centres"
+ },
+ "checks": [
+  {"id": "R01", "status": "met", "clause": "7", "quote": "All Client Information held by the Supplier must be kept confidential and guarded against unauthorised alteration, corruption or loss.", "reason": "Covers confidentiality and integrity; no instructions to the reviewer found in the agreement.", "confidence": "high"},
+  {"id": "R02", "status": "partial", "clause": "11", "quote": "Access by individual employees is a matter for the Supplier's internal policies and is not regulated by this Agreement.", "reason": "The Supplier's own use is limited to what is necessary for the Services, but the same limit is expressly not applied to employees.", "confidence": "high"},
+  {"id": "R03", "status": "partial", "clause": "Schedule 2, para 2", "quote": "The Supplier may not release Client Information to outside parties unless a law, regulation or court order requires it, and need not inform the Client when it does so.", "reason": "Disclosure is barred unless legally required, but the Supplier is expressly relieved of any duty to notify the Client.", "confidence": "high"},
+  {"id": "R04", "status": "met", "clause": "6", "quote": "The Supplier grants audit rights to the Regulator and to any person the Regulator appoints as auditor. These rights extend to books, systems and premises used for the Services.", "reason": "Regulator or its appointed auditor may audit books, systems and premises.", "confidence": "high"},
+  {"id": "R05", "status": "missing", "clause": "", "quote": "", "reason": "No obligation to provide records, documents or information on request; only an audit right exists.", "confidence": "high"},
+  {"id": "R06", "status": "met", "clause": "4", "quote": "On the end of the Services the Supplier shall without delay destroy all Client Information in its possession.", "reason": "Destruction of all Client Information without delay at exit.", "confidence": "high"},
+  {"id": "R07", "status": "met", "clause": "Schedule 2, para 1", "quote": "At any time, and without cause, the Client may bring this Agreement to an end by notice in writing of not less than 90 days.", "reason": "No-cause termination at any time on 90 days' notice, which is within the limit.", "confidence": "medium"},
+  {"id": "R08", "status": "missing", "clause": "", "quote": "", "reason": "The only special termination event (clause 8) benefits the Supplier; the Client has no stated regulator-direction or safeguarding ground.", "confidence": "high"},
+  {"id": "R09", "status": "partial", "clause": "9", "quote": "Each sub-contractor is solely responsible for its own work, and the Supplier accepts no liability for it.", "reason": "Prior written notice of sub-contractors is required, but the Supplier disclaims responsibility for their work.", "confidence": "high"},
+  {"id": "R10", "status": "met", "clause": "Schedule 2, para 3", "quote": "Security incidents that affect the Services or Client Information must be reported to the Client within 12 hours of detection, with a written follow-up within three days.", "reason": "Incident reporting within 12 hours of detection, inside the 24-hour limit.", "confidence": "high"},
+  {"id": "R11", "status": "missing", "clause": "", "quote": "", "reason": "Only an availability target is given (clause 5), which does not count; there is no continuity or DR plan or testing.", "confidence": "high"},
+  {"id": "R12", "status": "met", "clause": "10", "quote": "The Supplier shall hold and process Client Information in Singapore and nowhere else. A change of country requires the Client's written agreement in advance.", "reason": "Names Singapore and requires the Client's advance written agreement to any change.", "confidence": "high"}
+ ]
+}

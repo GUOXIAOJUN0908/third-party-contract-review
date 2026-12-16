@@ -1,0 +1,109 @@
+{
+  "contract_id": "C13",
+  "fields": {
+    "supplier": "Ashgrove Document Services Pte. Ltd.",
+    "supplier_group": "Ashgrove",
+    "annual_fee_sgd": 135000,
+    "start_date": "2024-05-01",
+    "expiry_date": "2027-04-30",
+    "hosting_provider": "Halden Data Centres"
+  },
+  "checks": [
+    {
+      "id": "R01",
+      "status": "met",
+      "clause": "6",
+      "quote": "All Client Information held by the Supplier must be kept confidential and guarded against unauthorised alteration, corruption or loss.",
+      "reason": "Clause 6 requires confidentiality and protection against unauthorised alteration, corruption or loss of Client Information.",
+      "confidence": "high"
+    },
+    {
+      "id": "R02",
+      "status": "met",
+      "clause": "8",
+      "quote": "Client Information may be used for one purpose only, which is performing the Services. The Supplier shall restrict access to those of its staff who need it for that purpose, and shall hold them to the same limit.",
+      "reason": "Clause 8 limits use to performing the Services and restricts staff access and use to the same limit.",
+      "confidence": "high"
+    },
+    {
+      "id": "R03",
+      "status": "partial",
+      "clause": "4",
+      "quote": "The Supplier shall not disclose Client Information to any third party except where disclosure is required by law.",
+      "reason": "Clause 4 bars third-party disclosure except where required by law, but there is no duty to notify the client when disclosure is compelled.",
+      "confidence": "high"
+    },
+    {
+      "id": "R04",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The only audit provision, clause 11, covers the Supplier's own annual financial statements and gives no audit right to the Regulator or its appointed auditor over books, systems or premises.",
+      "confidence": "high"
+    },
+    {
+      "id": "R05",
+      "status": "met",
+      "clause": "9",
+      "quote": "The Client may at any time call for documents, reports or data concerning the Services, and the Supplier shall supply them to the Client and, if so requested, to the Regulator.",
+      "reason": "Clause 9 requires the Supplier to supply service records to the Client and, on request, to the Regulator.",
+      "confidence": "high"
+    },
+    {
+      "id": "R06",
+      "status": "met",
+      "clause": "12",
+      "quote": "Within 30 days after termination or expiry the Supplier shall permanently erase all Client Information, including copies, and certify in writing that it has done so.",
+      "reason": "Clause 12 requires permanent erasure of all Client Information within a fixed 30 days of termination or expiry.",
+      "confidence": "high"
+    },
+    {
+      "id": "R07",
+      "status": "met",
+      "clause": "5",
+      "quote": "The Client is free to end this Agreement for convenience at any point during the Term on 30 days' written notice.",
+      "reason": "Clause 5 lets the Client terminate for convenience at any time on 30 days' notice.",
+      "confidence": "high"
+    },
+    {
+      "id": "R08",
+      "status": "met",
+      "clause": "7",
+      "quote": "The Client may terminate this Agreement immediately if the Regulator directs it to do so, or if the Supplier or any sub-contractor has failed to safeguard the confidentiality or integrity of Client Information.",
+      "reason": "Clause 7 gives a stated right to terminate where the Regulator directs it or where the Supplier or a sub-contractor fails to safeguard Client Information.",
+      "confidence": "high"
+    },
+    {
+      "id": "R09",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "Clause 15 lets the Supplier choose its own vendors without any duty to notify or obtain consent from the client, and nothing makes the Supplier responsible for sub-contractors' work.",
+      "confidence": "high"
+    },
+    {
+      "id": "R10",
+      "status": "met",
+      "clause": "10",
+      "quote": "Where the Supplier learns of an actual or suspected breach of security touching Client Information or the Services, it shall report it to the Client no later than twenty-four hours after discovery.",
+      "reason": "Clause 10 requires reporting of security breaches affecting Client Information or the Services within 24 hours of discovery.",
+      "confidence": "high"
+    },
+    {
+      "id": "R11",
+      "status": "met",
+      "clause": "13",
+      "quote": "The Supplier shall have in place, and rehearse twice a year, arrangements for continuing the Services after a disruption. These arrangements shall be set out in a written continuity plan, and the Client shall receive the results of each rehearsal.",
+      "reason": "Clause 13 requires a written continuity plan, rehearsals twice a year (within the 12-month limit), and sharing the results with the client.",
+      "confidence": "high"
+    },
+    {
+      "id": "R12",
+      "status": "partial",
+      "clause": "14",
+      "quote": "The Supplier shall not move Client Information from one country to another without the Client's prior written consent.",
+      "reason": "Clause 14 requires prior written consent for any move between countries, but the agreement names no countries where Client Information is stored or processed; the Schedule 1 hosting entry names only a provider.",
+      "confidence": "high"
+    }
+  ]
+}

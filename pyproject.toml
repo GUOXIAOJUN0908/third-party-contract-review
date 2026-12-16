@@ -1,0 +1,12 @@
+[project]
+name = "third-party-contract-review"
+version = "1.0.0"
+description = "LLM-assisted review of simulated supplier agreements against an outsourcing standard, with quote verification, human review routing, an answer key to measure accuracy, and a third-party risk register in SQL"
+requires-python = ">=3.9"
+
+[project.optional-dependencies]
+live = ["anthropic>=1,<2"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

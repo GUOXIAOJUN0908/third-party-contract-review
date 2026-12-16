@@ -1,0 +1,72 @@
+SERVICES AGREEMENT
+Contract reference: C09
+
+Between Harbourline Capital Pte. Ltd. (the "Client") and Beacon Screening Asia Pte. Ltd. (the "Supplier").
+
+1. Definitions
+"Client Information" means all information relating to the Client, its portfolios, its counterparties and its staff that the Supplier receives or creates in connection with the Services. "Regulator" means the Monetary Authority of Singapore and any other authority that supervises the Client. "Term" means the period set out in Schedule 1.
+
+2. Services
+The Supplier shall provide sanctions and adverse media screening services to the Client as described in Schedule 1 (the "Services") with reasonable skill and care, using suitably qualified staff.
+
+3. Fees
+The Client shall pay the annual fee set out in Schedule 1 in equal quarterly instalments, within 30 days of receiving a valid invoice. Fees are exclusive of goods and services tax.
+
+4. Disclosure
+No Client Information may be passed to anyone outside the Supplier, except where a law or court order requires it. Where that happens the Supplier shall, if legally able, tell the Client without delay.
+
+5. Location of information
+The approved processing locations for Client Information are Singapore and Germany. Adding or replacing a country is subject to prior approval by the Client in writing.
+
+6. Audit and inspection
+The Supplier's annual financial statements are audited by an independent accounting firm in accordance with the accounting standards that apply to the Supplier.
+
+7. Continuity of service
+The Supplier shall maintain a business continuity plan for the Services.
+
+8. Security incidents
+The Supplier shall notify the Client of any security incident affecting Client Information or the Services within 24 hours of becoming aware of it.
+
+9. Sub-contractors
+Within 10 days of appointing a sub-contractor the Supplier shall inform the Client in writing. Sub-contracting does not release the Supplier from any of its obligations, and it answers for every sub-contractor's performance.
+
+10. Return and deletion
+When this Agreement ends for any reason, the Supplier shall as soon as possible delete, destroy or render unusable all Client Information, except where a written law prohibits it from doing so.
+
+11. Termination by the Client
+At any time, and without cause, the Client may bring this Agreement to an end by notice in writing of not less than 90 days.
+
+12. Intellectual property
+Each party keeps its own intellectual property. The Supplier grants the Client a non-exclusive licence to use any deliverables for its internal business during and after the Term.
+
+13. Liability
+Neither party limits its liability for fraud, death or personal injury. Subject to that, each party's total liability in any contract year is limited to 150% of the annual fee.
+
+14. Material breach
+Either party may terminate this Agreement if the other commits a material breach and fails to remedy it within 30 days of written notice.
+
+15. Force majeure
+Neither party is liable for delay caused by events beyond its reasonable control, provided that it tells the other party promptly and resumes performance as soon as it can.
+
+16. Governing law
+This Agreement is governed by the laws of Singapore, and the parties submit to the courts of Singapore.
+
+17. General
+This Agreement is the entire agreement between the parties on its subject. Changes must be in writing and signed by both parties. If a schedule conflicts with a clause, the schedule prevails.
+
+SCHEDULE 1: COMMERCIAL TERMS
+Supplier group: the Supplier is a member of Beacon Analytics.
+Services: sanctions and adverse media screening.
+Annual fee: SGD 510,000.
+Commencement date: 1 February 2025.
+Expiry date: 31 January 2027.
+Hosting: the Services run on infrastructure operated by Stratus Peak.
+
+SCHEDULE 2: INFORMATION AND ASSURANCE TERMS
+1. Use of information. Neither the Supplier nor any of its personnel may access or process Client Information beyond what performance of the Services requires.
+2. Protection of information. Client Information is confidential. The Supplier shall treat it with the same degree of confidence as its own trade secrets.
+3. Information requests. On request by the Client, the Supplier shall provide to the Client or the Regulator, or to any person appointed by either of them, any record, document, report or information relating to the Services.
+
+SCHEDULE 3: SPECIAL TERMS
+1. The parties shall hold a service review meeting every quarter, by video call unless they agree otherwise.
+2. Training for up to ten Client users is included in the annual fee.

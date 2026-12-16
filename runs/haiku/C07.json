@@ -1,0 +1,109 @@
+{
+  "contract_id": "C07",
+  "fields": {
+    "supplier": "Tamarind Cyber Defence Pte. Ltd.",
+    "supplier_group": "Tamarind Security",
+    "annual_fee_sgd": 870000,
+    "start_date": "2025-05-01",
+    "expiry_date": "2027-04-30",
+    "hosting_provider": "Stratus Peak"
+  },
+  "checks": [
+    {
+      "id": "R01",
+      "status": "met",
+      "clause": "8",
+      "quote": "The Supplier undertakes to keep Client Information secret, and to maintain controls that prevent it from being changed or damaged without authority.",
+      "reason": "Clause 8 covers both confidentiality of Client Information and protection of its integrity against unauthorised change or damage.",
+      "confidence": "high"
+    },
+    {
+      "id": "R02",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 2",
+      "quote": "The Supplier shall ensure that it and its employees access, copy, use, store and process Client Information only to the extent necessary to provide the Services.",
+      "reason": "Schedule 2 limits both the Supplier's and its employees' access and use of Client Information to what is necessary to provide the Services.",
+      "confidence": "high"
+    },
+    {
+      "id": "R03",
+      "status": "partial",
+      "clause": "11",
+      "quote": "The Supplier shall not disclose Client Information to any third party except where disclosure is required by law.",
+      "reason": "The no-disclosure limit is in place, but the agreement has no duty to notify the client when disclosure is compelled by law.",
+      "confidence": "high"
+    },
+    {
+      "id": "R04",
+      "status": "met",
+      "clause": "10",
+      "quote": "The Supplier grants audit rights to the Regulator and to any person the Regulator appoints as auditor. These rights extend to books, systems and premises used for the Services.",
+      "reason": "Clause 10 gives the Regulator and its appointed auditor audit rights over the Supplier's books, systems and premises.",
+      "confidence": "high"
+    },
+    {
+      "id": "R05",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement contains no obligation to provide records, documents, reports or information about the Services on the client's or regulator's request; the audit right in clause 10 does not count.",
+      "confidence": "high"
+    },
+    {
+      "id": "R06",
+      "status": "partial",
+      "clause": "Schedule 2, paragraph 1",
+      "quote": "On the end of the Services the Supplier shall without delay destroy all Client Information in its possession.",
+      "reason": "Deletion is required without delay, but the duty is limited to information in the Supplier's possession and is tied to the end of the Services rather than the agreement, which may leave information held elsewhere outside its scope.",
+      "confidence": "medium"
+    },
+    {
+      "id": "R07",
+      "status": "met",
+      "clause": "6",
+      "quote": "The Client is free to end this Agreement for convenience at any point during the Term on 30 days' written notice.",
+      "reason": "Clause 6 gives the client a right to terminate for convenience at any time on 30 days' notice.",
+      "confidence": "high"
+    },
+    {
+      "id": "R08",
+      "status": "met",
+      "clause": "7",
+      "quote": "Each of the following entitles the Client to end this Agreement at once: (i) a direction from the Regulator to stop receiving the Services; (ii) a failure by the Supplier or a sub-contractor to protect Client Information.",
+      "reason": "Clause 7 gives stated termination grounds for a regulator direction and for failure by the Supplier or a sub-contractor to protect Client Information.",
+      "confidence": "high"
+    },
+    {
+      "id": "R09",
+      "status": "partial",
+      "clause": "4",
+      "quote": "Each sub-contractor is solely responsible for its own work, and the Supplier accepts no liability for it.",
+      "reason": "Clause 4 requires written notice before engaging a sub-contractor, but it disclaims the Supplier's responsibility for sub-contractors' work, contrary to element (b).",
+      "confidence": "high"
+    },
+    {
+      "id": "R10",
+      "status": "partial",
+      "clause": "5",
+      "quote": "The Supplier shall notify the Client of any security incident affecting Client Information within five business days of becoming aware of it.",
+      "reason": "Incident notification is required, but the period is five business days rather than 24 hours.",
+      "confidence": "high"
+    },
+    {
+      "id": "R11",
+      "status": "partial",
+      "clause": "12",
+      "quote": "The Supplier shall maintain a disaster recovery plan for the Services and shall test it once every three years.",
+      "reason": "A continuity plan is maintained, but testing is required only once every three years and test results are not to be shared with the client.",
+      "confidence": "high"
+    },
+    {
+      "id": "R12",
+      "status": "met",
+      "clause": "9",
+      "quote": "Client Information shall be stored and processed only in Singapore. The Supplier shall not move it to any other country without the Client's prior written consent.",
+      "reason": "Clause 9 names Singapore as the only storage and processing location and requires the client's prior written consent for any change.",
+      "confidence": "high"
+    }
+  ]
+}

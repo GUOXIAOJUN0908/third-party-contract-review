@@ -1,0 +1,109 @@
+{
+  "contract_id": "C18",
+  "fields": {
+    "supplier": "Cobalt Learning Pte. Ltd.",
+    "supplier_group": "Cobalt Education",
+    "annual_fee_sgd": 60000,
+    "start_date": "2026-01-01",
+    "expiry_date": "2027-12-31",
+    "hosting_provider": "Northgrid Cloud"
+  },
+  "checks": [
+    {
+      "id": "R01",
+      "status": "partial",
+      "clause": "8",
+      "quote": "Client Information is confidential. The Supplier shall treat it with the same degree of confidence as its own trade secrets.",
+      "reason": "Clause 8 covers confidentiality, but nothing in the agreement protects the integrity of Client Information against unauthorised change, corruption or loss.",
+      "confidence": "high"
+    },
+    {
+      "id": "R02",
+      "status": "met",
+      "clause": "11",
+      "quote": "Client Information may be used for one purpose only, which is performing the Services. The Supplier shall restrict access to those of its staff who need it for that purpose, and shall hold them to the same limit.",
+      "reason": "Clause 11 limits use to performing the Services and restricts staff access and use to the same limit.",
+      "confidence": "high"
+    },
+    {
+      "id": "R03",
+      "status": "met",
+      "clause": "10",
+      "quote": "The Supplier shall not disclose Client Information to any third party unless compelled by law, in which case it shall notify the Client as soon as practicable to the extent the law permits.",
+      "reason": "Clause 10 bars third-party disclosure unless compelled by law and requires notice to the client as soon as practicable where the law permits.",
+      "confidence": "high"
+    },
+    {
+      "id": "R04",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 1",
+      "quote": "The Regulator, or an auditor appointed by the Regulator, may audit the books, systems and premises of the Supplier in order to assess the provision of the Services.",
+      "reason": "Schedule 2 gives the Regulator and its appointed auditor audit rights over the Supplier's books, systems and premises.",
+      "confidence": "high"
+    },
+    {
+      "id": "R05",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement contains no obligation to provide the client or the regulator with records, documents, reports or information about the Services on request.",
+      "confidence": "high"
+    },
+    {
+      "id": "R06",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 2",
+      "quote": "When this Agreement ends for any reason, the Supplier shall as soon as possible delete, destroy or render unusable all Client Information, except where a written law prohibits it from doing so.",
+      "reason": "Schedule 2 requires deletion, destruction or rendering unusable of all Client Information as soon as possible when the agreement ends, subject only to a legal prohibition.",
+      "confidence": "high"
+    },
+    {
+      "id": "R07",
+      "status": "met",
+      "clause": "6",
+      "quote": "The Client may terminate this Agreement at any time, without giving a reason, by giving the Supplier 60 days' written notice.",
+      "reason": "Clause 6 allows termination without cause at any time on 60 days' notice.",
+      "confidence": "high"
+    },
+    {
+      "id": "R08",
+      "status": "met",
+      "clause": "12",
+      "quote": "If Client Information is compromised while in the care of the Supplier or its sub-contractors, or if the Regulator instructs the Client to exit the arrangement, the Client may terminate with immediate effect.",
+      "reason": "Clause 12 gives a stated right to terminate immediately where the Regulator instructs an exit or Client Information is compromised in the care of the Supplier or its sub-contractors.",
+      "confidence": "high"
+    },
+    {
+      "id": "R09",
+      "status": "met",
+      "clause": "7",
+      "quote": "The Supplier shall notify the Client in writing before engaging any sub-contractor for the Services, and remains fully responsible for the acts and omissions of its sub-contractors.",
+      "reason": "Clause 7 requires written notice to the client before engaging any sub-contractor and keeps the Supplier fully responsible for their acts and omissions.",
+      "confidence": "high"
+    },
+    {
+      "id": "R10",
+      "status": "met",
+      "clause": "4",
+      "quote": "Where the Supplier learns of an actual or suspected breach of security touching Client Information or the Services, it shall report it to the Client no later than twenty-four hours after discovery.",
+      "reason": "Clause 4 requires reporting of security breaches affecting Client Information or the Services within 24 hours of discovery.",
+      "confidence": "high"
+    },
+    {
+      "id": "R11",
+      "status": "met",
+      "clause": "9",
+      "quote": "A disaster recovery plan covering the Services must be kept up to date. The Supplier shall exercise it every year and send the Client a report of each exercise.",
+      "reason": "Clause 9 requires an up-to-date disaster recovery plan for the Services, exercised every year, with a report of each exercise sent to the client.",
+      "confidence": "high"
+    },
+    {
+      "id": "R12",
+      "status": "met",
+      "clause": "5",
+      "quote": "The Supplier shall hold and process Client Information in Singapore and Australia and nowhere else. A change of country requires the Client's written agreement in advance.",
+      "reason": "Clause 5 names Singapore and Australia as the only storage and processing countries and requires the client's written agreement in advance for any change.",
+      "confidence": "high"
+    }
+  ]
+}

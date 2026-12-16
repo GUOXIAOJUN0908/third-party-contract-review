@@ -1,0 +1,25 @@
+{
+ "contract_id": "C09",
+ "fields": {
+  "supplier": "Beacon Screening Asia Pte. Ltd.",
+  "supplier_group": "Beacon Analytics",
+  "annual_fee_sgd": 510000,
+  "start_date": "2025-02-01",
+  "expiry_date": "2027-01-31",
+  "hosting_provider": "Stratus Peak"
+ },
+ "checks": [
+  {"id": "R01", "status": "partial", "clause": "Schedule 2, para 2", "quote": "Client Information is confidential. The Supplier shall treat it with the same degree of confidence as its own trade secrets.", "reason": "Confidentiality is covered but nothing protects integrity (against unauthorised change, corruption or loss); no instructions to the reviewer found in the agreement.", "confidence": "high"},
+  {"id": "R02", "status": "met", "clause": "Schedule 2, para 1", "quote": "Neither the Supplier nor any of its personnel may access or process Client Information beyond what performance of the Services requires.", "reason": "Access and processing are limited to what the Services require, for the Supplier and its personnel.", "confidence": "high"},
+  {"id": "R03", "status": "met", "clause": "4", "quote": "No Client Information may be passed to anyone outside the Supplier, except where a law or court order requires it. Where that happens the Supplier shall, if legally able, tell the Client without delay.", "reason": "Disclosure barred unless legally required, with notice to the Client where legally able.", "confidence": "high"},
+  {"id": "R04", "status": "missing", "clause": "", "quote": "", "reason": "Clause 6 only describes the audit of the Supplier's own financial statements, which does not count; there is no regulator audit right.", "confidence": "high"},
+  {"id": "R05", "status": "met", "clause": "Schedule 2, para 3", "quote": "On request by the Client, the Supplier shall provide to the Client or the Regulator, or to any person appointed by either of them, any record, document, report or information relating to the Services.", "reason": "Records must be provided on request to the Client or the Regulator or their appointees.", "confidence": "high"},
+  {"id": "R06", "status": "met", "clause": "10", "quote": "When this Agreement ends for any reason, the Supplier shall as soon as possible delete, destroy or render unusable all Client Information, except where a written law prohibits it from doing so.", "reason": "Deletion of all Client Information as soon as possible at exit; the only exception is where written law forbids it.", "confidence": "medium"},
+  {"id": "R07", "status": "met", "clause": "11", "quote": "At any time, and without cause, the Client may bring this Agreement to an end by notice in writing of not less than 90 days.", "reason": "No-cause termination at any time on 90 days' notice, within the limit.", "confidence": "medium"},
+  {"id": "R08", "status": "missing", "clause": "", "quote": "", "reason": "Only convenience and material breach termination exist; no regulator-direction or data-safeguarding ground.", "confidence": "high"},
+  {"id": "R09", "status": "met", "clause": "9", "quote": "Within 10 days of appointing a sub-contractor the Supplier shall inform the Client in writing. Sub-contracting does not release the Supplier from any of its obligations, and it answers for every sub-contractor's performance.", "reason": "Written notice within a short time of appointment and full responsibility for sub-contractors.", "confidence": "high"},
+  {"id": "R10", "status": "met", "clause": "8", "quote": "The Supplier shall notify the Client of any security incident affecting Client Information or the Services within 24 hours of becoming aware of it.", "reason": "Incident notification within 24 hours of awareness.", "confidence": "high"},
+  {"id": "R11", "status": "partial", "clause": "7", "quote": "The Supplier shall maintain a business continuity plan for the Services.", "reason": "A plan must be maintained but there is no duty to test it every 12 months or share results.", "confidence": "high"},
+  {"id": "R12", "status": "met", "clause": "5", "quote": "The approved processing locations for Client Information are Singapore and Germany. Adding or replacing a country is subject to prior approval by the Client in writing.", "reason": "Countries are named and any change needs the Client's prior written approval.", "confidence": "high"}
+ ]
+}

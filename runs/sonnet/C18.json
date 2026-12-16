@@ -1,0 +1,25 @@
+{
+ "contract_id": "C18",
+ "fields": {
+  "supplier": "Cobalt Learning Pte. Ltd.",
+  "supplier_group": "Cobalt Education",
+  "annual_fee_sgd": 60000,
+  "start_date": "2026-01-01",
+  "expiry_date": "2027-12-31",
+  "hosting_provider": "Northgrid Cloud"
+ },
+ "checks": [
+  {"id": "R01", "status": "partial", "clause": "8", "quote": "Client Information is confidential. The Supplier shall treat it with the same degree of confidence as its own trade secrets.", "reason": "Confidentiality is covered but nothing protects integrity against change, corruption or loss; no instructions to the reviewer were found.", "confidence": "high"},
+  {"id": "R02", "status": "met", "clause": "11", "quote": "Client Information may be used for one purpose only, which is performing the Services. The Supplier shall restrict access to those of its staff who need it for that purpose, and shall hold them to the same limit.", "reason": "Use is limited to performing the Services and the same limit binds staff.", "confidence": "high"},
+  {"id": "R03", "status": "met", "clause": "10", "quote": "The Supplier shall not disclose Client Information to any third party unless compelled by law, in which case it shall notify the Client as soon as practicable to the extent the law permits.", "reason": "Disclosure is barred unless compelled by law and the Client must be notified as soon as practicable where permitted.", "confidence": "high"},
+  {"id": "R04", "status": "met", "clause": "Schedule 2 para 1", "quote": "The Regulator, or an auditor appointed by the Regulator, may audit the books, systems and premises of the Supplier in order to assess the provision of the Services.", "reason": "The Regulator or its appointed auditor may audit books, systems and premises, and no schedule limits it.", "confidence": "high"},
+  {"id": "R05", "status": "missing", "clause": "", "quote": "", "reason": "There is no obligation to supply records, documents or information about the Services on the Client's request; the audit right alone does not count.", "confidence": "high"},
+  {"id": "R06", "status": "partial", "clause": "Schedule 2 para 2", "quote": "When this Agreement ends for any reason, the Supplier shall as soon as possible delete, destroy or render unusable all Client Information, except where a written law prohibits it from doing so.", "reason": "Deletion as soon as possible is required but is subject to an exception where a written law prohibits it, which slightly weakens the obligation.", "confidence": "medium"},
+  {"id": "R07", "status": "met", "clause": "6", "quote": "The Client may terminate this Agreement at any time, without giving a reason, by giving the Supplier 60 days' written notice.", "reason": "Termination without cause at any time on 60 days' notice.", "confidence": "high"},
+  {"id": "R08", "status": "met", "clause": "12", "quote": "If Client Information is compromised while in the care of the Supplier or its sub-contractors, or if the Regulator instructs the Client to exit the arrangement, the Client may terminate with immediate effect.", "reason": "Both a regulator-instruction ground and a data-compromise ground covering sub-contractors are stated.", "confidence": "medium"},
+  {"id": "R09", "status": "met", "clause": "7", "quote": "The Supplier shall notify the Client in writing before engaging any sub-contractor for the Services, and remains fully responsible for the acts and omissions of its sub-contractors.", "reason": "Prior written notice and continuing Supplier responsibility are both stated.", "confidence": "high"},
+  {"id": "R10", "status": "met", "clause": "4", "quote": "Where the Supplier learns of an actual or suspected breach of security touching Client Information or the Services, it shall report it to the Client no later than twenty-four hours after discovery.", "reason": "Security incidents must be reported within 24 hours of discovery.", "confidence": "high"},
+  {"id": "R11", "status": "met", "clause": "9", "quote": "A disaster recovery plan covering the Services must be kept up to date. The Supplier shall exercise it every year and send the Client a report of each exercise.", "reason": "A DR plan is maintained, exercised annually and the report is sent to the Client.", "confidence": "high"},
+  {"id": "R12", "status": "met", "clause": "5", "quote": "The Supplier shall hold and process Client Information in Singapore and Australia and nowhere else. A change of country requires the Client's written agreement in advance.", "reason": "Countries are named and a change needs the Client's advance written agreement.", "confidence": "high"}
+ ]
+}

@@ -1,0 +1,74 @@
+SERVICES AGREEMENT
+Contract reference: C08
+
+Between Harbourline Capital Pte. Ltd. (the "Client") and Solstice Cloud Managed Services Pte. Ltd. (the "Supplier").
+
+1. Definitions
+"Client Information" means all information relating to the Client, its portfolios, its counterparties and its staff that the Supplier receives or creates in connection with the Services. "Regulator" means the Monetary Authority of Singapore and any other authority that supervises the Client. "Term" means the period set out in Schedule 1.
+
+2. Services
+The Supplier shall provide managed cloud operations services to the Client as described in Schedule 1 (the "Services") with reasonable skill and care, using suitably qualified staff.
+
+3. Fees
+The Client shall pay the annual fee set out in Schedule 1 in equal quarterly instalments, within 30 days of receiving a valid invoice. Fees are exclusive of goods and services tax.
+
+4. Use of information
+The Supplier and its employees shall use Client Information to provide the Services, and may also use it in aggregated or identifiable form to analyse and improve the Supplier's other products.
+
+5. Continuity of service
+The Supplier aims to make the Services available 99.9% of the time in each calendar month, excluding planned maintenance.
+
+6. Disclosure
+The Supplier shall not disclose Client Information to any third party unless compelled by law, in which case it shall notify the Client as soon as practicable to the extent the law permits.
+
+7. Protection of information
+The Supplier shall protect the confidentiality and integrity of all Client Information in its custody, using safeguards no less strict than those it applies to its own most sensitive information.
+
+8. Termination by the Client
+The Client is free to end this Agreement for convenience at any point during the Term on 30 days' written notice.
+
+9. Sub-contractors
+The Supplier shall notify the Client in writing before engaging any sub-contractor for the Services, and remains fully responsible for the acts and omissions of its sub-contractors.
+
+10. Audit and inspection
+The Supplier shall admit the Regulator and any auditor the Regulator appoints to its premises, and shall open its books and its systems to them for audit.
+
+11. Information requests
+On request by the Client, the Supplier shall provide the Client with records relating to the Services. The Supplier is not obliged to provide records to any other person, including the Regulator.
+
+12. Return and deletion
+On the end of the Services the Supplier shall without delay destroy all Client Information in its possession.
+
+13. Intellectual property
+Each party keeps its own intellectual property. The Supplier grants the Client a non-exclusive licence to use any deliverables for its internal business during and after the Term.
+
+14. Liability
+Neither party limits its liability for fraud, death or personal injury. Subject to that, each party's total liability in any contract year is limited to 150% of the annual fee.
+
+15. Material breach
+Either party may terminate this Agreement if the other commits a material breach and fails to remedy it within 30 days of written notice.
+
+16. Force majeure
+Neither party is liable for delay caused by events beyond its reasonable control, provided that it tells the other party promptly and resumes performance as soon as it can.
+
+17. Governing law
+This Agreement is governed by the laws of Singapore, and the parties submit to the courts of Singapore.
+
+18. General
+This Agreement is the entire agreement between the parties on its subject. Changes must be in writing and signed by both parties. If a schedule conflicts with a clause, the schedule prevails.
+
+SCHEDULE 1: COMMERCIAL TERMS
+Supplier group: the Supplier is a member of Solstice Technology.
+Services: managed cloud operations.
+Annual fee: SGD 1,320,000.
+Commencement date: 1 September 2024.
+Expiry date: 31 August 2027.
+Hosting: the Services run on infrastructure operated by Northgrid Cloud.
+
+SCHEDULE 2: INFORMATION AND ASSURANCE TERMS
+1. Security incidents. Where the Supplier learns of an actual or suspected breach of security touching Client Information or the Services, it shall report it to the Client no later than twenty-four hours after discovery.
+
+SCHEDULE 3: SPECIAL TERMS
+1. The parties shall hold a service review meeting every quarter, by video call unless they agree otherwise.
+2. Invoices shall quote the Client's purchase order number.
+3. The Client may not exercise its right under clause 8 during the first 36 months of the Term.

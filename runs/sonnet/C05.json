@@ -1,0 +1,25 @@
+{
+ "contract_id": "C05",
+ "fields": {
+  "supplier": "Ostrava Trade Systems Pte. Ltd.",
+  "supplier_group": "Ostrava Systems",
+  "annual_fee_sgd": 1600000,
+  "start_date": "2024-02-01",
+  "expiry_date": "2027-01-31",
+  "hosting_provider": "Northgrid Cloud"
+ },
+ "checks": [
+  {"id": "R01", "status": "met", "clause": "11", "quote": "The Supplier shall protect the confidentiality and integrity of all Client Information in its custody, using safeguards no less strict than those it applies to its own most sensitive information.", "reason": "Expressly covers both confidentiality and integrity; no instructions to the reviewer were found.", "confidence": "high"},
+  {"id": "R02", "status": "missing", "clause": "", "quote": "", "reason": "No clause limits the supplier's or its employees' access to and use of Client Information to what is necessary for the Services.", "confidence": "high"},
+  {"id": "R03", "status": "met", "clause": "6", "quote": "The Supplier shall not disclose Client Information to any third party unless compelled by law, in which case it shall notify the Client as soon as practicable to the extent the law permits.", "reason": "Both the prohibition and the notification duty are present.", "confidence": "high"},
+  {"id": "R04", "status": "met", "clause": "Schedule 2 para 1", "quote": "The Regulator, or an auditor appointed by the Regulator, may audit the books, systems and premises of the Supplier in order to assess the provision of the Services.", "reason": "Regulator or its appointed auditor may audit books, systems and premises.", "confidence": "high"},
+  {"id": "R05", "status": "missing", "clause": "", "quote": "", "reason": "No duty to provide records or information on the client's request; the audit right alone does not count.", "confidence": "high"},
+  {"id": "R06", "status": "partial", "clause": "7", "quote": "After termination the Supplier shall delete Client Information in line with its standard retention schedule, and in any event within 24 months.", "reason": "A deletion duty exists, but it follows the supplier's own retention schedule with a 24-month outer limit, not as soon as possible or within 30 days.", "confidence": "high"},
+  {"id": "R07", "status": "met", "clause": "9", "quote": "The Client is free to end this Agreement for convenience at any point during the Term on 30 days' written notice.", "reason": "Termination without cause at any time on 30 days' notice.", "confidence": "high"},
+  {"id": "R08", "status": "met", "clause": "5", "quote": "Each of the following entitles the Client to end this Agreement at once: (i) a direction from the Regulator to stop receiving the Services; (ii) a failure by the Supplier or a sub-contractor to protect Client Information.", "reason": "Both the regulator-direction and safeguarding-failure grounds are stated.", "confidence": "high"},
+  {"id": "R09", "status": "met", "clause": "4", "quote": "No sub-contractor may be engaged without the Client's prior written consent. The Supplier is liable for the work of its sub-contractors as if it were its own.", "reason": "Prior written consent is required and the supplier stays liable for sub-contractors.", "confidence": "high"},
+  {"id": "R10", "status": "missing", "clause": "", "quote": "", "reason": "Clause 10 only describes an internal log and monthly review; there is no duty to notify the client of incidents.", "confidence": "high"},
+  {"id": "R11", "status": "met", "clause": "8", "quote": "The Supplier shall maintain a business continuity plan for the Services, test it at least once every 12 months and share the test results with the Client.", "reason": "Plan maintained, tested at least annually and results shared.", "confidence": "high"},
+  {"id": "R12", "status": "met", "clause": "Schedule 2 para 2", "quote": "Client Information shall be stored and processed only in Singapore. The Supplier shall not move it to any other country without the Client's prior written consent.", "reason": "Names Singapore and requires prior written client consent for any move.", "confidence": "high"}
+ ]
+}

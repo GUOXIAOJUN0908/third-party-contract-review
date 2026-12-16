@@ -1,0 +1,25 @@
+{
+ "contract_id": "C04",
+ "fields": {
+  "supplier": "Quillon Market Data Ltd",
+  "supplier_group": "Quillon Holdings",
+  "annual_fee_sgd": 1850000,
+  "start_date": "2023-07-01",
+  "expiry_date": "2027-06-30",
+  "hosting_provider": "Stratus Peak"
+ },
+ "checks": [
+  {"id": "R01", "status": "met", "clause": "Schedule 2 para 4", "quote": "The Supplier shall protect the confidentiality and integrity of all Client Information in its custody, using safeguards no less strict than those it applies to its own most sensitive information.", "reason": "Expressly covers both confidentiality and integrity; no instructions to the reviewer were found.", "confidence": "high"},
+  {"id": "R02", "status": "partial", "clause": "7", "quote": "The Supplier and its employees shall use Client Information to provide the Services, and may also use it in aggregated or identifiable form to analyse and improve the Supplier's other products.", "reason": "Use is tied to the Services but the supplier and its employees are also permitted to use the information for the supplier's other products, which undermines the need-to-know limit.", "confidence": "high"},
+  {"id": "R03", "status": "partial", "clause": "5", "quote": "The Supplier shall not disclose Client Information to any third party except where disclosure is required by law.", "reason": "Disclosure is prohibited except where required by law but there is no duty to notify the client when compelled.", "confidence": "high"},
+  {"id": "R04", "status": "met", "clause": "8", "quote": "The Supplier grants audit rights to the Regulator and to any person the Regulator appoints as auditor. These rights extend to books, systems and premises used for the Services.", "reason": "Regulator or appointed auditor may audit books, systems and premises.", "confidence": "high"},
+  {"id": "R05", "status": "met", "clause": "Schedule 2 para 3", "quote": "The Supplier shall, whenever the Client asks, hand over any records or information about the Services. Delivery shall be made to the Client or directly to the Regulator, as the Client directs.", "reason": "On-request duty to provide records to the client or regulator as directed.", "confidence": "high"},
+  {"id": "R06", "status": "missing", "clause": "", "quote": "", "reason": "No obligation to delete, destroy or render Client Information unusable at exit appears anywhere in the agreement.", "confidence": "high"},
+  {"id": "R07", "status": "met", "clause": "10", "quote": "The Client may terminate this Agreement at any time, without giving a reason, by giving the Supplier 60 days' written notice.", "reason": "Termination without cause at any time on 60 days' notice.", "confidence": "high"},
+  {"id": "R08", "status": "missing", "clause": "", "quote": "", "reason": "Clause 4 gives termination rights to the Supplier only; the Client has no stated right to terminate on regulator direction or failure to safeguard information.", "confidence": "high"},
+  {"id": "R09", "status": "met", "clause": "9", "quote": "No sub-contractor may be engaged without the Client's prior written consent. The Supplier is liable for the work of its sub-contractors as if it were its own.", "reason": "Prior written consent is required and the supplier stays liable for sub-contractors.", "confidence": "high"},
+  {"id": "R10", "status": "met", "clause": "Schedule 2 para 2", "quote": "Security incidents that affect the Services or Client Information must be reported to the Client within 12 hours of detection, with a written follow-up within three days.", "reason": "Covers incidents affecting information or services with a deadline inside 24 hours.", "confidence": "medium"},
+  {"id": "R11", "status": "met", "clause": "6", "quote": "A disaster recovery plan covering the Services must be kept up to date. The Supplier shall exercise it every year and send the Client a report of each exercise.", "reason": "DR plan maintained, exercised annually and results reported to the client.", "confidence": "high"},
+  {"id": "R12", "status": "met", "clause": "Schedule 2 para 1", "quote": "The approved processing locations for Client Information are the United Kingdom. Adding or replacing a country is subject to prior approval by the Client in writing.", "reason": "Names the United Kingdom and requires prior written client approval for changes.", "confidence": "high"}
+ ]
+}

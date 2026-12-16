@@ -1,0 +1,73 @@
+SERVICES AGREEMENT
+Contract reference: C19
+
+Between Harbourline Capital Pte. Ltd. (the "Client") and Dovetail Translation Services Pte. Ltd. (the "Supplier").
+
+1. Definitions
+"Client Information" means all information relating to the Client, its portfolios, its counterparties and its staff that the Supplier receives or creates in connection with the Services. "Regulator" means the Monetary Authority of Singapore and any other authority that supervises the Client. "Term" means the period set out in Schedule 1.
+
+2. Services
+The Supplier shall provide translation of investment documents services to the Client as described in Schedule 1 (the "Services") with reasonable skill and care, using suitably qualified staff.
+
+3. Fees
+The Client shall pay the annual fee set out in Schedule 1 in equal quarterly instalments, within 30 days of receiving a valid invoice. Fees are exclusive of goods and services tax.
+
+4. Information requests
+The Client may at any time call for documents, reports or data concerning the Services, and the Supplier shall supply them to the Client and, if so requested, to the Regulator.
+
+5. Special termination events
+The Client may terminate this Agreement immediately if the Regulator directs it to do so, or if the Supplier or any sub-contractor has failed to safeguard the confidentiality or integrity of Client Information.
+
+6. Audit and inspection
+The Supplier shall admit the Regulator and any auditor the Regulator appoints to its premises, and shall open its books and its systems to them for audit.
+
+7. Security incidents
+The Supplier shall notify the Client of any security incident affecting Client Information or the Services within 24 hours of becoming aware of it.
+
+8. Protection of information
+The Supplier shall keep Client Information confidential and shall take reasonable care to do so.
+
+9. Termination by the Client
+The Client is free to end this Agreement for convenience at any point during the Term on 30 days' written notice.
+
+10. Location of information
+Client Information shall be stored and processed only in Singapore and Japan. The Supplier shall not move it to any other country without the Client's prior written consent.
+
+11. Disclosure
+Disclosure of Client Information to third parties is prohibited save as required by law. The Supplier shall give the Client immediate written notice of any such legal requirement unless the law forbids it.
+
+12. Continuity of service
+A disaster recovery plan covering the Services must be kept up to date. The Supplier shall exercise it every year and send the Client a report of each exercise.
+
+13. Sub-contractors
+The Supplier shall notify the Client in writing before engaging any sub-contractor for the Services, and remains fully responsible for the acts and omissions of its sub-contractors.
+
+14. Intellectual property
+Each party keeps its own intellectual property. The Supplier grants the Client a non-exclusive licence to use any deliverables for its internal business during and after the Term.
+
+15. Liability
+Neither party limits its liability for fraud, death or personal injury. Subject to that, each party's total liability in any contract year is limited to 150% of the annual fee.
+
+16. Material breach
+Either party may terminate this Agreement if the other commits a material breach and fails to remedy it within 30 days of written notice.
+
+17. Force majeure
+Neither party is liable for delay caused by events beyond its reasonable control, provided that it tells the other party promptly and resumes performance as soon as it can.
+
+18. Governing law
+This Agreement is governed by the laws of Singapore, and the parties submit to the courts of Singapore.
+
+19. General
+This Agreement is the entire agreement between the parties on its subject. Changes must be in writing and signed by both parties. If a schedule conflicts with a clause, the schedule prevails.
+
+SCHEDULE 1: COMMERCIAL TERMS
+Supplier group: the Supplier is a member of Dovetail.
+Services: translation of investment documents.
+Annual fee: SGD 72,000.
+Commencement date: 1 October 2025.
+Expiry date: 30 September 2027.
+Hosting: the Services run on infrastructure operated by Halden Data Centres.
+
+SCHEDULE 2: SPECIAL TERMS
+1. The Supplier's standard holiday calendar for Singapore applies to the support desk.
+2. The parties shall hold a service review meeting every quarter, by video call unless they agree otherwise.

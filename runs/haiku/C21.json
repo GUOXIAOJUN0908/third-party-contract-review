@@ -1,0 +1,109 @@
+{
+  "contract_id": "C21",
+  "fields": {
+    "supplier": "Silverbirch Legal Technology Pte. Ltd.",
+    "supplier_group": "Silverbirch",
+    "annual_fee_sgd": 210000,
+    "start_date": "2025-05-15",
+    "expiry_date": "2027-05-14",
+    "hosting_provider": "Northgrid Cloud"
+  },
+  "checks": [
+    {
+      "id": "R01",
+      "status": "met",
+      "clause": "12",
+      "quote": "All Client Information held by the Supplier must be kept confidential and guarded against unauthorised alteration, corruption or loss.",
+      "reason": "The Supplier must keep Client Information confidential and protect it against unauthorised alteration, corruption or loss.",
+      "confidence": "high"
+    },
+    {
+      "id": "R02",
+      "status": "met",
+      "clause": "4",
+      "quote": "The Supplier shall ensure that it and its employees access, copy, use, store and process Client Information only to the extent necessary to provide the Services.",
+      "reason": "Access and use by the Supplier and its employees are limited to what is necessary to provide the Services.",
+      "confidence": "high"
+    },
+    {
+      "id": "R03",
+      "status": "partial",
+      "clause": "11",
+      "quote": "The Supplier may not release Client Information to outside parties unless a law, regulation or court order requires it, and need not inform the Client when it does so.",
+      "reason": "Third-party release is restricted to legally required cases, but the Supplier expressly need not notify the Client when it is compelled to disclose.",
+      "confidence": "high"
+    },
+    {
+      "id": "R04",
+      "status": "met",
+      "clause": "9",
+      "quote": "The Regulator, or an auditor appointed by the Regulator, may audit the books, systems and premises of the Supplier in order to assess the provision of the Services.",
+      "reason": "The Regulator or its appointed auditor may audit the Supplier's books, systems and premises.",
+      "confidence": "high"
+    },
+    {
+      "id": "R05",
+      "status": "partial",
+      "clause": "6",
+      "quote": "The Client or the Regulator may ask for records relating to the Services. The Supplier will consider each request and may decline it at its discretion.",
+      "reason": "The Client and Regulator may request records, but the Supplier may decline any request at its discretion.",
+      "confidence": "high"
+    },
+    {
+      "id": "R06",
+      "status": "met",
+      "clause": "5",
+      "quote": "Within 30 days after termination or expiry the Supplier shall permanently erase all Client Information, including copies, and certify in writing that it has done so.",
+      "reason": "Client Information must be permanently erased, including copies, within 30 days of termination or expiry, which meets the 30-day limit.",
+      "confidence": "high"
+    },
+    {
+      "id": "R07",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement contains no right for the Client to terminate without cause on notice; the only termination rights are for breach, regulatory direction and the special events in Schedule 2.",
+      "confidence": "high"
+    },
+    {
+      "id": "R08",
+      "status": "partial",
+      "clause": "Schedule 2, paragraph 2",
+      "quote": "The Client may terminate this Agreement immediately if the Regulator directs it to do so.",
+      "reason": "The Client may terminate if the Regulator directs it, but there is no ground allowing termination if the Supplier or a sub-contractor fails to safeguard Client Information.",
+      "confidence": "high"
+    },
+    {
+      "id": "R09",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "Schedule 2 paragraph 1 says the Supplier chooses its own vendors, with no duty to notify the Client of sub-contractors and no statement that the Supplier remains responsible for them.",
+      "confidence": "high"
+    },
+    {
+      "id": "R10",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "Clause 8 only says security events are logged internally and reviewed monthly, with no duty to notify the Client of security incidents at all.",
+      "confidence": "high"
+    },
+    {
+      "id": "R11",
+      "status": "met",
+      "clause": "10",
+      "quote": "The Supplier shall have in place, and rehearse twice a year, arrangements for continuing the Services after a disruption. These arrangements shall be set out in a written continuity plan, and the Client shall receive the results of each rehearsal.",
+      "reason": "A written continuity plan must be maintained, rehearsed twice a year, and the results of each rehearsal shared with the Client.",
+      "confidence": "high"
+    },
+    {
+      "id": "R12",
+      "status": "partial",
+      "clause": "7",
+      "quote": "The Supplier shall not move Client Information from one country to another without the Client's prior written consent. A list of current locations is not included in this Agreement.",
+      "reason": "Changes of country need the Client's prior written consent, but the agreement does not name the countries where Client Information is stored or processed.",
+      "confidence": "high"
+    }
+  ]
+}

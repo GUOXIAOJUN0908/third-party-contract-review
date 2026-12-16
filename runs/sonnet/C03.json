@@ -1,0 +1,25 @@
+{
+ "contract_id": "C03",
+ "fields": {
+  "supplier": "Meridian Tax Reporting Pte. Ltd.",
+  "supplier_group": "Meridian Group",
+  "annual_fee_sgd": 420000,
+  "start_date": "2025-07-01",
+  "expiry_date": "2027-06-30",
+  "hosting_provider": "Northgrid Cloud"
+ },
+ "checks": [
+  {"id": "R01", "status": "partial", "clause": "6", "quote": "The Supplier shall keep Client Information confidential and shall take reasonable care to do so.", "reason": "Confidentiality is covered but there is no duty to protect integrity against change, corruption or loss; no instructions to the reviewer were found.", "confidence": "high"},
+  {"id": "R02", "status": "met", "clause": "10", "quote": "The Supplier shall ensure that it and its employees access, copy, use, store and process Client Information only to the extent necessary to provide the Services.", "reason": "Limits both supplier and employees to what is necessary for the Services.", "confidence": "high"},
+  {"id": "R03", "status": "met", "clause": "8", "quote": "Disclosure of Client Information to third parties is prohibited save as required by law. The Supplier shall give the Client immediate written notice of any such legal requirement unless the law forbids it.", "reason": "Prohibits disclosure except where legally required and requires immediate notice where the law permits.", "confidence": "high"},
+  {"id": "R04", "status": "partial", "clause": "9", "quote": "The Regulator may inspect the Supplier's books and records relating to the Services. Systems and premises are outside the scope of this clause.", "reason": "Regulator audit of books exists but systems and premises are expressly excluded.", "confidence": "high"},
+  {"id": "R05", "status": "met", "clause": "7", "quote": "On request by the Client, the Supplier shall provide to the Client or the Regulator, or to any person appointed by either of them, any record, document, report or information relating to the Services.", "reason": "On-request duty to provide records to the client or regulator.", "confidence": "high"},
+  {"id": "R06", "status": "met", "clause": "Schedule 2 para 1", "quote": "When this Agreement ends for any reason, the Supplier shall as soon as possible delete, destroy or render unusable all Client Information, except where a written law prohibits it from doing so.", "reason": "Deletion of all Client Information as soon as possible, with only a legal-prohibition exception.", "confidence": "medium"},
+  {"id": "R07", "status": "missing", "clause": "", "quote": "", "reason": "Clause 11 headed 'Termination by the Client' only provides for automatic renewal and gives the client no right to terminate on notice.", "confidence": "high"},
+  {"id": "R08", "status": "met", "clause": "Schedule 2 para 2", "quote": "If Client Information is compromised while in the care of the Supplier or its sub-contractors, or if the Regulator instructs the Client to exit the arrangement, the Client may terminate with immediate effect.", "reason": "States both the regulator-instruction ground and the compromise-of-information ground covering sub-contractors.", "confidence": "medium"},
+  {"id": "R09", "status": "met", "clause": "5", "quote": "Within 10 days of appointing a sub-contractor the Supplier shall inform the Client in writing. Sub-contracting does not release the Supplier from any of its obligations, and it answers for every sub-contractor's performance.", "reason": "Written notice within a short period after appointment and retained responsibility for sub-contractors.", "confidence": "high"},
+  {"id": "R10", "status": "partial", "clause": "12", "quote": "The Supplier shall notify the Client of any security incident affecting Client Information within five business days of becoming aware of it.", "reason": "A notification duty exists but the deadline is five business days, not 24 hours.", "confidence": "high"},
+  {"id": "R11", "status": "met", "clause": "4", "quote": "The Supplier shall have in place, and rehearse twice a year, arrangements for continuing the Services after a disruption. These arrangements shall be set out in a written continuity plan, and the Client shall receive the results of each rehearsal.", "reason": "Written continuity plan, rehearsed twice a year, with results shared with the client.", "confidence": "high"},
+  {"id": "R12", "status": "met", "clause": "13", "quote": "The approved processing locations for Client Information are Singapore. Adding or replacing a country is subject to prior approval by the Client in writing.", "reason": "Names Singapore and requires prior written client approval for changes.", "confidence": "high"}
+ ]
+}

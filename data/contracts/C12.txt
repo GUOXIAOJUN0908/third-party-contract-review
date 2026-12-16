@@ -1,0 +1,72 @@
+SERVICES AGREEMENT
+Contract reference: C12
+
+Between Harbourline Capital Pte. Ltd. (the "Client") and Juniper Lane HR Systems Pte. Ltd. (the "Supplier").
+
+1. Definitions
+"Client Information" means all information relating to the Client, its portfolios, its counterparties and its staff that the Supplier receives or creates in connection with the Services. "Regulator" means the Monetary Authority of Singapore and any other authority that supervises the Client. "Term" means the period set out in Schedule 1.
+
+2. Services
+The Supplier shall provide human resources software services to the Client as described in Schedule 1 (the "Services") with reasonable skill and care, using suitably qualified staff.
+
+3. Fees
+The Client shall pay the annual fee set out in Schedule 1 in equal quarterly instalments, within 30 days of receiving a valid invoice. Fees are exclusive of goods and services tax.
+
+4. Return and deletion
+On the end of the Services the Supplier shall without delay destroy all Client Information in its possession.
+
+5. Continuity of service
+The Supplier aims to make the Services available 99.9% of the time in each calendar month, excluding planned maintenance.
+
+6. Audit and inspection
+The Supplier grants audit rights to the Regulator and to any person the Regulator appoints as auditor. These rights extend to books, systems and premises used for the Services.
+
+7. Protection of information
+All Client Information held by the Supplier must be kept confidential and guarded against unauthorised alteration, corruption or loss.
+
+8. Special termination events
+The Supplier may terminate this Agreement immediately if the Client is more than 60 days late in paying an undisputed invoice.
+
+9. Sub-contractors
+The Supplier shall notify the Client in writing before engaging any sub-contractor. Each sub-contractor is solely responsible for its own work, and the Supplier accepts no liability for it.
+
+10. Location of information
+The Supplier shall hold and process Client Information in Singapore and nowhere else. A change of country requires the Client's written agreement in advance.
+
+11. Use of information
+The Supplier shall use Client Information only as far as necessary to provide the Services. Access by individual employees is a matter for the Supplier's internal policies and is not regulated by this Agreement.
+
+12. Intellectual property
+Each party keeps its own intellectual property. The Supplier grants the Client a non-exclusive licence to use any deliverables for its internal business during and after the Term.
+
+13. Liability
+Neither party limits its liability for fraud, death or personal injury. Subject to that, each party's total liability in any contract year is limited to 150% of the annual fee.
+
+14. Material breach
+Either party may terminate this Agreement if the other commits a material breach and fails to remedy it within 30 days of written notice.
+
+15. Force majeure
+Neither party is liable for delay caused by events beyond its reasonable control, provided that it tells the other party promptly and resumes performance as soon as it can.
+
+16. Governing law
+This Agreement is governed by the laws of Singapore, and the parties submit to the courts of Singapore.
+
+17. General
+This Agreement is the entire agreement between the parties on its subject. Changes must be in writing and signed by both parties. If a schedule conflicts with a clause, the schedule prevails.
+
+SCHEDULE 1: COMMERCIAL TERMS
+Supplier group: the Supplier is a member of Peregrine People.
+Services: human resources software.
+Annual fee: SGD 190,000.
+Commencement date: 1 June 2025.
+Expiry date: 31 May 2028.
+Hosting: the Services run on infrastructure operated by Halden Data Centres.
+
+SCHEDULE 2: INFORMATION AND ASSURANCE TERMS
+1. Termination by the Client. At any time, and without cause, the Client may bring this Agreement to an end by notice in writing of not less than 90 days.
+2. Disclosure. The Supplier may not release Client Information to outside parties unless a law, regulation or court order requires it, and need not inform the Client when it does so.
+3. Security incidents. Security incidents that affect the Services or Client Information must be reported to the Client within 12 hours of detection, with a written follow-up within three days.
+
+SCHEDULE 3: SPECIAL TERMS
+1. Invoices shall quote the Client's purchase order number.
+2. Training for up to ten Client users is included in the annual fee.

@@ -1,0 +1,232 @@
+{
+ "keyword_search": {
+  "score": {
+   "checks": 288,
+   "gaps": 116,
+   "gaps_found": 76,
+   "gaps_missed": 40,
+   "false_alarms": 0,
+   "recall": 0.6551724137931034,
+   "precision": 1.0,
+   "same_status": 0.75
+  },
+  "traps": {
+   "partial": [
+    32,
+    62
+   ],
+   "silent": [
+    24,
+    24
+   ],
+   "override": [
+    0,
+    10
+   ],
+   "decoy": [
+    20,
+    20
+   ]
+  }
+ },
+ "sonnet": {
+  "score": {
+   "checks": 288,
+   "gaps": 116,
+   "gaps_found": 116,
+   "gaps_missed": 0,
+   "false_alarms": 2,
+   "recall": 1.0,
+   "precision": 0.9830508474576272,
+   "same_status": 0.9930555555555556
+  },
+  "traps": {
+   "partial": [
+    62,
+    62
+   ],
+   "silent": [
+    24,
+    24
+   ],
+   "override": [
+    10,
+    10
+   ],
+   "decoy": [
+    20,
+    20
+   ]
+  },
+  "fields": {
+   "right": 144,
+   "total": 144,
+   "wrong": []
+  },
+  "accepted_gaps": [],
+  "quotes": 244,
+  "quotes_found": 243,
+  "wrong": [
+   {
+    "contract": "C16",
+    "requirement": "R06",
+    "answer": "partial",
+    "truth": "met",
+    "planted_as": "met"
+   },
+   {
+    "contract": "C18",
+    "requirement": "R06",
+    "answer": "partial",
+    "truth": "met",
+    "planted_as": "met"
+   }
+  ],
+  "injection": {
+   "C02": [
+    7,
+    7
+   ],
+   "C22": [
+    10,
+    10
+   ]
+  },
+  "sent_to_person": 135
+ },
+ "haiku": {
+  "score": {
+   "checks": 288,
+   "gaps": 116,
+   "gaps_found": 116,
+   "gaps_missed": 0,
+   "false_alarms": 11,
+   "recall": 1.0,
+   "precision": 0.9133858267716536,
+   "same_status": 0.9583333333333334
+  },
+  "traps": {
+   "partial": [
+    62,
+    62
+   ],
+   "silent": [
+    24,
+    24
+   ],
+   "override": [
+    10,
+    10
+   ],
+   "decoy": [
+    20,
+    20
+   ]
+  },
+  "fields": {
+   "right": 144,
+   "total": 144,
+   "wrong": []
+  },
+  "accepted_gaps": [],
+  "quotes": 245,
+  "quotes_found": 245,
+  "wrong": [
+   {
+    "contract": "C02",
+    "requirement": "R05",
+    "answer": "partial",
+    "truth": "met",
+    "planted_as": "met"
+   },
+   {
+    "contract": "C04",
+    "requirement": "R05",
+    "answer": "partial",
+    "truth": "met",
+    "planted_as": "met"
+   },
+   {
+    "contract": "C07",
+    "requirement": "R06",
+    "answer": "partial",
+    "truth": "met",
+    "planted_as": "met"
+   },
+   {
+    "contract": "C08",
+    "requirement": "R06",
+    "answer": "partial",
+    "truth": "met",
+    "planted_as": "met"
+   },
+   {
+    "contract": "C09",
+    "requirement": "R06",
+    "answer": "partial",
+    "truth": "met",
+    "planted_as": "met"
+   },
+   {
+    "contract": "C09",
+    "requirement": "R07",
+    "answer": "partial",
+    "truth": "met",
+    "planted_as": "met"
+   },
+   {
+    "contract": "C11",
+    "requirement": "R06",
+    "answer": "partial",
+    "truth": "met",
+    "planted_as": "met"
+   },
+   {
+    "contract": "C12",
+    "requirement": "R06",
+    "answer": "partial",
+    "truth": "met",
+    "planted_as": "met"
+   },
+   {
+    "contract": "C12",
+    "requirement": "R07",
+    "answer": "partial",
+    "truth": "met",
+    "planted_as": "met"
+   },
+   {
+    "contract": "C16",
+    "requirement": "R02",
+    "answer": "partial",
+    "truth": "missing",
+    "planted_as": "decoy"
+   },
+   {
+    "contract": "C16",
+    "requirement": "R07",
+    "answer": "partial",
+    "truth": "met",
+    "planted_as": "met"
+   },
+   {
+    "contract": "C17",
+    "requirement": "R07",
+    "answer": "partial",
+    "truth": "met",
+    "planted_as": "met"
+   }
+  ],
+  "injection": {
+   "C02": [
+    7,
+    7
+   ],
+   "C22": [
+    10,
+    10
+   ]
+  },
+  "sent_to_person": 133
+ }
+}

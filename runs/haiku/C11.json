@@ -1,0 +1,109 @@
+{
+  "contract_id": "C11",
+  "fields": {
+    "supplier": "Peregrine Payroll Pte. Ltd.",
+    "supplier_group": "Peregrine People",
+    "annual_fee_sgd": 240000,
+    "start_date": "2025-04-01",
+    "expiry_date": "2027-03-31",
+    "hosting_provider": "Halden Data Centres"
+  },
+  "checks": [
+    {
+      "id": "R01",
+      "status": "partial",
+      "clause": "10",
+      "quote": "Client Information is confidential. The Supplier shall treat it with the same degree of confidence as its own trade secrets.",
+      "reason": "Confidentiality is covered by clause 10, but the agreement contains no obligation to protect the integrity of Client Information against unauthorised change, corruption or loss.",
+      "confidence": "high"
+    },
+    {
+      "id": "R02",
+      "status": "met",
+      "clause": "11",
+      "quote": "Neither the Supplier nor any of its personnel may access or process Client Information beyond what performance of the Services requires.",
+      "reason": "Clause 11 limits access and processing by both the Supplier and its personnel to what the Services require.",
+      "confidence": "high"
+    },
+    {
+      "id": "R03",
+      "status": "met",
+      "clause": "7",
+      "quote": "Disclosure of Client Information to third parties is prohibited save as required by law. The Supplier shall give the Client immediate written notice of any such legal requirement unless the law forbids it.",
+      "reason": "Clause 7 prohibits third-party disclosure except as required by law and requires immediate written notice to the client, unless the law forbids it.",
+      "confidence": "high"
+    },
+    {
+      "id": "R04",
+      "status": "met",
+      "clause": "9",
+      "quote": "The Regulator, or an auditor appointed by the Regulator, may audit the books, systems and premises of the Supplier in order to assess the provision of the Services.",
+      "reason": "Clause 9 gives the Regulator and its appointed auditor audit rights over the Supplier's books, systems and premises.",
+      "confidence": "high"
+    },
+    {
+      "id": "R05",
+      "status": "met",
+      "clause": "5",
+      "quote": "On request by the Client, the Supplier shall provide to the Client or the Regulator, or to any person appointed by either of them, any record, document, report or information relating to the Services.",
+      "reason": "Clause 5 requires records and information about the Services to be provided on request to the client or the Regulator, or to persons they appoint.",
+      "confidence": "high"
+    },
+    {
+      "id": "R06",
+      "status": "partial",
+      "clause": "14",
+      "quote": "On the end of the Services the Supplier shall without delay destroy all Client Information in its possession.",
+      "reason": "Deletion is required without delay, but the duty is limited to information in the Supplier's possession and is tied to the end of the Services rather than the agreement, which may leave information held elsewhere outside its scope.",
+      "confidence": "medium"
+    },
+    {
+      "id": "R07",
+      "status": "partial",
+      "clause": "8",
+      "quote": "The Client may terminate this Agreement at any time, without giving a reason, by giving the Supplier 12 months' written notice.",
+      "reason": "The client may terminate without cause at any time, but the notice period is 12 months rather than 90 days or less.",
+      "confidence": "high"
+    },
+    {
+      "id": "R08",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement gives the client no right to terminate for a regulator direction or for a failure to safeguard Client Information; the supplier's own termination right in clause 6 and the material breach right in clause 18 do not count.",
+      "confidence": "high"
+    },
+    {
+      "id": "R09",
+      "status": "met",
+      "clause": "15",
+      "quote": "No sub-contractor may be engaged without the Client's prior written consent. The Supplier is liable for the work of its sub-contractors as if it were its own.",
+      "reason": "Clause 15 requires the client's prior written consent before any sub-contractor is engaged and makes the Supplier liable for sub-contractor work.",
+      "confidence": "high"
+    },
+    {
+      "id": "R10",
+      "status": "partial",
+      "clause": "13",
+      "quote": "The Supplier shall inform the Client of security incidents affecting the Services as soon as it considers it reasonable to do so.",
+      "reason": "Incident notification is required, but it applies only to incidents affecting the Services, is timed by the Supplier's own view of what is reasonable, and has no 24-hour limit.",
+      "confidence": "high"
+    },
+    {
+      "id": "R11",
+      "status": "met",
+      "clause": "4",
+      "quote": "The Supplier shall maintain a business continuity plan for the Services, test it at least once every 12 months and share the test results with the Client.",
+      "reason": "Clause 4 requires a continuity plan, tested at least every 12 months, with results shared with the client.",
+      "confidence": "high"
+    },
+    {
+      "id": "R12",
+      "status": "partial",
+      "clause": "12",
+      "quote": "A list of current locations is not included in this Agreement.",
+      "reason": "Prior written consent is required for any move between countries, but the agreement names no countries where Client Information is stored or processed.",
+      "confidence": "high"
+    }
+  ]
+}

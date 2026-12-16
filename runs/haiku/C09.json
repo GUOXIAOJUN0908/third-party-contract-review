@@ -1,0 +1,109 @@
+{
+  "contract_id": "C09",
+  "fields": {
+    "supplier": "Beacon Screening Asia Pte. Ltd.",
+    "supplier_group": "Beacon Analytics",
+    "annual_fee_sgd": 510000,
+    "start_date": "2025-02-01",
+    "expiry_date": "2027-01-31",
+    "hosting_provider": "Stratus Peak"
+  },
+  "checks": [
+    {
+      "id": "R01",
+      "status": "partial",
+      "clause": "Schedule 2, paragraph 2",
+      "quote": "Client Information is confidential. The Supplier shall treat it with the same degree of confidence as its own trade secrets.",
+      "reason": "Confidentiality is covered by Schedule 2, but the agreement contains no obligation to protect the integrity of Client Information against unauthorised change, corruption or loss.",
+      "confidence": "high"
+    },
+    {
+      "id": "R02",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 1",
+      "quote": "Neither the Supplier nor any of its personnel may access or process Client Information beyond what performance of the Services requires.",
+      "reason": "Schedule 2 limits access and processing by both the Supplier and its personnel to what the Services require.",
+      "confidence": "high"
+    },
+    {
+      "id": "R03",
+      "status": "met",
+      "clause": "4",
+      "quote": "No Client Information may be passed to anyone outside the Supplier, except where a law or court order requires it. Where that happens the Supplier shall, if legally able, tell the Client without delay.",
+      "reason": "Clause 4 bars disclosure outside the Supplier except where a law or court order requires it, and requires notice to the client without delay where legally able.",
+      "confidence": "high"
+    },
+    {
+      "id": "R04",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement gives no audit right to the Regulator or its appointed auditor; the independent audit of the Supplier's own financial statements in clause 6 does not count.",
+      "confidence": "high"
+    },
+    {
+      "id": "R05",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 3",
+      "quote": "On request by the Client, the Supplier shall provide to the Client or the Regulator, or to any person appointed by either of them, any record, document, report or information relating to the Services.",
+      "reason": "Schedule 2 requires records and information about the Services to be provided on request to the client or the Regulator, or to persons they appoint.",
+      "confidence": "high"
+    },
+    {
+      "id": "R06",
+      "status": "partial",
+      "clause": "10",
+      "quote": "When this Agreement ends for any reason, the Supplier shall as soon as possible delete, destroy or render unusable all Client Information, except where a written law prohibits it from doing so.",
+      "reason": "Deletion at exit is required as soon as possible, but the duty is subject to a carve-out where written law prohibits deletion.",
+      "confidence": "medium"
+    },
+    {
+      "id": "R07",
+      "status": "partial",
+      "clause": "11",
+      "quote": "At any time, and without cause, the Client may bring this Agreement to an end by notice in writing of not less than 90 days.",
+      "reason": "The termination-on-notice right is available at any time, but the wording sets a minimum of 90 days without a cap, so the notice period could exceed 90 days.",
+      "confidence": "medium"
+    },
+    {
+      "id": "R08",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement has no right to terminate for a regulator direction or for a failure to safeguard Client Information; the general notice and material breach rights do not count.",
+      "confidence": "high"
+    },
+    {
+      "id": "R09",
+      "status": "met",
+      "clause": "9",
+      "quote": "Within 10 days of appointing a sub-contractor the Supplier shall inform the Client in writing. Sub-contracting does not release the Supplier from any of its obligations, and it answers for every sub-contractor's performance.",
+      "reason": "Clause 9 requires written notice within 10 days of appointing a sub-contractor and keeps the Supplier responsible for sub-contractor performance.",
+      "confidence": "high"
+    },
+    {
+      "id": "R10",
+      "status": "met",
+      "clause": "8",
+      "quote": "The Supplier shall notify the Client of any security incident affecting Client Information or the Services within 24 hours of becoming aware of it.",
+      "reason": "Clause 8 requires notice of security incidents affecting Client Information or the Services within 24 hours of becoming aware.",
+      "confidence": "high"
+    },
+    {
+      "id": "R11",
+      "status": "partial",
+      "clause": "7",
+      "quote": "The Supplier shall maintain a business continuity plan for the Services.",
+      "reason": "A business continuity plan must be maintained, but the agreement contains no obligation to test it at least every 12 months or to share the results with the client.",
+      "confidence": "high"
+    },
+    {
+      "id": "R12",
+      "status": "met",
+      "clause": "5",
+      "quote": "The approved processing locations for Client Information are Singapore and Germany. Adding or replacing a country is subject to prior approval by the Client in writing.",
+      "reason": "Clause 5 names Singapore and Germany as the approved locations and requires the client's prior written approval for any change.",
+      "confidence": "high"
+    }
+  ]
+}

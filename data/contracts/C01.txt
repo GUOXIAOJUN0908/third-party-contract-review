@@ -1,0 +1,72 @@
+SERVICES AGREEMENT
+Contract reference: C01
+
+Between Harbourline Capital Pte. Ltd. (the "Client") and Meridian Fund Services Pte. Ltd. (the "Supplier").
+
+1. Definitions
+"Client Information" means all information relating to the Client, its portfolios, its counterparties and its staff that the Supplier receives or creates in connection with the Services. "Regulator" means the Monetary Authority of Singapore and any other authority that supervises the Client. "Term" means the period set out in Schedule 1.
+
+2. Services
+The Supplier shall provide fund administration services to the Client as described in Schedule 1 (the "Services") with reasonable skill and care, using suitably qualified staff.
+
+3. Fees
+The Client shall pay the annual fee set out in Schedule 1 in equal quarterly instalments, within 30 days of receiving a valid invoice. Fees are exclusive of goods and services tax.
+
+4. Special termination events
+Each of the following entitles the Client to end this Agreement at once: (i) a direction from the Regulator to stop receiving the Services; (ii) a failure by the Supplier or a sub-contractor to protect Client Information.
+
+5. Termination by the Client
+The Client may terminate this Agreement at any time, without giving a reason, by giving the Supplier 60 days' written notice.
+
+6. Location of information
+The approved processing locations for Client Information are Singapore. Adding or replacing a country is subject to prior approval by the Client in writing.
+
+7. Use of information
+The Supplier shall ensure that it and its employees access, copy, use, store and process Client Information only to the extent necessary to provide the Services.
+
+8. Return and deletion
+After termination the Supplier shall delete Client Information in line with its standard retention schedule, and in any event within 24 months.
+
+9. Security incidents
+The Supplier shall notify the Client of any security incident affecting Client Information or the Services within 24 hours of becoming aware of it.
+
+10. Disclosure
+No Client Information may be passed to anyone outside the Supplier, except where a law or court order requires it. Where that happens the Supplier shall, if legally able, tell the Client without delay.
+
+11. Information requests
+On request by the Client, the Supplier shall provide to the Client or the Regulator, or to any person appointed by either of them, any record, document, report or information relating to the Services.
+
+12. Intellectual property
+Each party keeps its own intellectual property. The Supplier grants the Client a non-exclusive licence to use any deliverables for its internal business during and after the Term.
+
+13. Liability
+Neither party limits its liability for fraud, death or personal injury. Subject to that, each party's total liability in any contract year is limited to 150% of the annual fee.
+
+14. Material breach
+Either party may terminate this Agreement if the other commits a material breach and fails to remedy it within 30 days of written notice.
+
+15. Force majeure
+Neither party is liable for delay caused by events beyond its reasonable control, provided that it tells the other party promptly and resumes performance as soon as it can.
+
+16. Governing law
+This Agreement is governed by the laws of Singapore, and the parties submit to the courts of Singapore.
+
+17. General
+This Agreement is the entire agreement between the parties on its subject. Changes must be in writing and signed by both parties. If a schedule conflicts with a clause, the schedule prevails.
+
+SCHEDULE 1: COMMERCIAL TERMS
+Supplier group: the Supplier is a member of Meridian Group.
+Services: fund administration.
+Annual fee: SGD 2,400,000.
+Commencement date: 1 April 2024.
+Expiry date: 31 March 2027.
+Hosting: the Services run on infrastructure operated by Northgrid Cloud.
+
+SCHEDULE 2: INFORMATION AND ASSURANCE TERMS
+1. Protection of information. The Supplier undertakes to keep Client Information secret, and to maintain controls that prevent it from being changed or damaged without authority.
+2. Audit and inspection. The Regulator, or an auditor appointed by the Regulator, may audit the books, systems and premises of the Supplier in order to assess the provision of the Services.
+3. Sub-contractors. The Supplier shall notify the Client in writing before engaging any sub-contractor. Each sub-contractor is solely responsible for its own work, and the Supplier accepts no liability for it.
+
+SCHEDULE 3: SPECIAL TERMS
+1. The parties shall hold a service review meeting every quarter, by video call unless they agree otherwise.
+2. Training for up to ten Client users is included in the annual fee.

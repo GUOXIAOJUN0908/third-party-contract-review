@@ -1,0 +1,8 @@
+{
+ "label": "Claude Sonnet 5.5",
+ "model": "claude-sonnet-5-5",
+ "date": "2026-12-16",
+ "how": "Claude Code subagents, four sessions of six agreements each, given only the prompt in tprm/prompt.py and the agreements. Not an API run: `python -m tprm live` sends the same prompt through the API, one request per agreement.",
+ "prompt": "written before either run and not changed afterwards",
+ "answers": "saved as returned, including known errors"
+}

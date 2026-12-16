@@ -1,0 +1,109 @@
+{
+  "contract_id": "C19",
+  "fields": {
+    "supplier": "Dovetail Translation Services Pte. Ltd.",
+    "supplier_group": "Dovetail",
+    "annual_fee_sgd": 72000,
+    "start_date": "2025-10-01",
+    "expiry_date": "2027-09-30",
+    "hosting_provider": "Halden Data Centres"
+  },
+  "checks": [
+    {
+      "id": "R01",
+      "status": "partial",
+      "clause": "8",
+      "quote": "The Supplier shall keep Client Information confidential and shall take reasonable care to do so.",
+      "reason": "Confidentiality is covered, but no clause requires the Supplier to protect the integrity of Client Information against unauthorised change, corruption or loss; clause 5 only refers to integrity as a termination trigger.",
+      "confidence": "high"
+    },
+    {
+      "id": "R02",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "No clause limits the Supplier's or its employees' access to and use of Client Information to what is necessary to provide the Services.",
+      "confidence": "high"
+    },
+    {
+      "id": "R03",
+      "status": "met",
+      "clause": "11",
+      "quote": "Disclosure of Client Information to third parties is prohibited save as required by law. The Supplier shall give the Client immediate written notice of any such legal requirement unless the law forbids it.",
+      "reason": "Third-party disclosure is prohibited except where required by law, and the Client must be notified immediately where the law permits.",
+      "confidence": "high"
+    },
+    {
+      "id": "R04",
+      "status": "met",
+      "clause": "6",
+      "quote": "The Supplier shall admit the Regulator and any auditor the Regulator appoints to its premises, and shall open its books and its systems to them for audit.",
+      "reason": "The Regulator and its appointed auditor may audit the Supplier's premises, books and systems.",
+      "confidence": "high"
+    },
+    {
+      "id": "R05",
+      "status": "met",
+      "clause": "4",
+      "quote": "The Client may at any time call for documents, reports or data concerning the Services, and the Supplier shall supply them to the Client and, if so requested, to the Regulator.",
+      "reason": "The Client can request documents, reports or data about the Services and the Supplier must provide them to the Client or, on request, the Regulator.",
+      "confidence": "high"
+    },
+    {
+      "id": "R06",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement contains no obligation to delete, destroy or make unusable Client Information when it ends.",
+      "confidence": "high"
+    },
+    {
+      "id": "R07",
+      "status": "met",
+      "clause": "9",
+      "quote": "The Client is free to end this Agreement for convenience at any point during the Term on 30 days' written notice.",
+      "reason": "The Client may terminate for convenience at any time on 30 days' notice, which is within the 90-day limit.",
+      "confidence": "high"
+    },
+    {
+      "id": "R08",
+      "status": "met",
+      "clause": "5",
+      "quote": "The Client may terminate this Agreement immediately if the Regulator directs it to do so, or if the Supplier or any sub-contractor has failed to safeguard the confidentiality or integrity of Client Information.",
+      "reason": "The Client may terminate immediately if the Regulator directs it, or if the Supplier or a sub-contractor fails to safeguard Client Information, and both grounds are stated.",
+      "confidence": "high"
+    },
+    {
+      "id": "R09",
+      "status": "met",
+      "clause": "13",
+      "quote": "The Supplier shall notify the Client in writing before engaging any sub-contractor for the Services, and remains fully responsible for the acts and omissions of its sub-contractors.",
+      "reason": "The Supplier must notify the Client in writing before engaging any sub-contractor and remains responsible for their acts and omissions.",
+      "confidence": "high"
+    },
+    {
+      "id": "R10",
+      "status": "met",
+      "clause": "7",
+      "quote": "The Supplier shall notify the Client of any security incident affecting Client Information or the Services within 24 hours of becoming aware of it.",
+      "reason": "Security incidents must be notified within 24 hours of the Supplier becoming aware of them.",
+      "confidence": "high"
+    },
+    {
+      "id": "R11",
+      "status": "met",
+      "clause": "12",
+      "quote": "A disaster recovery plan covering the Services must be kept up to date. The Supplier shall exercise it every year and send the Client a report of each exercise.",
+      "reason": "A disaster recovery plan must be maintained, tested every year, and each test report sent to the Client.",
+      "confidence": "high"
+    },
+    {
+      "id": "R12",
+      "status": "met",
+      "clause": "10",
+      "quote": "Client Information shall be stored and processed only in Singapore and Japan. The Supplier shall not move it to any other country without the Client's prior written consent.",
+      "reason": "The agreement names Singapore and Japan as the only storage and processing countries and requires prior written consent for any change.",
+      "confidence": "high"
+    }
+  ]
+}

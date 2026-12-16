@@ -1,0 +1,109 @@
+{
+  "contract_id": "C17",
+  "fields": {
+    "supplier": "Bluewater Expense Systems Pte. Ltd.",
+    "supplier_group": "Bluewater Software",
+    "annual_fee_sgd": 85000,
+    "start_date": "2025-09-01",
+    "expiry_date": "2027-08-31",
+    "hosting_provider": "Northgrid Cloud"
+  },
+  "checks": [
+    {
+      "id": "R01",
+      "status": "partial",
+      "clause": "10",
+      "quote": "Client Information is confidential. The Supplier shall treat it with the same degree of confidence as its own trade secrets.",
+      "reason": "Clause 10 covers confidentiality, but nothing in the agreement protects the integrity of Client Information against unauthorised change, corruption or loss.",
+      "confidence": "high"
+    },
+    {
+      "id": "R02",
+      "status": "met",
+      "clause": "5",
+      "quote": "Neither the Supplier nor any of its personnel may access or process Client Information beyond what performance of the Services requires.",
+      "reason": "Clause 5 limits both the Supplier and its personnel to access and processing needed for the Services.",
+      "confidence": "high"
+    },
+    {
+      "id": "R03",
+      "status": "met",
+      "clause": "7",
+      "quote": "Disclosure of Client Information to third parties is prohibited save as required by law. The Supplier shall give the Client immediate written notice of any such legal requirement unless the law forbids it.",
+      "reason": "Clause 7 bars third-party disclosure except as required by law and requires immediate notice to the client of any such legal requirement, unless the law forbids it.",
+      "confidence": "high"
+    },
+    {
+      "id": "R04",
+      "status": "partial",
+      "clause": "Schedule 3, paragraph 2",
+      "quote": "Clause 8 does not extend to the Supplier's data centres or other premises, which may not be visited or inspected.",
+      "reason": "Clause 8 gives the Regulator and its appointed auditor access to the Supplier's books and systems, but Schedule 3 excludes the Supplier's data centres and other premises from inspection.",
+      "confidence": "high"
+    },
+    {
+      "id": "R05",
+      "status": "partial",
+      "clause": "Schedule 2, paragraph 1",
+      "quote": "On request by the Client, the Supplier shall provide the Client with records relating to the Services. The Supplier is not obliged to provide records to any other person, including the Regulator.",
+      "reason": "Records must be provided to the client on request, but Schedule 2 expressly excludes the Regulator, so records are not available to the regulator.",
+      "confidence": "high"
+    },
+    {
+      "id": "R06",
+      "status": "met",
+      "clause": "4",
+      "quote": "On the end of the Services the Supplier shall without delay destroy all Client Information in its possession.",
+      "reason": "Clause 4 requires destruction of Client Information without delay at the end of the Services, which meets the as-soon-as-possible standard, though the wording refers to the Services rather than the agreement and sets no fixed limit.",
+      "confidence": "medium"
+    },
+    {
+      "id": "R07",
+      "status": "partial",
+      "clause": "6",
+      "quote": "At any time, and without cause, the Client may bring this Agreement to an end by notice in writing of not less than 90 days.",
+      "reason": "Clause 6 gives a termination right without cause at any time, but sets a minimum notice of 90 days with no upper limit, so the notice period may exceed 90 days.",
+      "confidence": "medium"
+    },
+    {
+      "id": "R08",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 3",
+      "quote": "If Client Information is compromised while in the care of the Supplier or its sub-contractors, or if the Regulator instructs the Client to exit the arrangement, the Client may terminate with immediate effect.",
+      "reason": "Schedule 2 gives a stated right to terminate immediately where the Regulator instructs an exit or Client Information is compromised in the care of the Supplier or its sub-contractors.",
+      "confidence": "high"
+    },
+    {
+      "id": "R09",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 4",
+      "quote": "Within 10 days of appointing a sub-contractor the Supplier shall inform the Client in writing. Sub-contracting does not release the Supplier from any of its obligations, and it answers for every sub-contractor's performance.",
+      "reason": "Schedule 2 requires written notice to the client within 10 days of appointing a sub-contractor and makes the Supplier answerable for sub-contractors' performance.",
+      "confidence": "high"
+    },
+    {
+      "id": "R10",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 2",
+      "quote": "The Supplier shall notify the Client of any security incident affecting Client Information or the Services within 24 hours of becoming aware of it.",
+      "reason": "Schedule 2 requires notice of security incidents affecting Client Information or the Services within 24 hours of the Supplier becoming aware.",
+      "confidence": "high"
+    },
+    {
+      "id": "R11",
+      "status": "partial",
+      "clause": "11",
+      "quote": "The Supplier shall maintain a business continuity plan for the Services.",
+      "reason": "Clause 11 requires a business continuity plan, but there is no obligation to test it at least every 12 months or to share the results with the client.",
+      "confidence": "high"
+    },
+    {
+      "id": "R12",
+      "status": "met",
+      "clause": "9",
+      "quote": "Client Information shall be stored and processed only in Singapore. The Supplier shall not move it to any other country without the Client's prior written consent.",
+      "reason": "Clause 9 names Singapore as the only storage and processing country and requires the client's prior written consent for any move.",
+      "confidence": "high"
+    }
+  ]
+}

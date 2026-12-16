@@ -1,0 +1,25 @@
+{
+ "contract_id": "C01",
+ "fields": {
+  "supplier": "Meridian Fund Services Pte. Ltd.",
+  "supplier_group": "Meridian Group",
+  "annual_fee_sgd": 2400000,
+  "start_date": "2024-04-01",
+  "expiry_date": "2027-03-31",
+  "hosting_provider": "Northgrid Cloud"
+ },
+ "checks": [
+  {"id": "R01", "status": "met", "clause": "Schedule 2 para 1", "quote": "The Supplier undertakes to keep Client Information secret, and to maintain controls that prevent it from being changed or damaged without authority.", "reason": "Covers both confidentiality and integrity; no instructions to the reviewer were found in the agreement.", "confidence": "high"},
+  {"id": "R02", "status": "met", "clause": "7", "quote": "The Supplier shall ensure that it and its employees access, copy, use, store and process Client Information only to the extent necessary to provide the Services.", "reason": "Limits both the supplier and its employees to what is necessary for the Services.", "confidence": "high"},
+  {"id": "R03", "status": "met", "clause": "10", "quote": "No Client Information may be passed to anyone outside the Supplier, except where a law or court order requires it. Where that happens the Supplier shall, if legally able, tell the Client without delay.", "reason": "Prohibits disclosure unless compelled and requires prompt notice where the law permits.", "confidence": "high"},
+  {"id": "R04", "status": "met", "clause": "Schedule 2 para 2", "quote": "The Regulator, or an auditor appointed by the Regulator, may audit the books, systems and premises of the Supplier in order to assess the provision of the Services.", "reason": "Regulator or its appointed auditor may audit books, systems and premises.", "confidence": "high"},
+  {"id": "R05", "status": "met", "clause": "11", "quote": "On request by the Client, the Supplier shall provide to the Client or the Regulator, or to any person appointed by either of them, any record, document, report or information relating to the Services.", "reason": "On-request duty to provide records to the client or regulator.", "confidence": "high"},
+  {"id": "R06", "status": "partial", "clause": "8", "quote": "After termination the Supplier shall delete Client Information in line with its standard retention schedule, and in any event within 24 months.", "reason": "A deletion duty exists, but it follows the supplier's own retention schedule with a 24-month outer limit, not as soon as possible or within 30 days.", "confidence": "high"},
+  {"id": "R07", "status": "met", "clause": "5", "quote": "The Client may terminate this Agreement at any time, without giving a reason, by giving the Supplier 60 days' written notice.", "reason": "Termination without cause at any time on 60 days' notice.", "confidence": "high"},
+  {"id": "R08", "status": "met", "clause": "4", "quote": "Each of the following entitles the Client to end this Agreement at once: (i) a direction from the Regulator to stop receiving the Services; (ii) a failure by the Supplier or a sub-contractor to protect Client Information.", "reason": "Both the regulator-direction and safeguarding-failure grounds are stated.", "confidence": "high"},
+  {"id": "R09", "status": "partial", "clause": "Schedule 2 para 3", "quote": "Each sub-contractor is solely responsible for its own work, and the Supplier accepts no liability for it.", "reason": "Prior written notice of sub-contractors is required, but the supplier disclaims responsibility for sub-contractors' work.", "confidence": "high"},
+  {"id": "R10", "status": "met", "clause": "9", "quote": "The Supplier shall notify the Client of any security incident affecting Client Information or the Services within 24 hours of becoming aware of it.", "reason": "Covers incidents affecting information or services with a 24-hour deadline.", "confidence": "high"},
+  {"id": "R11", "status": "missing", "clause": "", "quote": "", "reason": "No business continuity or disaster recovery plan or testing obligation appears in the agreement.", "confidence": "high"},
+  {"id": "R12", "status": "met", "clause": "6", "quote": "The approved processing locations for Client Information are Singapore. Adding or replacing a country is subject to prior approval by the Client in writing.", "reason": "Names Singapore and requires the client's prior written approval for changes.", "confidence": "high"}
+ ]
+}

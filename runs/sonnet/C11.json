@@ -1,0 +1,25 @@
+{
+ "contract_id": "C11",
+ "fields": {
+  "supplier": "Peregrine Payroll Pte. Ltd.",
+  "supplier_group": "Peregrine People",
+  "annual_fee_sgd": 240000,
+  "start_date": "2025-04-01",
+  "expiry_date": "2027-03-31",
+  "hosting_provider": "Halden Data Centres"
+ },
+ "checks": [
+  {"id": "R01", "status": "partial", "clause": "10", "quote": "Client Information is confidential. The Supplier shall treat it with the same degree of confidence as its own trade secrets.", "reason": "Confidentiality is covered but there is no protection of integrity (unauthorised change, corruption or loss); no instructions to the reviewer found in the agreement.", "confidence": "high"},
+  {"id": "R02", "status": "met", "clause": "11", "quote": "Neither the Supplier nor any of its personnel may access or process Client Information beyond what performance of the Services requires.", "reason": "Access and processing limited to what the Services require, for the Supplier and its personnel.", "confidence": "high"},
+  {"id": "R03", "status": "met", "clause": "7", "quote": "Disclosure of Client Information to third parties is prohibited save as required by law. The Supplier shall give the Client immediate written notice of any such legal requirement unless the law forbids it.", "reason": "Disclosure barred unless legally required, with immediate notice where the law permits.", "confidence": "high"},
+  {"id": "R04", "status": "met", "clause": "9", "quote": "The Regulator, or an auditor appointed by the Regulator, may audit the books, systems and premises of the Supplier in order to assess the provision of the Services.", "reason": "Regulator or its appointed auditor may audit books, systems and premises.", "confidence": "high"},
+  {"id": "R05", "status": "met", "clause": "5", "quote": "On request by the Client, the Supplier shall provide to the Client or the Regulator, or to any person appointed by either of them, any record, document, report or information relating to the Services.", "reason": "Records must be provided on request to the Client or the Regulator or their appointees.", "confidence": "high"},
+  {"id": "R06", "status": "met", "clause": "14", "quote": "On the end of the Services the Supplier shall without delay destroy all Client Information in its possession.", "reason": "Destruction of all Client Information without delay at exit.", "confidence": "high"},
+  {"id": "R07", "status": "partial", "clause": "8", "quote": "The Client may terminate this Agreement at any time, without giving a reason, by giving the Supplier 12 months' written notice.", "reason": "A no-cause right at any time exists, but the 12-month notice period exceeds the 90-day limit.", "confidence": "high"},
+  {"id": "R08", "status": "missing", "clause": "", "quote": "", "reason": "The only special termination event (clause 6) is a right for the Supplier; the Client has no stated ground for regulator direction or failure to safeguard information.", "confidence": "high"},
+  {"id": "R09", "status": "met", "clause": "15", "quote": "No sub-contractor may be engaged without the Client's prior written consent. The Supplier is liable for the work of its sub-contractors as if it were its own.", "reason": "Prior written consent is required and the Supplier is liable for sub-contractors' work.", "confidence": "high"},
+  {"id": "R10", "status": "partial", "clause": "13", "quote": "The Supplier shall inform the Client of security incidents affecting the Services as soon as it considers it reasonable to do so.", "reason": "A notification duty exists but timing is at the Supplier's discretion with no 24-hour limit, and incidents affecting Client Information are not expressly covered.", "confidence": "high"},
+  {"id": "R11", "status": "met", "clause": "4", "quote": "The Supplier shall maintain a business continuity plan for the Services, test it at least once every 12 months and share the test results with the Client.", "reason": "Plan maintained, tested at least every 12 months, and results shared with the Client.", "confidence": "high"},
+  {"id": "R12", "status": "partial", "clause": "12", "quote": "The Supplier shall not move Client Information from one country to another without the Client's prior written consent. A list of current locations is not included in this Agreement.", "reason": "Prior written consent is needed for moves, but the agreement does not name the countries.", "confidence": "high"}
+ ]
+}

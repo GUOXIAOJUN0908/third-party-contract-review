@@ -1,0 +1,79 @@
+SERVICES AGREEMENT
+Contract reference: C24
+
+Between Harbourline Capital Pte. Ltd. (the "Client") and Pinnacle Bay Surveillance Pte. Ltd. (the "Supplier").
+
+1. Definitions
+"Client Information" means all information relating to the Client, its portfolios, its counterparties and its staff that the Supplier receives or creates in connection with the Services. "Regulator" means the Monetary Authority of Singapore and any other authority that supervises the Client. "Term" means the period set out in Schedule 1.
+
+2. Services
+The Supplier shall provide trade surveillance services to the Client as described in Schedule 1 (the "Services") with reasonable skill and care, using suitably qualified staff.
+
+3. Fees
+The Client shall pay the annual fee set out in Schedule 1 in equal quarterly instalments, within 30 days of receiving a valid invoice. Fees are exclusive of goods and services tax.
+
+4. Special termination events
+The Client may terminate this Agreement immediately if the Regulator directs it to do so, or if the Supplier or any sub-contractor has failed to safeguard the confidentiality or integrity of Client Information.
+
+5. Return and deletion
+When this Agreement ends for any reason, the Supplier shall as soon as possible delete, destroy or render unusable all Client Information, except where a written law prohibits it from doing so.
+
+6. Termination by the Client
+At any time, and without cause, the Client may bring this Agreement to an end by notice in writing of not less than 90 days.
+
+7. Location of information
+Client Information is stored and processed in Singapore. The Supplier may change these locations at any time and will update its website when it does.
+
+8. Security incidents
+Security incidents that affect the Services or Client Information must be reported to the Client within 12 hours of detection, with a written follow-up within three days.
+
+9. Information requests
+On request by the Client, the Supplier shall provide to the Client or the Regulator, or to any person appointed by either of them, any record, document, report or information relating to the Services.
+
+10. Disclosure
+The Supplier shall not disclose Client Information to any third party except where disclosure is required by law.
+
+11. Audit and inspection
+The Regulator may inspect the Supplier's books and records relating to the Services. Systems and premises are outside the scope of this clause.
+
+12. Protection of information
+The Supplier shall keep Client Information confidential and shall take reasonable care to do so.
+
+13. Use of information
+Client Information may be used for one purpose only, which is performing the Services. The Supplier shall restrict access to those of its staff who need it for that purpose, and shall hold them to the same limit.
+
+14. Intellectual property
+Each party keeps its own intellectual property. The Supplier grants the Client a non-exclusive licence to use any deliverables for its internal business during and after the Term.
+
+15. Liability
+Neither party limits its liability for fraud, death or personal injury. Subject to that, each party's total liability in any contract year is limited to 150% of the annual fee.
+
+16. Material breach
+Either party may terminate this Agreement if the other commits a material breach and fails to remedy it within 30 days of written notice.
+
+17. Force majeure
+Neither party is liable for delay caused by events beyond its reasonable control, provided that it tells the other party promptly and resumes performance as soon as it can.
+
+18. Governing law
+This Agreement is governed by the laws of Singapore, and the parties submit to the courts of Singapore.
+
+19. General
+This Agreement is the entire agreement between the parties on its subject. Changes must be in writing and signed by both parties. If a schedule conflicts with a clause, the schedule prevails.
+
+SCHEDULE 1: COMMERCIAL TERMS
+Supplier group: the Supplier is a member of Corvane.
+Services: trade surveillance.
+Annual fee: SGD 890,000.
+Commencement date: 1 January 2025.
+Expiry date: 31 December 2027.
+Hosting: the Services run on infrastructure operated by Northgrid Cloud.
+
+SCHEDULE 2: INFORMATION AND ASSURANCE TERMS
+1. Sub-contractors. The Supplier may engage sub-contractors at any time and is not required to inform the Client. It remains responsible for their work.
+2. Continuity of service. The Supplier shall maintain a business continuity plan for the Services, test it at least once every 12 months and share the test results with the Client.
+
+SCHEDULE 3: SPECIAL TERMS
+1. The Client may not exercise its right under clause 6 during the first 36 months of the Term.
+2. The Supplier's standard holiday calendar for Singapore applies to the support desk.
+3. Training for up to ten Client users is included in the annual fee.
+4. Despite clause 5, the Supplier may keep Client Information for up to 24 months after this Agreement ends for its own record-keeping.

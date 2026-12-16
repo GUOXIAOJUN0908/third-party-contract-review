@@ -1,0 +1,25 @@
+{
+ "contract_id": "C16",
+ "fields": {
+  "supplier": "Fennick Valuations Pte. Ltd.",
+  "supplier_group": "Fennick Advisory",
+  "annual_fee_sgd": 450000,
+  "start_date": "2025-03-15",
+  "expiry_date": "2027-03-14",
+  "hosting_provider": "Northgrid Cloud"
+ },
+ "checks": [
+  {"id": "R01", "status": "partial", "clause": "12", "quote": "The Supplier shall keep Client Information confidential and shall take reasonable care to do so.", "reason": "Confidentiality is covered (softened by a reasonable-care standard) but nothing protects integrity against change, corruption or loss; no instructions to the reviewer were found.", "confidence": "high"},
+  {"id": "R02", "status": "missing", "clause": "", "quote": "", "reason": "No clause limits use of Client Information to the Services or restricts staff, and Schedule 2 para 1 affirmatively allows use for any lawful business purpose including developing and marketing new products.", "confidence": "high"},
+  {"id": "R03", "status": "met", "clause": "11", "quote": "No Client Information may be passed to anyone outside the Supplier, except where a law or court order requires it. Where that happens the Supplier shall, if legally able, tell the Client without delay.", "reason": "Disclosure is barred except when legally required and the Client must be told without delay where legally able.", "confidence": "high"},
+  {"id": "R04", "status": "partial", "clause": "Schedule 3 para 2", "quote": "Clause 4 does not extend to the Supplier's data centres or other premises, which may not be visited or inspected.", "reason": "Clause 4 gives the Regulator audit rights over books, systems and premises, but the schedule (which prevails over clauses) removes access to data centres and other premises.", "confidence": "high"},
+  {"id": "R05", "status": "met", "clause": "8", "quote": "The Supplier shall, whenever the Client asks, hand over any records or information about the Services. Delivery shall be made to the Client or directly to the Regulator, as the Client directs.", "reason": "Records must be supplied on request to the Client or the Regulator.", "confidence": "high"},
+  {"id": "R06", "status": "partial", "clause": "9", "quote": "When this Agreement ends for any reason, the Supplier shall as soon as possible delete, destroy or render unusable all Client Information, except where a written law prohibits it from doing so.", "reason": "Deletion as soon as possible is required but is subject to an exception where a written law prohibits it, which slightly weakens the obligation.", "confidence": "medium"},
+  {"id": "R07", "status": "met", "clause": "7", "quote": "At any time, and without cause, the Client may bring this Agreement to an end by notice in writing of not less than 90 days.", "reason": "Termination without cause at any time on 90 days' notice, though 'not less than 90 days' could be read as allowing longer notice.", "confidence": "medium"},
+  {"id": "R08", "status": "missing", "clause": "", "quote": "", "reason": "Clause 5 gives a termination right to the Supplier, not the Client; the Client has no regulator-direction or safeguarding-failure termination ground.", "confidence": "high"},
+  {"id": "R09", "status": "met", "clause": "6", "quote": "Within 10 days of appointing a sub-contractor the Supplier shall inform the Client in writing. Sub-contracting does not release the Supplier from any of its obligations, and it answers for every sub-contractor's performance.", "reason": "Written notice within a short time of appointment and continuing Supplier responsibility are both stated.", "confidence": "high"},
+  {"id": "R10", "status": "missing", "clause": "", "quote": "", "reason": "There is no obligation to notify the Client of security incidents.", "confidence": "high"},
+  {"id": "R11", "status": "met", "clause": "10", "quote": "The Supplier shall have in place, and rehearse twice a year, arrangements for continuing the Services after a disruption. These arrangements shall be set out in a written continuity plan, and the Client shall receive the results of each rehearsal.", "reason": "A written continuity plan is maintained, tested twice a year and results go to the Client.", "confidence": "high"},
+  {"id": "R12", "status": "missing", "clause": "", "quote": "", "reason": "No countries of storage or processing are named and there is no consent requirement for a change of country.", "confidence": "high"}
+ ]
+}

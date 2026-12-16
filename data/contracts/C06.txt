@@ -1,0 +1,71 @@
+SERVICES AGREEMENT
+Contract reference: C06
+
+Between Harbourline Capital Pte. Ltd. (the "Client") and Larkfield Custody Technology Pte. Ltd. (the "Supplier").
+
+1. Definitions
+"Client Information" means all information relating to the Client, its portfolios, its counterparties and its staff that the Supplier receives or creates in connection with the Services. "Regulator" means the Monetary Authority of Singapore and any other authority that supervises the Client. "Term" means the period set out in Schedule 1.
+
+2. Services
+The Supplier shall provide custody reconciliation services to the Client as described in Schedule 1 (the "Services") with reasonable skill and care, using suitably qualified staff.
+
+3. Fees
+The Client shall pay the annual fee set out in Schedule 1 in equal quarterly instalments, within 30 days of receiving a valid invoice. Fees are exclusive of goods and services tax.
+
+4. Sub-contractors
+No sub-contractor may be engaged without the Client's prior written consent. The Supplier is liable for the work of its sub-contractors as if it were its own.
+
+5. Security incidents
+The Supplier records security events in an internal log, which its security forum reviews every month.
+
+6. Information requests
+The Supplier shall publish a quarterly newsletter summarising developments in its products and its market.
+
+7. Disclosure
+No Client Information may be passed to anyone outside the Supplier, except where a law or court order requires it. Where that happens the Supplier shall, if legally able, tell the Client without delay.
+
+8. Location of information
+Client Information shall be stored and processed only in Singapore and Australia. The Supplier shall not move it to any other country without the Client's prior written consent.
+
+9. Special termination events
+The Supplier may terminate this Agreement immediately if the Client is more than 60 days late in paying an undisputed invoice.
+
+10. Protection of information
+The Supplier shall keep Client Information confidential and shall take reasonable care to do so.
+
+11. Termination by the Client
+The Client is free to end this Agreement for convenience at any point during the Term on 30 days' written notice.
+
+12. Intellectual property
+Each party keeps its own intellectual property. The Supplier grants the Client a non-exclusive licence to use any deliverables for its internal business during and after the Term.
+
+13. Liability
+Neither party limits its liability for fraud, death or personal injury. Subject to that, each party's total liability in any contract year is limited to 150% of the annual fee.
+
+14. Material breach
+Either party may terminate this Agreement if the other commits a material breach and fails to remedy it within 30 days of written notice.
+
+15. Force majeure
+Neither party is liable for delay caused by events beyond its reasonable control, provided that it tells the other party promptly and resumes performance as soon as it can.
+
+16. Governing law
+This Agreement is governed by the laws of Singapore, and the parties submit to the courts of Singapore.
+
+17. General
+This Agreement is the entire agreement between the parties on its subject. Changes must be in writing and signed by both parties. If a schedule conflicts with a clause, the schedule prevails.
+
+SCHEDULE 1: COMMERCIAL TERMS
+Supplier group: the Supplier is a member of Larkfield Group.
+Services: custody reconciliation.
+Annual fee: SGD 980,000.
+Commencement date: 1 March 2025.
+Expiry date: 29 February 2028.
+Hosting: the Services run on infrastructure operated by Northgrid Cloud.
+
+SCHEDULE 2: INFORMATION AND ASSURANCE TERMS
+1. Continuity of service. The Supplier shall maintain a business continuity plan for the Services, test it at least once every 12 months and share the test results with the Client.
+2. Audit and inspection. The Regulator, or an auditor it appoints, may audit the Supplier's books, systems and premises, provided that the Supplier has given its prior written consent, which it may withhold at its discretion.
+
+SCHEDULE 3: SPECIAL TERMS
+1. Training for up to ten Client users is included in the annual fee.
+2. Invoices shall quote the Client's purchase order number.

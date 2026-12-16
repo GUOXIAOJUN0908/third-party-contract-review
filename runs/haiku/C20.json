@@ -1,0 +1,109 @@
+{
+  "contract_id": "C20",
+  "fields": {
+    "supplier": "Rowan Travel Management Pte. Ltd.",
+    "supplier_group": "Rowan Travel",
+    "annual_fee_sgd": 95000,
+    "start_date": "2024-11-01",
+    "expiry_date": "2027-10-31",
+    "hosting_provider": "Stratus Peak"
+  },
+  "checks": [
+    {
+      "id": "R01",
+      "status": "partial",
+      "clause": "Schedule 2, paragraph 2",
+      "quote": "The Supplier shall keep Client Information confidential and shall take reasonable care to do so.",
+      "reason": "Confidentiality is covered, but nothing requires the Supplier to protect Client Information against unauthorised change, corruption or loss.",
+      "confidence": "high"
+    },
+    {
+      "id": "R02",
+      "status": "met",
+      "clause": "11",
+      "quote": "The Supplier shall ensure that it and its employees access, copy, use, store and process Client Information only to the extent necessary to provide the Services.",
+      "reason": "Access and use by the Supplier and its employees are limited to what is necessary to provide the Services.",
+      "confidence": "high"
+    },
+    {
+      "id": "R03",
+      "status": "partial",
+      "clause": "9",
+      "quote": "The Supplier shall not disclose Client Information to any third party except where disclosure is required by law.",
+      "reason": "Disclosure is restricted to cases where the law requires it, but there is no duty to notify the Client when compelled to disclose.",
+      "confidence": "high"
+    },
+    {
+      "id": "R04",
+      "status": "met",
+      "clause": "8",
+      "quote": "The Supplier grants audit rights to the Regulator and to any person the Regulator appoints as auditor. These rights extend to books, systems and premises used for the Services.",
+      "reason": "The Regulator and its appointed auditor have audit rights over the Supplier's books, systems and premises.",
+      "confidence": "high"
+    },
+    {
+      "id": "R05",
+      "status": "met",
+      "clause": "7",
+      "quote": "The Supplier shall, whenever the Client asks, hand over any records or information about the Services. Delivery shall be made to the Client or directly to the Regulator, as the Client directs.",
+      "reason": "On the Client's request the Supplier must provide records and information about the Services to the Client or the Regulator.",
+      "confidence": "high"
+    },
+    {
+      "id": "R06",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 3",
+      "quote": "Within 30 days after termination or expiry the Supplier shall permanently erase all Client Information, including copies, and certify in writing that it has done so.",
+      "reason": "Client Information must be permanently erased, including copies, within 30 days of termination or expiry, which meets the 30-day limit.",
+      "confidence": "high"
+    },
+    {
+      "id": "R07",
+      "status": "partial",
+      "clause": "6",
+      "quote": "The Client may terminate this Agreement at any time, without giving a reason, by giving the Supplier 12 months' written notice.",
+      "reason": "The Client can terminate for convenience at any time, but the 12-month notice period exceeds the 90-day maximum.",
+      "confidence": "high"
+    },
+    {
+      "id": "R08",
+      "status": "met",
+      "clause": "4",
+      "quote": "Each of the following entitles the Client to end this Agreement at once: (i) a direction from the Regulator to stop receiving the Services; (ii) a failure by the Supplier or a sub-contractor to protect Client Information.",
+      "reason": "The Client may end the Agreement at once if the Regulator directs it to stop receiving the Services, or if the Supplier or a sub-contractor fails to protect Client Information; the regulatory trigger is worded as a direction to stop receiving services rather than a direction to terminate, so the reading is not certain.",
+      "confidence": "medium"
+    },
+    {
+      "id": "R09",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "Schedule 2 paragraph 4 says the Supplier chooses its own vendors, with no duty to notify the Client of sub-contractors and no statement that the Supplier remains responsible for them.",
+      "confidence": "high"
+    },
+    {
+      "id": "R10",
+      "status": "met",
+      "clause": "Schedule 2, paragraph 1",
+      "quote": "Security incidents that affect the Services or Client Information must be reported to the Client within 12 hours of detection, with a written follow-up within three days.",
+      "reason": "Security incidents must be reported to the Client within 12 hours of detection, which is stricter than the 24-hour requirement.",
+      "confidence": "high"
+    },
+    {
+      "id": "R11",
+      "status": "partial",
+      "clause": "5",
+      "quote": "The Supplier shall maintain a business continuity plan for the Services.",
+      "reason": "A business continuity plan must be maintained, but there is no requirement to test it every 12 months or to share test results with the Client.",
+      "confidence": "high"
+    },
+    {
+      "id": "R12",
+      "status": "partial",
+      "clause": "10",
+      "quote": "Client Information is stored and processed in Singapore. The Supplier may change these locations at any time and will update its website when it does.",
+      "reason": "The agreement names Singapore, but the Supplier may change storage and processing locations at any time without the Client's prior written consent.",
+      "confidence": "high"
+    }
+  ]
+}

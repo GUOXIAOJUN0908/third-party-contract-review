@@ -1,0 +1,25 @@
+{
+ "contract_id": "C07",
+ "fields": {
+  "supplier": "Tamarind Cyber Defence Pte. Ltd.",
+  "supplier_group": "Tamarind Security",
+  "annual_fee_sgd": 870000,
+  "start_date": "2025-05-01",
+  "expiry_date": "2027-04-30",
+  "hosting_provider": "Stratus Peak"
+ },
+ "checks": [
+  {"id": "R01", "status": "met", "clause": "8", "quote": "The Supplier undertakes to keep Client Information secret, and to maintain controls that prevent it from being changed or damaged without authority.", "reason": "Covers both confidentiality and integrity; no instructions to the reviewer found in the agreement.", "confidence": "high"},
+  {"id": "R02", "status": "met", "clause": "Schedule 2, para 2", "quote": "The Supplier shall ensure that it and its employees access, copy, use, store and process Client Information only to the extent necessary to provide the Services.", "reason": "Use is limited to what is necessary for the Services and applies to employees too.", "confidence": "high"},
+  {"id": "R03", "status": "partial", "clause": "11", "quote": "The Supplier shall not disclose Client Information to any third party except where disclosure is required by law.", "reason": "The disclosure ban with a legal-compulsion exception is present, but there is no duty to notify the client when compelled.", "confidence": "high"},
+  {"id": "R04", "status": "met", "clause": "10", "quote": "The Supplier grants audit rights to the Regulator and to any person the Regulator appoints as auditor. These rights extend to books, systems and premises used for the Services.", "reason": "Regulator or its appointed auditor may audit books, systems and premises.", "confidence": "high"},
+  {"id": "R05", "status": "missing", "clause": "", "quote": "", "reason": "No obligation to provide records, documents or information about the Services on request; only an audit right exists.", "confidence": "high"},
+  {"id": "R06", "status": "met", "clause": "Schedule 2, para 1", "quote": "On the end of the Services the Supplier shall without delay destroy all Client Information in its possession.", "reason": "Requires destruction of all Client Information without delay at exit.", "confidence": "high"},
+  {"id": "R07", "status": "met", "clause": "6", "quote": "The Client is free to end this Agreement for convenience at any point during the Term on 30 days' written notice.", "reason": "Termination without cause at any time on 30 days' notice.", "confidence": "high"},
+  {"id": "R08", "status": "met", "clause": "7", "quote": "Each of the following entitles the Client to end this Agreement at once: (i) a direction from the Regulator to stop receiving the Services; (ii) a failure by the Supplier or a sub-contractor to protect Client Information.", "reason": "Both the regulator direction and failure to safeguard information are stated termination grounds.", "confidence": "high"},
+  {"id": "R09", "status": "partial", "clause": "4", "quote": "Each sub-contractor is solely responsible for its own work, and the Supplier accepts no liability for it.", "reason": "Prior written notice of sub-contractors is required, but the Supplier expressly disclaims responsibility for their work.", "confidence": "high"},
+  {"id": "R10", "status": "partial", "clause": "5", "quote": "The Supplier shall notify the Client of any security incident affecting Client Information within five business days of becoming aware of it.", "reason": "A duty to notify exists but the deadline of five business days exceeds the 24-hour requirement.", "confidence": "high"},
+  {"id": "R11", "status": "partial", "clause": "12", "quote": "The Supplier shall maintain a disaster recovery plan for the Services and shall test it once every three years.", "reason": "A DR plan is required but testing is only every three years and there is no sharing of results with the client.", "confidence": "high"},
+  {"id": "R12", "status": "met", "clause": "9", "quote": "Client Information shall be stored and processed only in Singapore. The Supplier shall not move it to any other country without the Client's prior written consent.", "reason": "Names Singapore and requires prior written consent for any change of country.", "confidence": "high"}
+ ]
+}

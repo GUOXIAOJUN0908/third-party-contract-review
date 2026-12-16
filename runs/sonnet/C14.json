@@ -1,0 +1,25 @@
+{
+ "contract_id": "C14",
+ "fields": {
+  "supplier": "Kestrel IT Support Pte. Ltd.",
+  "supplier_group": "Kestrel Technology",
+  "annual_fee_sgd": 680000,
+  "start_date": "2025-01-15",
+  "expiry_date": "2027-01-14",
+  "hosting_provider": "Northgrid Cloud"
+ },
+ "checks": [
+  {"id": "R01", "status": "partial", "clause": "Schedule 2 para 1", "quote": "The Supplier shall keep Client Information confidential and shall take reasonable care to do so.", "reason": "Confidentiality is covered (softened by a reasonable-care standard) but there is no obligation to protect integrity against change, corruption or loss; no instructions to the reviewer were found.", "confidence": "high"},
+  {"id": "R02", "status": "met", "clause": "4", "quote": "Neither the Supplier nor any of its personnel may access or process Client Information beyond what performance of the Services requires.", "reason": "Access and processing are limited to what the Services require, for the Supplier and its personnel.", "confidence": "high"},
+  {"id": "R03", "status": "met", "clause": "10", "quote": "Disclosure of Client Information to third parties is prohibited save as required by law. The Supplier shall give the Client immediate written notice of any such legal requirement unless the law forbids it.", "reason": "Disclosure is barred except when legally required and the Client must be notified where the law permits.", "confidence": "high"},
+  {"id": "R04", "status": "met", "clause": "8", "quote": "The Supplier shall admit the Regulator and any auditor the Regulator appoints to its premises, and shall open its books and its systems to them for audit.", "reason": "The Regulator or its appointed auditor may audit premises, books and systems.", "confidence": "high"},
+  {"id": "R05", "status": "met", "clause": "9", "quote": "The Supplier shall, whenever the Client asks, hand over any records or information about the Services. Delivery shall be made to the Client or directly to the Regulator, as the Client directs.", "reason": "Records must be supplied on request to the Client or the Regulator.", "confidence": "high"},
+  {"id": "R06", "status": "met", "clause": "5", "quote": "On the end of the Services the Supplier shall without delay destroy all Client Information in its possession.", "reason": "All Client Information must be destroyed without delay at the end of the Services.", "confidence": "medium"},
+  {"id": "R07", "status": "met", "clause": "6", "quote": "The Client may terminate this Agreement at any time, without giving a reason, by giving the Supplier 60 days' written notice.", "reason": "Termination without cause at any time on 60 days' notice.", "confidence": "high"},
+  {"id": "R08", "status": "met", "clause": "7", "quote": "The Client may terminate this Agreement immediately if the Regulator directs it to do so, or if the Supplier or any sub-contractor has failed to safeguard the confidentiality or integrity of Client Information.", "reason": "Both the regulatory direction and safeguarding-failure grounds are stated.", "confidence": "high"},
+  {"id": "R09", "status": "missing", "clause": "", "quote": "", "reason": "The agreement has no duty to notify the Client of sub-contractors and no clause making the Supplier responsible for them.", "confidence": "high"},
+  {"id": "R10", "status": "met", "clause": "11", "quote": "Where the Supplier learns of an actual or suspected breach of security touching Client Information or the Services, it shall report it to the Client no later than twenty-four hours after discovery.", "reason": "Security incidents must be reported within 24 hours of discovery.", "confidence": "high"},
+  {"id": "R11", "status": "missing", "clause": "", "quote": "", "reason": "There is no business continuity or disaster recovery plan obligation or testing requirement.", "confidence": "high"},
+  {"id": "R12", "status": "partial", "clause": "Schedule 2 para 2", "quote": "Client Information is stored and processed in Singapore and India. The Supplier may change these locations at any time and will update its website when it does.", "reason": "Countries are named but the Supplier may change them at any time without the Client's prior written consent.", "confidence": "high"}
+ ]
+}

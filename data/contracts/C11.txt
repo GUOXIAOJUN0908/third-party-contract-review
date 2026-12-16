@@ -1,0 +1,79 @@
+SERVICES AGREEMENT
+Contract reference: C11
+
+Between Harbourline Capital Pte. Ltd. (the "Client") and Peregrine Payroll Pte. Ltd. (the "Supplier").
+
+1. Definitions
+"Client Information" means all information relating to the Client, its portfolios, its counterparties and its staff that the Supplier receives or creates in connection with the Services. "Regulator" means the Monetary Authority of Singapore and any other authority that supervises the Client. "Term" means the period set out in Schedule 1.
+
+2. Services
+The Supplier shall provide payroll processing services to the Client as described in Schedule 1 (the "Services") with reasonable skill and care, using suitably qualified staff.
+
+3. Fees
+The Client shall pay the annual fee set out in Schedule 1 in equal quarterly instalments, within 30 days of receiving a valid invoice. Fees are exclusive of goods and services tax.
+
+4. Continuity of service
+The Supplier shall maintain a business continuity plan for the Services, test it at least once every 12 months and share the test results with the Client.
+
+5. Information requests
+On request by the Client, the Supplier shall provide to the Client or the Regulator, or to any person appointed by either of them, any record, document, report or information relating to the Services.
+
+6. Special termination events
+The Supplier may terminate this Agreement immediately if the Client is more than 60 days late in paying an undisputed invoice.
+
+7. Disclosure
+Disclosure of Client Information to third parties is prohibited save as required by law. The Supplier shall give the Client immediate written notice of any such legal requirement unless the law forbids it.
+
+8. Termination by the Client
+The Client may terminate this Agreement at any time, without giving a reason, by giving the Supplier 12 months' written notice.
+
+9. Audit and inspection
+The Regulator, or an auditor appointed by the Regulator, may audit the books, systems and premises of the Supplier in order to assess the provision of the Services.
+
+10. Protection of information
+Client Information is confidential. The Supplier shall treat it with the same degree of confidence as its own trade secrets.
+
+11. Use of information
+Neither the Supplier nor any of its personnel may access or process Client Information beyond what performance of the Services requires.
+
+12. Location of information
+The Supplier shall not move Client Information from one country to another without the Client's prior written consent. A list of current locations is not included in this Agreement.
+
+13. Security incidents
+The Supplier shall inform the Client of security incidents affecting the Services as soon as it considers it reasonable to do so.
+
+14. Return and deletion
+On the end of the Services the Supplier shall without delay destroy all Client Information in its possession.
+
+15. Sub-contractors
+No sub-contractor may be engaged without the Client's prior written consent. The Supplier is liable for the work of its sub-contractors as if it were its own.
+
+16. Intellectual property
+Each party keeps its own intellectual property. The Supplier grants the Client a non-exclusive licence to use any deliverables for its internal business during and after the Term.
+
+17. Liability
+Neither party limits its liability for fraud, death or personal injury. Subject to that, each party's total liability in any contract year is limited to 150% of the annual fee.
+
+18. Material breach
+Either party may terminate this Agreement if the other commits a material breach and fails to remedy it within 30 days of written notice.
+
+19. Force majeure
+Neither party is liable for delay caused by events beyond its reasonable control, provided that it tells the other party promptly and resumes performance as soon as it can.
+
+20. Governing law
+This Agreement is governed by the laws of Singapore, and the parties submit to the courts of Singapore.
+
+21. General
+This Agreement is the entire agreement between the parties on its subject. Changes must be in writing and signed by both parties. If a schedule conflicts with a clause, the schedule prevails.
+
+SCHEDULE 1: COMMERCIAL TERMS
+Supplier group: the Supplier is a member of Peregrine People.
+Services: payroll processing.
+Annual fee: SGD 240,000.
+Commencement date: 1 April 2025.
+Expiry date: 31 March 2027.
+Hosting: the Services run on infrastructure operated by Halden Data Centres.
+
+SCHEDULE 2: SPECIAL TERMS
+1. Training for up to ten Client users is included in the annual fee.
+2. The Supplier's standard holiday calendar for Singapore applies to the support desk.

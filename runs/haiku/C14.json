@@ -1,0 +1,109 @@
+{
+  "contract_id": "C14",
+  "fields": {
+    "supplier": "Kestrel IT Support Pte. Ltd.",
+    "supplier_group": "Kestrel Technology",
+    "annual_fee_sgd": 680000,
+    "start_date": "2025-01-15",
+    "expiry_date": "2027-01-14",
+    "hosting_provider": "Northgrid Cloud"
+  },
+  "checks": [
+    {
+      "id": "R01",
+      "status": "partial",
+      "clause": "Schedule 2, paragraph 1",
+      "quote": "The Supplier shall keep Client Information confidential and shall take reasonable care to do so.",
+      "reason": "Schedule 2 covers confidentiality, but nothing in the agreement protects the integrity of Client Information against unauthorised change, corruption or loss.",
+      "confidence": "high"
+    },
+    {
+      "id": "R02",
+      "status": "met",
+      "clause": "4",
+      "quote": "Neither the Supplier nor any of its personnel may access or process Client Information beyond what performance of the Services requires.",
+      "reason": "Clause 4 limits both the Supplier and its personnel to access and processing needed for the Services.",
+      "confidence": "high"
+    },
+    {
+      "id": "R03",
+      "status": "met",
+      "clause": "10",
+      "quote": "Disclosure of Client Information to third parties is prohibited save as required by law. The Supplier shall give the Client immediate written notice of any such legal requirement unless the law forbids it.",
+      "reason": "Clause 10 bars third-party disclosure except as required by law and requires immediate notice to the client of any such legal requirement, unless the law forbids it.",
+      "confidence": "high"
+    },
+    {
+      "id": "R04",
+      "status": "met",
+      "clause": "8",
+      "quote": "The Supplier shall admit the Regulator and any auditor the Regulator appoints to its premises, and shall open its books and its systems to them for audit.",
+      "reason": "Clause 8 gives the Regulator and its appointed auditor audit access to the Supplier's premises, books and systems.",
+      "confidence": "high"
+    },
+    {
+      "id": "R05",
+      "status": "met",
+      "clause": "9",
+      "quote": "The Supplier shall, whenever the Client asks, hand over any records or information about the Services. Delivery shall be made to the Client or directly to the Regulator, as the Client directs.",
+      "reason": "Clause 9 requires records and information about the Services on the client's request, delivered to the client or the Regulator as the client directs.",
+      "confidence": "high"
+    },
+    {
+      "id": "R06",
+      "status": "met",
+      "clause": "5",
+      "quote": "On the end of the Services the Supplier shall without delay destroy all Client Information in its possession.",
+      "reason": "Clause 5 requires destruction of Client Information without delay at the end of the Services, which meets the as-soon-as-possible standard, though the wording refers to the Services rather than the agreement and sets no fixed limit.",
+      "confidence": "medium"
+    },
+    {
+      "id": "R07",
+      "status": "met",
+      "clause": "6",
+      "quote": "The Client may terminate this Agreement at any time, without giving a reason, by giving the Supplier 60 days' written notice.",
+      "reason": "Clause 6 allows termination without cause at any time on 60 days' notice.",
+      "confidence": "high"
+    },
+    {
+      "id": "R08",
+      "status": "met",
+      "clause": "7",
+      "quote": "The Client may terminate this Agreement immediately if the Regulator directs it to do so, or if the Supplier or any sub-contractor has failed to safeguard the confidentiality or integrity of Client Information.",
+      "reason": "Clause 7 gives a stated right to terminate where the Regulator directs it or where the Supplier or a sub-contractor fails to safeguard Client Information.",
+      "confidence": "high"
+    },
+    {
+      "id": "R09",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement contains no duty to notify or obtain consent for sub-contracting and no statement that the Supplier remains responsible for sub-contractors' work.",
+      "confidence": "high"
+    },
+    {
+      "id": "R10",
+      "status": "met",
+      "clause": "11",
+      "quote": "Where the Supplier learns of an actual or suspected breach of security touching Client Information or the Services, it shall report it to the Client no later than twenty-four hours after discovery.",
+      "reason": "Clause 11 requires reporting of security breaches affecting Client Information or the Services within 24 hours of discovery.",
+      "confidence": "high"
+    },
+    {
+      "id": "R11",
+      "status": "missing",
+      "clause": "",
+      "quote": "",
+      "reason": "The agreement contains no business continuity or disaster recovery plan, testing obligation or sharing of test results.",
+      "confidence": "high"
+    },
+    {
+      "id": "R12",
+      "status": "partial",
+      "clause": "Schedule 2, paragraph 2",
+      "quote": "Client Information is stored and processed in Singapore and India. The Supplier may change these locations at any time and will update its website when it does.",
+      "reason": "Schedule 2 names the countries of storage and processing, but the Supplier may change them at any time without the client's prior written consent.",
+      "confidence": "high"
+    }
+  ]
+}

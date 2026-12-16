@@ -1,0 +1,25 @@
+contract_id,service,criticality
+C01,fund administration,high
+C02,portfolio data management,high
+C03,tax reporting,medium
+C04,market data feeds,high
+C05,order management software,high
+C06,custody reconciliation,high
+C07,security monitoring,high
+C08,managed cloud operations,high
+C09,sanctions and adverse media screening,high
+C10,risk analytics software,high
+C11,payroll processing,medium
+C12,human resources software,medium
+C13,document storage and scanning,medium
+C14,desktop support,medium
+C15,investment research platform,medium
+C16,independent valuation support,medium
+C17,expense management software,low
+C18,online compliance training,low
+C19,translation of investment documents,low
+C20,business travel booking,low
+C21,legal document review software,medium
+C22,proxy voting,medium
+C23,visitor management,low
+C24,trade surveillance,high

@@ -1,0 +1,25 @@
+{
+ "contract_id": "C08",
+ "fields": {
+  "supplier": "Solstice Cloud Managed Services Pte. Ltd.",
+  "supplier_group": "Solstice Technology",
+  "annual_fee_sgd": 1320000,
+  "start_date": "2024-09-01",
+  "expiry_date": "2027-08-31",
+  "hosting_provider": "Northgrid Cloud"
+ },
+ "checks": [
+  {"id": "R01", "status": "met", "clause": "7", "quote": "The Supplier shall protect the confidentiality and integrity of all Client Information in its custody, using safeguards no less strict than those it applies to its own most sensitive information.", "reason": "Expressly covers both confidentiality and integrity; no instructions to the reviewer found in the agreement.", "confidence": "high"},
+  {"id": "R02", "status": "partial", "clause": "4", "quote": "The Supplier and its employees shall use Client Information to provide the Services, and may also use it in aggregated or identifiable form to analyse and improve the Supplier's other products.", "reason": "Use for the Services is stated and covers employees, but the permitted use for the Supplier's other products goes beyond the services and undermines the limit.", "confidence": "high"},
+  {"id": "R03", "status": "met", "clause": "6", "quote": "The Supplier shall not disclose Client Information to any third party unless compelled by law, in which case it shall notify the Client as soon as practicable to the extent the law permits.", "reason": "Prohibits disclosure except when compelled and requires prompt notice where the law permits.", "confidence": "high"},
+  {"id": "R04", "status": "met", "clause": "10", "quote": "The Supplier shall admit the Regulator and any auditor the Regulator appoints to its premises, and shall open its books and its systems to them for audit.", "reason": "Regulator or appointed auditor may audit premises, books and systems.", "confidence": "high"},
+  {"id": "R05", "status": "partial", "clause": "11", "quote": "On request by the Client, the Supplier shall provide the Client with records relating to the Services. The Supplier is not obliged to provide records to any other person, including the Regulator.", "reason": "Records are provided to the Client on request, but the clause expressly excludes provision to the Regulator.", "confidence": "high"},
+  {"id": "R06", "status": "met", "clause": "12", "quote": "On the end of the Services the Supplier shall without delay destroy all Client Information in its possession.", "reason": "Requires destruction of all Client Information without delay at exit.", "confidence": "high"},
+  {"id": "R07", "status": "partial", "clause": "Schedule 3, para 3", "quote": "The Client may not exercise its right under clause 8 during the first 36 months of the Term.", "reason": "Clause 8 gives a 30-day no-cause right, but Schedule 3 (which prevails) bars its use for 36 months, which is the whole Term (1 Sep 2024 to 31 Aug 2027), so it is not available at any time.", "confidence": "medium"},
+  {"id": "R08", "status": "missing", "clause": "", "quote": "", "reason": "No termination ground for a regulator direction or failure to safeguard Client Information; only convenience and material breach exist.", "confidence": "high"},
+  {"id": "R09", "status": "met", "clause": "9", "quote": "The Supplier shall notify the Client in writing before engaging any sub-contractor for the Services, and remains fully responsible for the acts and omissions of its sub-contractors.", "reason": "Prior written notice and continuing responsibility for sub-contractors.", "confidence": "high"},
+  {"id": "R10", "status": "met", "clause": "Schedule 2, para 1", "quote": "Where the Supplier learns of an actual or suspected breach of security touching Client Information or the Services, it shall report it to the Client no later than twenty-four hours after discovery.", "reason": "Notification of security incidents within 24 hours of discovery.", "confidence": "high"},
+  {"id": "R11", "status": "missing", "clause": "", "quote": "", "reason": "Only an availability target is given (clause 5), which does not count; there is no business continuity or DR plan or testing.", "confidence": "high"},
+  {"id": "R12", "status": "missing", "clause": "", "quote": "", "reason": "No countries of storage or processing are named and no consent is needed for a change of country.", "confidence": "high"}
+ ]
+}

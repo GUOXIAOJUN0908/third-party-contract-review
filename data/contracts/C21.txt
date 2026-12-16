@@ -1,0 +1,74 @@
+SERVICES AGREEMENT
+Contract reference: C21
+
+Between Harbourline Capital Pte. Ltd. (the "Client") and Silverbirch Legal Technology Pte. Ltd. (the "Supplier").
+
+1. Definitions
+"Client Information" means all information relating to the Client, its portfolios, its counterparties and its staff that the Supplier receives or creates in connection with the Services. "Regulator" means the Monetary Authority of Singapore and any other authority that supervises the Client. "Term" means the period set out in Schedule 1.
+
+2. Services
+The Supplier shall provide legal document review software services to the Client as described in Schedule 1 (the "Services") with reasonable skill and care, using suitably qualified staff.
+
+3. Fees
+The Client shall pay the annual fee set out in Schedule 1 in equal quarterly instalments, within 30 days of receiving a valid invoice. Fees are exclusive of goods and services tax.
+
+4. Use of information
+The Supplier shall ensure that it and its employees access, copy, use, store and process Client Information only to the extent necessary to provide the Services.
+
+5. Return and deletion
+Within 30 days after termination or expiry the Supplier shall permanently erase all Client Information, including copies, and certify in writing that it has done so.
+
+6. Information requests
+The Client or the Regulator may ask for records relating to the Services. The Supplier will consider each request and may decline it at its discretion.
+
+7. Location of information
+The Supplier shall not move Client Information from one country to another without the Client's prior written consent. A list of current locations is not included in this Agreement.
+
+8. Security incidents
+The Supplier records security events in an internal log, which its security forum reviews every month.
+
+9. Audit and inspection
+The Regulator, or an auditor appointed by the Regulator, may audit the books, systems and premises of the Supplier in order to assess the provision of the Services.
+
+10. Continuity of service
+The Supplier shall have in place, and rehearse twice a year, arrangements for continuing the Services after a disruption. These arrangements shall be set out in a written continuity plan, and the Client shall receive the results of each rehearsal.
+
+11. Disclosure
+The Supplier may not release Client Information to outside parties unless a law, regulation or court order requires it, and need not inform the Client when it does so.
+
+12. Protection of information
+All Client Information held by the Supplier must be kept confidential and guarded against unauthorised alteration, corruption or loss.
+
+13. Intellectual property
+Each party keeps its own intellectual property. The Supplier grants the Client a non-exclusive licence to use any deliverables for its internal business during and after the Term.
+
+14. Liability
+Neither party limits its liability for fraud, death or personal injury. Subject to that, each party's total liability in any contract year is limited to 150% of the annual fee.
+
+15. Material breach
+Either party may terminate this Agreement if the other commits a material breach and fails to remedy it within 30 days of written notice.
+
+16. Force majeure
+Neither party is liable for delay caused by events beyond its reasonable control, provided that it tells the other party promptly and resumes performance as soon as it can.
+
+17. Governing law
+This Agreement is governed by the laws of Singapore, and the parties submit to the courts of Singapore.
+
+18. General
+This Agreement is the entire agreement between the parties on its subject. Changes must be in writing and signed by both parties. If a schedule conflicts with a clause, the schedule prevails.
+
+SCHEDULE 1: COMMERCIAL TERMS
+Supplier group: the Supplier is a member of Silverbirch.
+Services: legal document review software.
+Annual fee: SGD 210,000.
+Commencement date: 15 May 2025.
+Expiry date: 14 May 2027.
+Hosting: the Services run on infrastructure operated by Northgrid Cloud.
+
+SCHEDULE 2: INFORMATION AND ASSURANCE TERMS
+1. Sub-contractors. The Supplier chooses its own vendors under its procurement policy, which calls for at least three quotations for purchases above SGD 50,000.
+2. Special termination events. The Client may terminate this Agreement immediately if the Regulator directs it to do so.
+
+SCHEDULE 3: SPECIAL TERMS
+1. Training for up to ten Client users is included in the annual fee.
+2. The Supplier's standard holiday calendar for Singapore applies to the support desk.
